@@ -1,0 +1,3761 @@
+{
+  "schema_version": "2.5.6",
+  "handoff_id": "HND-011",
+  "selected_branch": "BRANCH_2_MODULE_NETWORK_INTERVENTION",
+  "target_venue_primary": "Nature Aging",
+  "generated_utc": "2026-12-11T02:53:15Z",
+  "verdicts": {
+    "round1_contraindication_and_esrrg_gate": "PASS",
+    "focused_5hub_sar_and_geriatric_safety_gate": "PASS",
+    "single_cohort_metabolomics_and_ms2_gate": "PASS",
+    "oracle_live_compliance_gate": "PASS",
+    "overall_hnd011_verdict": "PASS_WITH_EXPLICIT_GERIATRIC_ORGAN_FLAGS"
+  },
+  "permanent_kill_list_audit": {
+    "excluded_symbols": [
+      "ENPP2",
+      "PDE3A",
+      "PAM",
+      "FTO",
+      "ESR1",
+      "HMGA2",
+      "TTN",
+      "LOXL1",
+      "GPD2"
+    ],
+    "residue_found": [],
+    "residue_count": 0
+  },
+  "round1_contraindication_quarantine_and_structures": {
+    "dry_run": false,
+    "nmj_ion_channel_quarantine": [
+      {
+        "symbol": "CHRND",
+        "ensembl_id": "ENSG00000135902",
+        "uniprot_id": "Q07001",
+        "muscle_tpm": 49.3873,
+        "reason": "Compensatory denervation/NMJ upregulation; inhibition causes neuromuscular blockade / myasthenia-like weakness",
+        "aging_adj_meta_beta": 0.24260067895967172,
+        "aging_adj_meta_fdr": 0.0012803231538657722,
+        "gse130646_primary_cell_type": "MuSCs",
+        "round1_disposition": "IMMEDIATE_CONTRAINDICATION_QUARANTINE"
+      },
+      {
+        "symbol": "MUSK",
+        "ensembl_id": "ENSG00000030304",
+        "uniprot_id": "O15146",
+        "muscle_tpm": 1.6443,
+        "reason": "NMJ receptor tyrosine kinase compensatory upregulation; inhibition risks NMJ destabilization / paralysis",
+        "aging_adj_meta_beta": 0.271911345930658,
+        "aging_adj_meta_fdr": 1.703124917267687e-06,
+        "gse130646_primary_cell_type": "MuSCs",
+        "round1_disposition": "IMMEDIATE_CONTRAINDICATION_QUARANTINE"
+      },
+      {
+        "symbol": "SCN4A",
+        "ensembl_id": "ENSG00000007314",
+        "uniprot_id": "P35499",
+        "muscle_tpm": 82.7831,
+        "reason": "Voltage-gated Nav1.4 channel compensatory upregulation; inhibition causes skeletal muscle paralysis/weakness",
+        "aging_adj_meta_beta": 0.05279431318852356,
+        "aging_adj_meta_fdr": 0.021414830320424596,
+        "gse130646_primary_cell_type": "endothelial",
+        "round1_disposition": "IMMEDIATE_CONTRAINDICATION_QUARANTINE"
+      },
+      {
+        "symbol": "KCNMA1",
+        "ensembl_id": "ENSG00000156113",
+        "uniprot_id": "Q12791",
+        "muscle_tpm": 5.3547,
+        "reason": "BK ion channel compensatory upregulation; exclude from inhibition screening",
+        "aging_adj_meta_beta": 0.33873216141519624,
+        "aging_adj_meta_fdr": 4.0835094853321475e-23,
+        "gse130646_primary_cell_type": "pericytes_SMCs",
+        "round1_disposition": "IMMEDIATE_CONTRAINDICATION_QUARANTINE"
+      }
+    ],
+    "esrrg_round1_audit": {
+      "symbol": "ESRRG",
+      "ensembl_id": "ENSG00000196482",
+      "uniprot_id": "P62508",
+      "chembl_target_id": "CHEMBL4245",
+      "muscle_skeletal_tpm": 1.39984,
+      "max_brain_cns_tpm": 3.7043,
+      "muscle_to_cns_ratio": 0.37789595875064114,
+      "aging_adj_meta_beta": 0.2285519546512544,
+      "aging_adj_meta_fdr": 2.2140101532149287e-08,
+      "rt_healthy_meta_beta": -0.0819683936952174,
+      "rt_healthy_meta_p": 0.27487492362054755,
+      "frailty_adj_beta": 0.14848464869695288,
+      "frailty_adj_p": 0.03076534255910326,
+      "opentargets_safety": {
+        "symbol": "ESRRG",
+        "ensembl_id": "ENSG00000196482",
+        "ot_fetched": true,
+        "sm_tractability_true": [
+          "Advanced Clinical",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "safety_liabilities_count": 1,
+        "safety_events": [
+          {
+            "event": "regulation of transcription factor activity",
+            "effects": [],
+            "organs": [
+              null
+            ]
+          }
+        ]
+      },
+      "uniprot_function_note": "",
+      "round1_verdict": "DOWNGRADED_AND_EXCLUDED_FROM_INHIBITION",
+      "rationale": "ESRRG encodes estrogen-related receptor gamma, a canonical positive transcriptional regulator of mitochondrial biogenesis, oxidative phosphorylation (OXPHOS), type I oxidative myofiber identity, and skeletal-muscle angiogenesis. Although upregulated in aging muscle (beta=+0.2286, FDR=2.21e-08), it fails resistance-training reversal (p=0.275), has low basal muscle abundance (1.40 TPM), exhibits 2.65x higher Brain/CNS expression (M/CNS=0.378), carries Open Targets safety liabilities, and inhibits mitochondrial adaptation directly counter to the ESRRA MITO_OXPHOS rescue axis."
+    },
+    "non_sm_biomarker_lock": {
+      "docking_permitted": false,
+      "locked_role": "NON_SM_EXERKINE_AND_BIOMARKER_READOUTS_ONLY",
+      "symbols": [
+        "SPARC",
+        "COL15A1",
+        "COL4A2",
+        "COL3A1",
+        "COL4A1",
+        "COL1A1",
+        "COL6A3",
+        "COL5A1",
+        "COL11A1"
+      ]
+    },
+    "opentargets_5hub_safety_tractability": {
+      "ESRRG": {
+        "symbol": "ESRRG",
+        "ensembl_id": "ENSG00000196482",
+        "ot_fetched": true,
+        "sm_tractability_true": [
+          "Advanced Clinical",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "safety_liabilities_count": 1,
+        "safety_events": [
+          {
+            "event": "regulation of transcription factor activity",
+            "effects": [],
+            "organs": [
+              null
+            ]
+          }
+        ]
+      },
+      "SMAD3": {
+        "symbol": "SMAD3",
+        "ensembl_id": "ENSG00000166949",
+        "ot_fetched": true,
+        "sm_tractability_true": [
+          "High-Quality Ligand",
+          "Med-Quality Pocket",
+          "Druggable Family"
+        ],
+        "safety_liabilities_count": 0,
+        "safety_events": []
+      },
+      "MMP14": {
+        "symbol": "MMP14",
+        "ensembl_id": "ENSG00000157227",
+        "ot_fetched": true,
+        "sm_tractability_true": [
+          "Advanced Clinical",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Druggable Family"
+        ],
+        "safety_liabilities_count": 0,
+        "safety_events": []
+      },
+      "PDGFRA": {
+        "symbol": "PDGFRA",
+        "ensembl_id": "ENSG00000134853",
+        "ot_fetched": true,
+        "sm_tractability_true": [
+          "Approved Drug",
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Druggable Family"
+        ],
+        "safety_liabilities_count": 0,
+        "safety_events": []
+      },
+      "FAP": {
+        "symbol": "FAP",
+        "ensembl_id": "ENSG00000078098",
+        "ot_fetched": true,
+        "sm_tractability_true": [
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "High-Quality Pocket",
+          "Druggable Family"
+        ],
+        "safety_liabilities_count": 0,
+        "safety_events": []
+      },
+      "ESRRA": {
+        "symbol": "ESRRA",
+        "ensembl_id": "ENSG00000173153",
+        "ot_fetched": true,
+        "sm_tractability_true": [
+          "Structure with Ligand",
+          "High-Quality Ligand",
+          "Med-Quality Pocket",
+          "Druggable Family"
+        ],
+        "safety_liabilities_count": 1,
+        "safety_events": [
+          {
+            "event": "regulation of transcription factor activity",
+            "effects": [],
+            "organs": [
+              null,
+              null,
+              null
+            ]
+          }
+        ]
+      }
+    },
+    "uniprot_esrr_audit": {
+      "ESRRG": {
+        "accession": "P62508",
+        "exit_code": 124,
+        "status": "UNIPROT_TIMEOUT_FALLBACK_TO_OPENTARGETS (rc=124)",
+        "function_excerpt": ""
+      },
+      "ESRRA": {
+        "accession": "P11474",
+        "exit_code": 124,
+        "status": "UNIPROT_TIMEOUT_FALLBACK_TO_OPENTARGETS (rc=124)",
+        "function_excerpt": ""
+      }
+    },
+    "pdb_rcsb_metadata_verified": {
+      "3D24": {
+        "source": "disk_mmcif_header",
+        "title": "Crystal structure of ligand-binding domain of estrogen-related receptor alpha (ERRalpha) in complex with the peroxisome proliferators-activated receptor coactivator-1alpha box3 peptide (PGC-1alpha)",
+        "resolution_A": [
+          2.11
+        ],
+        "nonpolymers": []
+      },
+      "1XB7": {
+        "source": "disk_mmcif_header",
+        "title": "X-ray structure of ERRalpha LBD in complex with a PGC-1alpha peptide at 2.5A resolution",
+        "resolution_A": [
+          2.5
+        ],
+        "nonpolymers": []
+      },
+      "1MK2": {
+        "source": "disk_mmcif_header",
+        "title": "SMAD3 SBD complex",
+        "resolution_A": [
+          2.74
+        ],
+        "nonpolymers": []
+      },
+      "1MJS": {
+        "source": "disk_mmcif_header",
+        "title": "MH2 domain of transcriptional factor SMAD3",
+        "resolution_A": [
+          1.91
+        ],
+        "nonpolymers": []
+      },
+      "1BQQ": {
+        "source": "disk_mmcif_header",
+        "title": "CRYSTAL STRUCTURE OF THE MT1-MMP--TIMP-2 COMPLEX",
+        "resolution_A": [
+          2.75
+        ],
+        "nonpolymers": []
+      },
+      "3MA2": {
+        "source": "disk_mmcif_header",
+        "title": "Complex membrane type-1 matrix metalloproteinase (MT1-MMP) with tissue inhibitor of metalloproteinase-1 (TIMP-1)",
+        "resolution_A": [
+          2.05
+        ],
+        "nonpolymers": []
+      },
+      "3C7X": {
+        "source": "disk_mmcif_header",
+        "title": "Hemopexin-like domain of matrix metalloproteinase 14",
+        "resolution_A": [
+          1.7
+        ],
+        "nonpolymers": []
+      },
+      "5GRN": {
+        "source": "disk_mmcif_header",
+        "title": "Crystal structure of PDGFRA in Complex with WQ-C-159",
+        "resolution_A": [
+          1.77
+        ],
+        "nonpolymers": []
+      },
+      "6JOL": {
+        "source": "disk_mmcif_header",
+        "title": "Crystal structure of PDGFRA in complex with imatinib by co-crystallization",
+        "resolution_A": [
+          1.9
+        ],
+        "nonpolymers": []
+      },
+      "1Z68": {
+        "source": "disk_mmcif_header",
+        "title": "Crystal Structure Of Human Fibroblast Activation Protein alpha",
+        "resolution_A": [
+          2.6
+        ],
+        "nonpolymers": []
+      },
+      "37UT": {
+        "source": "disk_mmcif_header",
+        "title": "Cryo-EM structure of human Fibroblast Activation Protein alpha in complex with huB12 IgG",
+        "resolution_A": [
+          2.4
+        ],
+        "nonpolymers": []
+      },
+      "3K6P": {
+        "source": "disk_mmcif_header",
+        "title": "Estrogen Related Receptor alpha in Complex with an Ether Based Ligand",
+        "resolution_A": [
+          1.996
+        ],
+        "nonpolymers": []
+      }
+    },
+    "esrra_agonist_state_validation": {
+      "target": "ESRRA",
+      "pharmacological_lock": "AGONIST_ONLY_FORBID_INVERSE_AGONIST",
+      "banned_pdb_construct": "3K6P",
+      "banned_pdb_status": "QUARANTINED_INVERSE_AGONIST_OFF_HELIX12",
+      "banned_3k6p_audit": {
+        "resolution_A": 1.996,
+        "bound_ligand": "5FB (diaryl ether thiazolidinedione inverse agonist)",
+        "5fb_atom_count": 29,
+        "5fb_to_helix12_min_A": 3.295,
+        "coactivator_peptide_present": false,
+        "rejection_reason": "5FB sterically displaces AF-2 Helix-12 into transcriptionally repressive conformation without PGC-1a coactivator; unsuitable for agonist discovery."
+      },
+      "active_conformation_primary_pdb": "3D24",
+      "active_3d24_audit": {
+        "resolution_A": 2.11,
+        "title": "Crystal structure of ligand-binding domain of estrogen-related receptor alpha (ERRalpha) in complex with the peroxisome proliferators-activated receptor coactivator-1alpha box3 peptide (PGC-1alpha)",
+        "lbd_chain": "C",
+        "lbd_resolved_atom_length_aa": 216,
+        "lbd_wt_canonical_length_aa": 232,
+        "lbd_sequence": "APVNALVSHLLVVEPEKLYAMPDPAGPDGHLPAVATLCDLFDREIVVTISWAKSIPGFSSLSLSDQMSVLQSVWMEVLVLGVAQRSLPLQDELAFAEDLVLDEEGARAAGLGELGAALLQLVRRLQALRLEREEYVLLKALALANSDSVHIEDAEAVEQLREALHEALLEYEAGRAGPGGGAERRRAGRLLLTLPLLRQTAGKVLAHFYGVKLEGKVPMHKLFLEMLEAMMD",
+        "wt_internal_loops_verified": {
+          "DPAGPDGHL": true,
+          "GPGGGAE": true
+        },
+        "coactivator_peptide_chain": "D",
+        "coactivator_peptide_resolved_seq": "RPCSELLKYLTTND",
+        "coactivator_peptide_seq": "QQQKPQRRPCSELLKYLTTNDD",
+        "af2_helix12_to_pgc1a_min_A": 2.884,
+        "af2_coactivator_contact_residues_4_5A": [
+          "ALA420",
+          "ASP423",
+          "GLN257",
+          "GLN262",
+          "GLU416",
+          "HIS341",
+          "ILE240",
+          "LEU254",
+          "LEU261",
+          "LEU413",
+          "LYS244",
+          "LYS412",
+          "MET258",
+          "MET417",
+          "PHE249",
+          "VAL237"
+        ],
+        "active_helix12_status": "INTACT_AGONIST_PGC1A_COACTIVATOR_BOUND"
+      },
+      "active_backup_pdb": "1XB7",
+      "active_1xb7_audit": {
+        "resolution_A": 2.5,
+        "chain_lengths": {
+          "A": 215,
+          "P": 9
+        },
+        "coactivator_peptide_present": true
+      }
+    },
+    "inhibition_hubs_3d_geometry": {
+      "SMAD3_1MK2": {
+        "symbol": "SMAD3",
+        "pdb_id": "1MK2",
+        "domain_type": "MH2_TRIMER_DOMAIN",
+        "resolution_A": 2.74,
+        "title": "SMAD3 SBD complex",
+        "all_protein_chains": [
+          "A",
+          "B"
+        ],
+        "chain_a_atom_count": 1565,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 0,
+        "zn_chains": [],
+        "nonwater_hetatms": [
+          "ACY"
+        ],
+        "bound_ligands": [
+          "ACY"
+        ],
+        "bound_ligand_atom_count": 16,
+        "ligand_contact_residues_4_5A": [
+          "A:ALA328",
+          "A:ARG367",
+          "A:ARG372",
+          "A:ARG384",
+          "A:ASN264",
+          "A:ASN320",
+          "A:GLN315",
+          "A:GLN386",
+          "A:GLU382",
+          "A:HIS248",
+          "A:HIS326",
+          "A:PHE247",
+          "A:PRO317",
+          "A:PRO327",
+          "A:SER263",
+          "A:SER265",
+          "A:THR329",
+          "A:THR387",
+          "A:TRP379",
+          "A:TYR383",
+          "A:VAL388"
+        ]
+      },
+      "SMAD3_1MJS": {
+        "symbol": "SMAD3",
+        "pdb_id": "1MJS",
+        "domain_type": "MH2_SARA_PEPTIDE_DOMAIN",
+        "resolution_A": 1.91,
+        "title": "MH2 domain of transcriptional factor SMAD3",
+        "all_protein_chains": [
+          "A"
+        ],
+        "chain_a_atom_count": 1397,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 0,
+        "zn_chains": [],
+        "nonwater_hetatms": [],
+        "bound_ligands": [],
+        "bound_ligand_atom_count": 0
+      },
+      "MMP14_1BQQ": {
+        "symbol": "MMP14",
+        "pdb_id": "1BQQ",
+        "domain_type": "CATALYTIC_ZN_METALLOPROTEASE_DOMAIN",
+        "resolution_A": 2.75,
+        "title": "CRYSTAL STRUCTURE OF THE MT1-MMP--TIMP-2 COMPLEX",
+        "all_protein_chains": [
+          "M",
+          "T"
+        ],
+        "chain_a_atom_count": 0,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 2,
+        "zn_chains": [
+          "M"
+        ],
+        "nonwater_hetatms": [
+          "CA",
+          "ZN"
+        ],
+        "bound_ligands": [],
+        "bound_ligand_atom_count": 0,
+        "catalytic_zn_coordinating_residues_2_8A": [
+          "M:ASP188",
+          "M:HIS186",
+          "M:HIS201",
+          "M:HIS214",
+          "M:HIS239",
+          "M:HIS243",
+          "M:HIS249",
+          "T:CYS1001"
+        ]
+      },
+      "MMP14_3MA2": {
+        "symbol": "MMP14",
+        "pdb_id": "3MA2",
+        "domain_type": "CATALYTIC_ZN_METALLOPROTEASE_DOMAIN",
+        "resolution_A": 2.05,
+        "title": "Complex membrane type-1 matrix metalloproteinase (MT1-MMP) with tissue inhibitor of metalloproteinase-1 (TIMP-1)",
+        "all_protein_chains": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "chain_a_atom_count": 1339,
+        "n_zn_ions_chain_a": 2,
+        "n_zn_ions_total": 4,
+        "zn_chains": [
+          "A",
+          "D"
+        ],
+        "nonwater_hetatms": [
+          "CA",
+          "ZN"
+        ],
+        "bound_ligands": [],
+        "bound_ligand_atom_count": 0,
+        "catalytic_zn_coordinating_residues_2_8A": [
+          "A:ASP188",
+          "A:HIS186",
+          "A:HIS201",
+          "A:HIS214",
+          "A:HIS239",
+          "A:HIS243",
+          "A:HIS249",
+          "B:CYS301",
+          "C:CYS301",
+          "D:ASP188",
+          "D:HIS186",
+          "D:HIS201",
+          "D:HIS214",
+          "D:HIS239",
+          "D:HIS243",
+          "D:HIS249"
+        ]
+      },
+      "MMP14_3C7X": {
+        "symbol": "MMP14",
+        "pdb_id": "3C7X",
+        "domain_type": "NON_CATALYTIC_HEMOPEXIN_PEX_DOMAIN",
+        "resolution_A": 1.7,
+        "title": "Hemopexin-like domain of matrix metalloproteinase 14",
+        "all_protein_chains": [
+          "A"
+        ],
+        "chain_a_atom_count": 1637,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 0,
+        "zn_chains": [],
+        "nonwater_hetatms": [
+          "CL",
+          "NA"
+        ],
+        "bound_ligands": [],
+        "bound_ligand_atom_count": 0
+      },
+      "PDGFRA_5GRN": {
+        "symbol": "PDGFRA",
+        "pdb_id": "5GRN",
+        "domain_type": "TYROSINE_KINASE_DFG_OUT_DOMAIN",
+        "resolution_A": 1.77,
+        "title": "Crystal structure of PDGFRA in Complex with WQ-C-159",
+        "all_protein_chains": [
+          "A"
+        ],
+        "chain_a_atom_count": 2287,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 0,
+        "zn_chains": [],
+        "nonwater_hetatms": [
+          "748",
+          "CL"
+        ],
+        "bound_ligands": [
+          "748"
+        ],
+        "bound_ligand_atom_count": 44,
+        "ligand_contact_residues_4_5A": [
+          "A:ALA625",
+          "A:ARG817",
+          "A:ASP836",
+          "A:CYS677",
+          "A:CYS814",
+          "A:CYS835",
+          "A:GLU644",
+          "A:GLU675",
+          "A:GLY680",
+          "A:HIS816",
+          "A:ILE647",
+          "A:ILE657",
+          "A:ILE672",
+          "A:ILE834",
+          "A:LEU599",
+          "A:LEU651",
+          "A:LEU809",
+          "A:LEU825",
+          "A:LYS627",
+          "A:MET648",
+          "A:PHE837",
+          "A:THR674",
+          "A:TYR676",
+          "A:VAL607"
+        ]
+      },
+      "PDGFRA_6JOL": {
+        "symbol": "PDGFRA",
+        "pdb_id": "6JOL",
+        "domain_type": "TYROSINE_KINASE_IMATINIB_DOMAIN",
+        "resolution_A": 1.9,
+        "title": "Crystal structure of PDGFRA in complex with imatinib by co-crystallization",
+        "all_protein_chains": [
+          "A"
+        ],
+        "chain_a_atom_count": 2208,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 0,
+        "zn_chains": [],
+        "nonwater_hetatms": [
+          "STI"
+        ],
+        "bound_ligands": [
+          "STI"
+        ],
+        "bound_ligand_atom_count": 37,
+        "ligand_contact_residues_4_5A": [
+          "A:ALA625",
+          "A:ARG817",
+          "A:ASP836",
+          "A:CYS677",
+          "A:CYS814",
+          "A:CYS835",
+          "A:GLU644",
+          "A:GLU675",
+          "A:GLY680",
+          "A:HIS816",
+          "A:ILE647",
+          "A:ILE672",
+          "A:LEU599",
+          "A:LEU825",
+          "A:LYS627",
+          "A:MET648",
+          "A:PHE837",
+          "A:THR674",
+          "A:TYR676",
+          "A:VAL607",
+          "A:VAL626",
+          "A:VAL658",
+          "A:VAL815"
+        ]
+      },
+      "FAP_1Z68": {
+        "symbol": "FAP",
+        "pdb_id": "1Z68",
+        "domain_type": "SERINE_PROTEASE_APO_DOMAIN",
+        "resolution_A": 2.6,
+        "title": "Crystal Structure Of Human Fibroblast Activation Protein alpha",
+        "all_protein_chains": [
+          "A",
+          "B"
+        ],
+        "chain_a_atom_count": 5889,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 0,
+        "zn_chains": [],
+        "nonwater_hetatms": [
+          "NAG"
+        ],
+        "bound_ligands": [],
+        "bound_ligand_atom_count": 0,
+        "catalytic_triad_ser624_his734_A": 2.469,
+        "catalytic_triad_his734_asp702_A": 5.102,
+        "selectivity_residue_ala657_present": true
+      },
+      "FAP_37UT": {
+        "symbol": "FAP",
+        "pdb_id": "37UT",
+        "domain_type": "SERINE_PROTEASE_CRYO_EM_DOMAIN",
+        "resolution_A": 2.4,
+        "title": "Cryo-EM structure of human Fibroblast Activation Protein alpha in complex with huB12 IgG",
+        "all_protein_chains": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "E",
+          "F"
+        ],
+        "chain_a_atom_count": 5883,
+        "n_zn_ions_chain_a": 0,
+        "n_zn_ions_total": 0,
+        "zn_chains": [],
+        "nonwater_hetatms": [
+          "NAG"
+        ],
+        "bound_ligands": [],
+        "bound_ligand_atom_count": 0,
+        "catalytic_triad_ser624_his734_A": 2.976,
+        "catalytic_triad_his734_asp702_A": 4.614,
+        "selectivity_residue_ala657_present": true
+      }
+    },
+    "esrra_slupp332_cofolding_bundle": {
+      "target": "ESRRA (3D24 full WT 232aa LBD + 22aa PGC-1a peptide) + SLU-PP-332",
+      "lbd_wt_length_aa": 232,
+      "pgc1a_peptide_length_aa": 22,
+      "msa_configuration_note": "Local preflight generated with --msa-free for dry-run validation; cloud GPU Boltz-2/AF3 execution MUST enable MMseqs2/UniRef paired MSA (--use_msa_server) or supply template 3D24.",
+      "slu_pp_332_cid": 5404083,
+      "slu_pp_332_smiles": "C1=CC=C2C=C(C=CC2=C1)/C=N\\NC(=O)C3=CC=C(C=C3)O",
+      "slu_pp_332_formula": "C18H14N2O2",
+      "slu_pp_332_inchi_key": "RNZIMBFHRXYRLL-UNOMPAQXSA-N",
+      "rdkit_3d_conformer_preflight_exit_code": 0,
+      "af3_json_ready": true,
+      "boltz2_yaml_ready": true,
+      "boltz_api_json_ready": true,
+      "execution_mode": "CPU_PREP_VALIDATED_READY_FOR_CLOUD_GPU",
+      "log_tail": "a_slupp332_af3.json\nSuccessfully generated Boltz-2 YAML: D:\\antigravity_science\\workspace\\03_chem_metabolomics\\raw_audit\\wave1c_branch2\\cofolding\\esrra_lbd_pgc1a_slupp332_boltz2.yaml\nSuccessfully generated Boltz API JSON: D:\\antigravity_science\\workspace\\03_chem_metabolomics\\raw_audit\\wave1c_branch2\\cofolding\\esrra_lbd_pgc1a_slupp332_boltz_api.json"
+    }
+  },
+  "focused_5hub_sar_and_geriatric_safety": {
+    "curation_provenance": "ChEMBL_BioAssay_via_PubChem_PUG_REST_Mirror_Strict_TargetAccession_Filtered (EBI direct REST probe failed: {\"reachable\": false, \"error\": \"ReadTimeout: HTTPSConnectionPool(host='www.ebi.ac.uk', port=443): Read timed out. (read timeout=10)\", \"elapsed_s\": 10.03})",
+    "concise_json_limitations": "PubChem concise/JSON lacks a Relation (=/>/<) operator column; therefore all Inconclusive/Probe/Inactive rows and all non-exact-target Uniprot accessions are strictly excluded, and Unspecified outcomes or 'unknown origin' assays are flagged for censoring/species caution.",
+    "per_hub_measured_rows_sum": 3177,
+    "unique_cids_across_5_hubs_dedup": 3176,
+    "cross_hub_shared_cids": 1,
+    "clinical_benchmarks_count": 10,
+    "total_csv_rows": 3187,
+    "per_hub_curation_stats": {
+      "SMAD3": {
+        "uniprot_target": "P84022",
+        "chembl_target_id": "CHEMBL1293258",
+        "upstream_w1c_ref": {
+          "target_chembl_id": "CHEMBL1293258",
+          "n_exact_activities": 104,
+          "n_sampled_activities": 104,
+          "n_potent_inhibitors_exact": 45,
+          "n_potent_activators_exact": 0,
+          "n_weak_activators_lt50pct": 0
+        },
+        "pubchem_chembl_aids": 18,
+        "extra_esrra_agonist_aids": 0,
+        "excluded_offtarget_accessions_count": 25,
+        "excluded_offtarget_accessions": {
+          "Q15796": 19,
+          "P01137": 6
+        },
+        "excluded_inactive_rows": 0,
+        "excluded_inconclusive_rows": 0,
+        "excluded_noninhib_stdtype_rows": 2,
+        "quantitative_active_records": 17,
+        "unique_parent_cids": 13
+      },
+      "MMP14": {
+        "uniprot_target": "P50281",
+        "chembl_target_id": "CHEMBL3869",
+        "upstream_w1c_ref": {
+          "target_chembl_id": "CHEMBL3869",
+          "n_exact_activities": 1490,
+          "n_sampled_activities": 250,
+          "n_potent_inhibitors_exact": 197,
+          "n_potent_activators_exact": 0,
+          "n_weak_activators_lt50pct": 0
+        },
+        "pubchem_chembl_aids": 261,
+        "extra_esrra_agonist_aids": 0,
+        "excluded_offtarget_accessions_count": 0,
+        "excluded_offtarget_accessions": {},
+        "excluded_inactive_rows": 8,
+        "excluded_inconclusive_rows": 40,
+        "excluded_noninhib_stdtype_rows": 13,
+        "quantitative_active_records": 1109,
+        "unique_parent_cids": 991
+      },
+      "PDGFRA": {
+        "uniprot_target": "P16234",
+        "chembl_target_id": "CHEMBL2007",
+        "upstream_w1c_ref": {
+          "target_chembl_id": "CHEMBL2007",
+          "n_exact_activities": 5975,
+          "n_sampled_activities": 250,
+          "n_potent_inhibitors_exact": 171,
+          "n_potent_activators_exact": 0,
+          "n_weak_activators_lt50pct": 0
+        },
+        "pubchem_chembl_aids": 1155,
+        "extra_esrra_agonist_aids": 0,
+        "excluded_offtarget_accessions_count": 518,
+        "excluded_offtarget_accessions": {
+          "P09619": 517,
+          "Q96SW2": 1
+        },
+        "excluded_inactive_rows": 137,
+        "excluded_inconclusive_rows": 84,
+        "excluded_noninhib_stdtype_rows": 87,
+        "quantitative_active_records": 1510,
+        "unique_parent_cids": 1234
+      },
+      "FAP": {
+        "uniprot_target": "Q12884",
+        "chembl_target_id": "CHEMBL4683",
+        "upstream_w1c_ref": {
+          "target_chembl_id": "CHEMBL4683",
+          "n_exact_activities": 958,
+          "n_sampled_activities": 250,
+          "n_potent_inhibitors_exact": 179,
+          "n_potent_activators_exact": 0,
+          "n_weak_activators_lt50pct": 0
+        },
+        "pubchem_chembl_aids": 123,
+        "extra_esrra_agonist_aids": 0,
+        "excluded_offtarget_accessions_count": 0,
+        "excluded_offtarget_accessions": {},
+        "excluded_inactive_rows": 0,
+        "excluded_inconclusive_rows": 20,
+        "excluded_noninhib_stdtype_rows": 2,
+        "quantitative_active_records": 736,
+        "unique_parent_cids": 656
+      },
+      "ESRRA": {
+        "uniprot_target": "P11474",
+        "chembl_target_id": "CHEMBL3429",
+        "upstream_w1c_ref": {
+          "target_chembl_id": "CHEMBL3429",
+          "n_exact_activities": 525,
+          "n_sampled_activities": 250,
+          "n_potent_inhibitors_exact": 100,
+          "n_potent_activators_exact": 3,
+          "n_weak_activators_lt50pct": 0
+        },
+        "pubchem_chembl_aids": 102,
+        "extra_esrra_agonist_aids": 10,
+        "excluded_offtarget_accessions_count": 42320,
+        "excluded_offtarget_accessions": {
+          "P40337": 46,
+          "Q96SW2": 1,
+          "BAH12398": 14,
+          "NP_000955": 18,
+          "NP_000956": 19,
+          "NP_000957": 19,
+          "NP_001001523": 14,
+          "NP_001025174": 14,
+          "NP_001123574": 14,
+          "NP_001127757": 14,
+          "NP_002934": 14,
+          "NP_002948": 25,
+          "NP_003880": 14,
+          "NP_004124": 14,
+          "NP_004950": 18,
+          "NP_005645": 20,
+          "NP_006177": 20,
+          "NP_009052": 14,
+          "NP_775290": 14,
+          "AAI32976": 14,
+          "BAH02303": 14,
+          "CAI10960": 18,
+          "NP_000116": 14,
+          "NP_000367": 17,
+          "NP_000452": 14,
+          "NP_000466": 14,
+          "NP_000917": 14,
+          "NP_001001928": 14,
+          "NP_001009598": 17,
+          "NP_001019265": 14,
+          "NP_001035365": 14,
+          "NP_001070941": 14,
+          "NP_001120834": 14,
+          "NP_001138627": 15,
+          "NP_001159576": 14,
+          "NP_002126": 15,
+          "NP_003260": 14,
+          "NP_003289": 14,
+          "NP_003813": 14,
+          "NP_004442": 14,
+          "NP_004443": 14,
+          "NP_005028": 14,
+          "NP_005117": 14,
+          "NP_008845": 14,
+          "NP_044650": 14,
+          "NP_055064": 14,
+          "NP_068370": 14,
+          "NP_068804": 14,
+          "NP_803184": 14,
+          "NP_955366": 14,
+          "ADZ17378": 41400,
+          "P03372": 62,
+          "O95718": 52,
+          "P62508": 34
+        },
+        "excluded_inactive_rows": 50,
+        "excluded_inconclusive_rows": 4,
+        "excluded_noninhib_stdtype_rows": 3,
+        "quantitative_active_records": 344,
+        "unique_parent_cids": 283
+      }
+    },
+    "exp_offtarget_cids_queried": 71,
+    "exp_offtarget_cids_with_hits": 61,
+    "hub_summaries": {
+      "SMAD3": {
+        "mode": "INHIBITION",
+        "tissue_selectivity": {
+          "muscle_tpm": 27.01,
+          "m_to_cns": 1.883,
+          "m_to_vasc": 0.694,
+          "pdb": "1MK2/1MJS"
+        },
+        "unique_compounds_measured": 13,
+        "clean_pains_brenk_zero": 9,
+        "rejected_pains_or_brenk": 4,
+        "quarantined_unit_outliers_count": 0,
+        "quarantined_unit_outliers": [],
+        "excluded_promiscuous_or_toxic_artifacts": [],
+        "esrra_excluded_inverse_agonists_or_nonagonists": 0,
+        "esrra_public_hts_verdict": null,
+        "smad3_mechanism_verdict": "NO_DIRECT_MH2_PERIPHERAL_SMALL_MOLECULE_LEAD_FOUND: All ChEMBL/PubChem SMAD3 rows derive from cellular reporter/p-SMAD3 assays with zero direct MH2 binding; top clean compound CHEMBL5271361 (CID 171344630, 30 nM) is a resorcylic macrocyclic enone lactone inhibiting STAT6 (79.0 nM, 2.6x) with CNS_MPO=3.86 > 3.5.",
+        "smad3_cellular_pathway_reference_only": [
+          {
+            "pubchem_cid": 171344630,
+            "pref_name": "CHEMBL5271361",
+            "median_value_nM": 30.0,
+            "median_pchembl": 7.523,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 2,
+            "MW": 366.84,
+            "cLogP": 4.17,
+            "TPSA": 83.8,
+            "CNS_MPO": 3.86,
+            "QED": 0.673,
+            "SA_Score": 4.19,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "HIGH",
+            "ddi_flags": "Pathway_OffTarget_STAT6=79.0nM(Active)",
+            "exp_offtarget_min_nM": {
+              "STAT6": 79.0
+            },
+            "exp_offtarget_outcomes": {
+              "STAT6": "Active"
+            },
+            "smiles": "CC1C(CC/C=C(/C(=O)C2=C(CC(=O)O1)C(=C(C=C2O)O)Cl)\\C)(C)C",
+            "murcko_scaffold": "O=C1Cc2ccccc2C(=O)C=CCCCCO1"
+          },
+          {
+            "pubchem_cid": 171391781,
+            "pref_name": "CHEMBL5410106",
+            "median_value_nM": 68.0,
+            "median_pchembl": 7.167,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 368.81,
+            "cLogP": 2.76,
+            "TPSA": 104.1,
+            "CNS_MPO": 4.26,
+            "QED": 0.608,
+            "SA_Score": 4.56,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "HIGH",
+            "ddi_flags": "Pathway_OffTarget_STAT6=50.0nM(Active)",
+            "exp_offtarget_min_nM": {
+              "STAT6": 50.0
+            },
+            "exp_offtarget_outcomes": {
+              "STAT6": "Active"
+            },
+            "smiles": "C[C@@H]1[C@H](OC(=O)CC2=C(C(=CC(=C2Cl)O)O)C(=O)/C(=C/C[C@@H]1O)/C)C",
+            "murcko_scaffold": "O=C1Cc2ccccc2C(=O)C=CCCCCO1"
+          },
+          {
+            "pubchem_cid": 172468999,
+            "pref_name": "CHEMBL5439266",
+            "median_value_nM": 68.0,
+            "median_pchembl": 7.167,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 368.81,
+            "cLogP": 2.76,
+            "TPSA": 104.1,
+            "CNS_MPO": 4.26,
+            "QED": 0.608,
+            "SA_Score": 4.56,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "HIGH",
+            "ddi_flags": "Pathway_OffTarget_STAT6=64.0nM(Active)",
+            "exp_offtarget_min_nM": {
+              "STAT6": 64.0
+            },
+            "exp_offtarget_outcomes": {
+              "STAT6": "Active"
+            },
+            "smiles": "C[C@@H]1[C@H](OC(=O)CC2=C(C(=CC(=C2Cl)O)O)C(=O)/C(=C\\C[C@@H]1O)/C)C",
+            "murcko_scaffold": "O=C1Cc2ccccc2C(=O)C=CCCCCO1"
+          }
+        ],
+        "eligible_clean_le_1000nM": 9,
+        "eligible_clean_le_100nM": 5,
+        "peripheral_cns_mpo_le_3_5_le_100nM": 0,
+        "peripheral_cns_mpo_le_3_5_le_1000nM": 0,
+        "peripheral_low_ddi_le_100nM": 0,
+        "unique_murcko_scaffolds_le_100nM": 1,
+        "hydroxamate_zbg_fraction_in_le100nM": 0.0,
+        "opentargets_clinical_drugs_count": 0,
+        "opentargets_black_box_or_withdrawn": [],
+        "top_clean_diverse_leads": []
+      },
+      "MMP14": {
+        "mode": "INHIBITION",
+        "tissue_selectivity": {
+          "muscle_tpm": 11.6,
+          "m_to_cns": 1.724,
+          "m_to_vasc": 0.05,
+          "pdb": "1BQQ/3MA2 (Catalytic Zn2+) + 3C7X (PEX)"
+        },
+        "unique_compounds_measured": 991,
+        "clean_pains_brenk_zero": 238,
+        "rejected_pains_or_brenk": 753,
+        "quarantined_unit_outliers_count": 0,
+        "quarantined_unit_outliers": [],
+        "excluded_promiscuous_or_toxic_artifacts": [],
+        "esrra_excluded_inverse_agonists_or_nonagonists": 0,
+        "esrra_public_hts_verdict": null,
+        "smad3_mechanism_verdict": null,
+        "smad3_cellular_pathway_reference_only": [],
+        "eligible_clean_le_1000nM": 53,
+        "eligible_clean_le_100nM": 11,
+        "peripheral_cns_mpo_le_3_5_le_100nM": 8,
+        "peripheral_cns_mpo_le_3_5_le_1000nM": 18,
+        "peripheral_low_ddi_le_100nM": 2,
+        "unique_murcko_scaffolds_le_100nM": 7,
+        "hydroxamate_zbg_fraction_in_le100nM": 0.0,
+        "opentargets_clinical_drugs_count": 2,
+        "opentargets_black_box_or_withdrawn": [],
+        "top_clean_diverse_leads": [
+          {
+            "pubchem_cid": 52951971,
+            "pref_name": "(1S,2R,3R)-1-(6-Chloro-4H-thieno[3,2-b]indole-2-sulfonylamino)-2-methyl-3-phenylcyclopropanecarboxylic Acid",
+            "median_value_nM": 17.0,
+            "median_pchembl": 7.77,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 460.96,
+            "cLogP": 4.57,
+            "TPSA": 99.3,
+            "CNS_MPO": 2.35,
+            "QED": 0.406,
+            "SA_Score": 3.76,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "LOW_RULE_BASED_NO_EXP_DATA",
+            "ddi_flags": "None_flagged_rule_based_untested",
+            "exp_offtarget_min_nM": {},
+            "exp_offtarget_outcomes": {},
+            "smiles": "C[C@@H]1[C@@H]([C@@]1(C(=O)O)NS(=O)(=O)C2=CC3=C(S2)C4=C(N3)C=C(C=C4)Cl)C5=CC=CC=C5",
+            "murcko_scaffold": "O=S(=O)(NC1CC1c1ccccc1)c1cc2[nH]c3ccccc3c2s1"
+          },
+          {
+            "pubchem_cid": 44397377,
+            "pref_name": "(S)-2-{4''-[(5-Methoxy-benzofuran-2-carbonyl)-amino]-biphenyl-4-sulfonylamino}-3-methyl-butyric acid",
+            "median_value_nM": 1.5,
+            "median_pchembl": 8.824,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 522.58,
+            "cLogP": 4.75,
+            "TPSA": 134.9,
+            "CNS_MPO": 1.29,
+            "QED": 0.289,
+            "SA_Score": 2.73,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "HIGH",
+            "ddi_flags": "Pgp_efflux_size_polarity_flag; MMP_Isoform_OffTarget_MMP2=1.9nM",
+            "exp_offtarget_min_nM": {
+              "MMP2": 1.9
+            },
+            "exp_offtarget_outcomes": {
+              "MMP2": "Active"
+            },
+            "smiles": "CC(C)[C@@H](C(=O)O)NS(=O)(=O)C1=CC=C(C=C1)C2=CC=C(C=C2)NC(=O)C3=CC4=C(O3)C=CC(=C4)OC",
+            "murcko_scaffold": "O=C(Nc1ccc(-c2ccccc2)cc1)c1cc2ccccc2o1"
+          },
+          {
+            "pubchem_cid": 46882679,
+            "pref_name": "(1S,2R,3R)-1-(5-(4-chlorophenyl)thiophene-2-sulfonamido)-2-methyl-3-phenylcyclopropanecarboxylic acid",
+            "median_value_nM": 19.0,
+            "median_pchembl": 7.721,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 447.96,
+            "cLogP": 4.6,
+            "TPSA": 83.5,
+            "CNS_MPO": 3.07,
+            "QED": 0.578,
+            "SA_Score": 3.37,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "HIGH",
+            "ddi_flags": "Cartilage_Aggrecanase_OffTarget_ADAMTS5=21.0nM(1.11x_MMP14)",
+            "exp_offtarget_min_nM": {
+              "ADAMTS5": 21.0,
+              "MMP1": 4000.0
+            },
+            "exp_offtarget_outcomes": {
+              "ADAMTS5": "Active",
+              "MMP1": "Active"
+            },
+            "smiles": "C[C@@H]1[C@@H]([C@@]1(C(=O)O)NS(=O)(=O)C2=CC=C(S2)C3=CC=C(C=C3)Cl)C4=CC=CC=C4",
+            "murcko_scaffold": "O=S(=O)(NC1CC1c1ccccc1)c1ccc(-c2ccccc2)s1"
+          },
+          {
+            "pubchem_cid": 44123600,
+            "pref_name": "(2r)-({[5-(4-Ethoxyphenyl)thiophen-2-Yl]sulfonyl}amino){1-[(1-Methylethoxy)carbonyl]piperidin-4-Yl}ethanoic Acid",
+            "median_value_nM": 91.0,
+            "median_pchembl": 7.041,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 510.63,
+            "cLogP": 3.8,
+            "TPSA": 122.2,
+            "CNS_MPO": 2.2,
+            "QED": 0.526,
+            "SA_Score": 3.04,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "HIGH",
+            "ddi_flags": "Pgp_efflux_size_polarity_flag; MMP_Isoform_OffTarget_MMP2=0.2nM; MMP_Isoform_OffTarget_MMP9=10.0nM; MMP_Isoform_OffTarget_MMP13=0.2nM",
+            "exp_offtarget_min_nM": {
+              "MMP13": 0.19,
+              "MMP1": 4540.0,
+              "MMP2": 0.2,
+              "MMP9": 10.0
+            },
+            "exp_offtarget_outcomes": {
+              "MMP13": "Active",
+              "MMP1": "Active",
+              "MMP2": "Active",
+              "MMP9": "Active"
+            },
+            "smiles": "CCOC1=CC=C(C=C1)C2=CC=C(S2)S(=O)(=O)N[C@H](C3CCN(CC3)C(=O)OC(C)C)C(=O)O",
+            "murcko_scaffold": "O=S(=O)(NCC1CCNCC1)c1ccc(-c2ccccc2)s1"
+          },
+          {
+            "pubchem_cid": 52951969,
+            "pref_name": "(1S,2R,3R)-1-[(10-chloro-3-thia-1,7-diazatricyclo[6.4.0.02,6]dodeca-2(6),4,7,9,11-pentaen-4-yl)sulfonylamino]-2-methyl-3-phenylcyclopropane-1-carboxylic acid",
+            "median_value_nM": 100.0,
+            "median_pchembl": 7.0,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 461.95,
+            "cLogP": 3.74,
+            "TPSA": 100.8,
+            "CNS_MPO": 3.18,
+            "QED": 0.471,
+            "SA_Score": 4.02,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "HIGH",
+            "ddi_flags": "Aromatic_N_CYP3A4_check; Cartilage_Aggrecanase_OffTarget_ADAMTS5=23.0nM(0.23x_MMP14)",
+            "exp_offtarget_min_nM": {
+              "MMP1": 1500.0,
+              "ADAMTS5": 23.0
+            },
+            "exp_offtarget_outcomes": {
+              "MMP1": "Active",
+              "ADAMTS5": "Active"
+            },
+            "smiles": "C[C@@H]1[C@@H]([C@@]1(C(=O)O)NS(=O)(=O)C2=CC3=C(S2)N4C=CC(=CC4=N3)Cl)C5=CC=CC=C5",
+            "murcko_scaffold": "O=S(=O)(NC1CC1c1ccccc1)c1cc2nc3ccccn3c2s1"
+          }
+        ]
+      },
+      "PDGFRA": {
+        "mode": "INHIBITION",
+        "tissue_selectivity": {
+          "muscle_tpm": 5.15,
+          "m_to_cns": 0.295,
+          "m_to_vasc": 0.074,
+          "pdb": "5GRN/6JOL"
+        },
+        "unique_compounds_measured": 1234,
+        "clean_pains_brenk_zero": 777,
+        "rejected_pains_or_brenk": 457,
+        "quarantined_unit_outliers_count": 0,
+        "quarantined_unit_outliers": [],
+        "excluded_promiscuous_or_toxic_artifacts": [
+          {
+            "pubchem_cid": 44259,
+            "pref_name": "Staurosporine",
+            "median_value_nM": 0.6,
+            "reason": "Staurosporine: pan-kinome promiscuous nanomolar toxin excluded from PDGFRA leads."
+          },
+          {
+            "pubchem_cid": 11540687,
+            "pref_name": "Dasatinib Monohydrate",
+            "median_value_nM": 9.9,
+            "reason": "Artifact/toxin keyword match ('dasatinib') excluded from geriatric leads."
+          }
+        ],
+        "esrra_excluded_inverse_agonists_or_nonagonists": 0,
+        "esrra_public_hts_verdict": null,
+        "smad3_mechanism_verdict": null,
+        "smad3_cellular_pathway_reference_only": [],
+        "eligible_clean_le_1000nM": 451,
+        "eligible_clean_le_100nM": 278,
+        "peripheral_cns_mpo_le_3_5_le_100nM": 201,
+        "peripheral_cns_mpo_le_3_5_le_1000nM": 285,
+        "peripheral_low_ddi_le_100nM": 20,
+        "unique_murcko_scaffolds_le_100nM": 164,
+        "hydroxamate_zbg_fraction_in_le100nM": 0.0,
+        "opentargets_clinical_drugs_count": 33,
+        "opentargets_black_box_or_withdrawn": [
+          {
+            "drug_id": "CHEMBL477772",
+            "name": "PAZOPANIB",
+            "drug_type": "Small molecule",
+            "max_stage": "APPROVAL",
+            "withdrawn": false,
+            "black_box_warning": true,
+            "warning_types": [
+              "Black Box Warning"
+            ],
+            "moas": [
+              "Macrophage colony stimulating factor receptor inhibitor",
+              "Stem cell growth factor receptor inhibitor",
+              "Tyrosine-protein kinase LCK inhibitor",
+              "Fibroblast growth factor receptor 3 inhibitor",
+              "Fibroblast growth factor receptor 1 inhibitor",
+              "Platelet-derived growth factor receptor inhibitor",
+              "Vascular endothelial growth factor receptor inhibitor",
+              "Tyrosine-protein kinase ITK/TSK inhibitor"
+            ]
+          },
+          {
+            "drug_id": "CHEMBL1567",
+            "name": "SUNITINIB MALATE",
+            "drug_type": "Small molecule",
+            "max_stage": "APPROVAL",
+            "withdrawn": false,
+            "black_box_warning": true,
+            "warning_types": [
+              "Black Box Warning"
+            ],
+            "moas": [
+              "Macrophage colony stimulating factor receptor inhibitor",
+              "Stem cell growth factor receptor inhibitor",
+              "Tyrosine-protein kinase receptor FLT3 inhibitor",
+              "Platelet-derived growth factor receptor inhibitor",
+              "Vascular endothelial growth factor receptor inhibitor",
+              "Tyrosine-protein kinase receptor RET inhibitor"
+            ]
+          },
+          {
+            "drug_id": "CHEMBL535",
+            "name": "SUNITINIB",
+            "drug_type": "Small molecule",
+            "max_stage": "APPROVAL",
+            "withdrawn": false,
+            "black_box_warning": true,
+            "warning_types": [
+              "Black Box Warning"
+            ],
+            "moas": [
+              "Macrophage colony stimulating factor receptor inhibitor",
+              "Stem cell growth factor receptor inhibitor",
+              "Tyrosine-protein kinase receptor FLT3 inhibitor",
+              "Platelet-derived growth factor receptor inhibitor",
+              "Vascular endothelial growth factor receptor inhibitor",
+              "Tyrosine-protein kinase receptor RET inhibitor",
+              "Vascular endothelial growth factor receptor 2 inhibitor",
+              "Platelet-derived growth factor receptor beta inhibitor",
+              "Platelet-derived growth factor receptor alpha inhibitor",
+              "Vascular endothelial growth factor receptor 1 inhibitor",
+              "Vascular endothelial growth factor receptor 3 inhibitor"
+            ]
+          },
+          {
+            "drug_id": "CHEMBL1201733",
+            "name": "PAZOPANIB HYDROCHLORIDE",
+            "drug_type": "Small molecule",
+            "max_stage": "APPROVAL",
+            "withdrawn": false,
+            "black_box_warning": true,
+            "warning_types": [
+              "Black Box Warning"
+            ],
+            "moas": [
+              "Macrophage colony stimulating factor receptor inhibitor",
+              "Stem cell growth factor receptor inhibitor",
+              "Tyrosine-protein kinase LCK inhibitor",
+              "Fibroblast growth factor receptor 3 inhibitor",
+              "Fibroblast growth factor receptor 1 inhibitor",
+              "Platelet-derived growth factor receptor inhibitor",
+              "Vascular endothelial growth factor receptor inhibitor",
+              "Tyrosine-protein kinase ITK/TSK inhibitor"
+            ]
+          },
+          {
+            "drug_id": "CHEMBL1946170",
+            "name": "REGORAFENIB",
+            "drug_type": "Small molecule",
+            "max_stage": "APPROVAL",
+            "withdrawn": false,
+            "black_box_warning": true,
+            "warning_types": [
+              "Black Box Warning"
+            ],
+            "moas": [
+              "Tyrosine-protein kinase ABL inhibitor",
+              "Serine/threonine-protein kinase RAF inhibitor",
+              "Stem cell growth factor receptor inhibitor",
+              "Fibroblast growth factor receptor 1 inhibitor",
+              "MAP kinase p38 beta inhibitor",
+              "Fibroblast growth factor receptor 2 inhibitor",
+              "Tyrosine-protein kinase FRK inhibitor",
+              "Discoidin domain-containing receptor 2 inhibitor",
+              "Serine/threonine-protein kinase B-raf inhibitor",
+              "Tyrosine-protein kinase TIE-2 inhibitor",
+              "Platelet-derived growth factor receptor inhibitor",
+              "Vascular endothelial growth factor receptor inhibitor",
+              "Tyrosine-protein kinase receptor RET inhibitor",
+              "Ephrin type-A receptor 2 inhibitor",
+              "Nerve growth factor receptor Trk-A inhibitor"
+            ]
+          },
+          {
+            "drug_id": "CHEMBL576982",
+            "name": "QUIZARTINIB",
+            "drug_type": "Small molecule",
+            "max_stage": "APPROVAL",
+            "withdrawn": false,
+            "black_box_warning": true,
+            "warning_types": [
+              "Black Box Warning"
+            ],
+            "moas": [
+              "Macrophage colony stimulating factor receptor inhibitor",
+              "Tyrosine-protein kinase receptor FLT3 inhibitor",
+              "Stem cell growth factor receptor inhibitor",
+              "Platelet-derived growth factor receptor inhibitor",
+              "Tyrosine-protein kinase receptor RET inhibitor"
+            ]
+          }
+        ],
+        "top_clean_diverse_leads": [
+          {
+            "pubchem_cid": 135169350,
+            "pref_name": "trans-(1S,2S)-2-[[6-[(2-amino-3-chloro-4-pyridinyl)methoxy]-1,3-benzothiazol-2-yl]amino]cyclohexan-1-ol",
+            "median_value_nM": 1.3,
+            "median_pchembl": 8.886,
+            "standard_types": "Kd",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 404.92,
+            "cLogP": 4.22,
+            "TPSA": 93.3,
+            "CNS_MPO": 3.13,
+            "QED": 0.589,
+            "SA_Score": 3.33,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "LOW_RULE_BASED_NO_EXP_DATA",
+            "ddi_flags": "None_flagged_rule_based_untested",
+            "exp_offtarget_min_nM": {},
+            "exp_offtarget_outcomes": {},
+            "smiles": "C1CC[C@@H]([C@H](C1)NC2=NC3=C(S2)C=C(C=C3)OCC4=C(C(=NC=C4)N)Cl)O",
+            "murcko_scaffold": "c1cc(COc2ccc3nc(NC4CCCCC4)sc3c2)ccn1"
+          },
+          {
+            "pubchem_cid": 135405015,
+            "pref_name": "Schembl26928445",
+            "median_value_nM": 3.0,
+            "median_pchembl": 8.523,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 463.58,
+            "cLogP": 4.44,
+            "TPSA": 76.0,
+            "CNS_MPO": 2.79,
+            "QED": 0.41,
+            "SA_Score": 2.94,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "LOW_RULE_BASED_NO_EXP_DATA",
+            "ddi_flags": "None_flagged_rule_based_untested",
+            "exp_offtarget_min_nM": {},
+            "exp_offtarget_outcomes": {},
+            "smiles": "CCN1CCC(CC1)NC2=CC3=C(C=C2)NC(=C3C(=C4N=C5C=CC=CC5=N4)C6=CC=CC=C6)O",
+            "murcko_scaffold": "c1ccc(C(=C2N=c3ccccc3=N2)c2c[nH]c3ccc(NC4CCNCC4)cc23)cc1"
+          },
+          {
+            "pubchem_cid": 10060170,
+            "pref_name": "5,7-Dimethyl-3-thiophen-3-yl-quinoline",
+            "median_value_nM": 5.0,
+            "median_pchembl": 8.301,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 239.34,
+            "cLogP": 4.58,
+            "TPSA": 12.9,
+            "CNS_MPO": 3.21,
+            "QED": 0.605,
+            "SA_Score": 2.15,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "LOW_RULE_BASED_NO_EXP_DATA",
+            "ddi_flags": "None_flagged_rule_based_untested",
+            "exp_offtarget_min_nM": {},
+            "exp_offtarget_outcomes": {},
+            "smiles": "CC1=CC(=C2C=C(C=NC2=C1)C3=CSC=C3)C",
+            "murcko_scaffold": "c1ccc2ncc(-c3ccsc3)cc2c1"
+          },
+          {
+            "pubchem_cid": 135514617,
+            "pref_name": "5-(1-ethylpiperidin-4-yl)oxy-3-[(E)-(5-methoxybenzimidazol-2-ylidene)-phenylmethyl]-1H-indol-2-ol",
+            "median_value_nM": 17.0,
+            "median_pchembl": 7.77,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 494.6,
+            "cLogP": 4.42,
+            "TPSA": 82.4,
+            "CNS_MPO": 2.92,
+            "QED": 0.416,
+            "SA_Score": 3.01,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "LOW_RULE_BASED_NO_EXP_DATA",
+            "ddi_flags": "None_flagged_rule_based_untested",
+            "exp_offtarget_min_nM": {},
+            "exp_offtarget_outcomes": {},
+            "smiles": "CCN1CCC(CC1)OC2=CC3=C(C=C2)NC(=C3/C(=C/4\\N=C5C=CC(=CC5=N4)OC)/C6=CC=CC=C6)O",
+            "murcko_scaffold": "c1ccc(C(=C2N=c3ccccc3=N2)c2c[nH]c3ccc(OC4CCNCC4)cc23)cc1"
+          },
+          {
+            "pubchem_cid": 6539985,
+            "pref_name": "1-[4-(4-Aminothieno[2,3-d]pyrimidin-5-yl)phenyl]-3-(3-methylphenyl)urea",
+            "median_value_nM": 48.0,
+            "median_pchembl": 7.319,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": false,
+            "n_measurements": 1,
+            "MW": 375.46,
+            "cLogP": 4.89,
+            "TPSA": 92.9,
+            "CNS_MPO": 3.01,
+            "QED": 0.475,
+            "SA_Score": 2.14,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "LOW_RULE_BASED_NO_EXP_DATA",
+            "ddi_flags": "None_flagged_rule_based_untested",
+            "exp_offtarget_min_nM": {},
+            "exp_offtarget_outcomes": {},
+            "smiles": "CC1=CC(=CC=C1)NC(=O)NC2=CC=C(C=C2)C3=CSC4=NC=NC(=C34)N",
+            "murcko_scaffold": "O=C(Nc1ccccc1)Nc1ccc(-c2csc3ncncc23)cc1"
+          }
+        ]
+      },
+      "FAP": {
+        "mode": "INHIBITION",
+        "tissue_selectivity": {
+          "muscle_tpm": 1.11,
+          "m_to_cns": 1.742,
+          "m_to_vasc": 0.049,
+          "pdb": "1Z68/37UT"
+        },
+        "unique_compounds_measured": 656,
+        "clean_pains_brenk_zero": 377,
+        "rejected_pains_or_brenk": 279,
+        "quarantined_unit_outliers_count": 0,
+        "quarantined_unit_outliers": [],
+        "excluded_promiscuous_or_toxic_artifacts": [],
+        "esrra_excluded_inverse_agonists_or_nonagonists": 0,
+        "esrra_public_hts_verdict": null,
+        "smad3_mechanism_verdict": null,
+        "smad3_cellular_pathway_reference_only": [],
+        "eligible_clean_le_1000nM": 87,
+        "eligible_clean_le_100nM": 52,
+        "peripheral_cns_mpo_le_3_5_le_100nM": 6,
+        "peripheral_cns_mpo_le_3_5_le_1000nM": 9,
+        "peripheral_low_ddi_le_100nM": 0,
+        "unique_murcko_scaffolds_le_100nM": 20,
+        "hydroxamate_zbg_fraction_in_le100nM": 0.0,
+        "opentargets_clinical_drugs_count": 3,
+        "opentargets_black_box_or_withdrawn": [],
+        "top_clean_diverse_leads": [
+          {
+            "pubchem_cid": 177383069,
+            "pref_name": "CHEMBL5566659",
+            "median_value_nM": 1.77,
+            "median_pchembl": 8.752,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": true,
+            "n_measurements": 1,
+            "MW": 466.42,
+            "cLogP": 0.79,
+            "TPSA": 135.8,
+            "CNS_MPO": 3.41,
+            "QED": 0.523,
+            "SA_Score": 4.02,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "MODERATE",
+            "ddi_flags": "Pgp_efflux_size_polarity_flag; Prolyl_Check_DPP4=10000.0nM(Unspecified_possible_censored_gt10uM); Prolyl_Check_DPP8=10000.0nM(Unspecified_possible_censored_gt10uM); Prolyl_Check_DPP9=10000.0nM(Unspecified_possible_censored_gt10uM); Prolyl_Check_PREP=10000.0nM(Unspecified_possible_censored_gt10uM)",
+            "exp_offtarget_min_nM": {
+              "DPP4": 10000.0,
+              "DPP8": 10000.0,
+              "DPP9": 10000.0,
+              "PREP": 10000.0
+            },
+            "exp_offtarget_outcomes": {
+              "DPP4": "Unspecified",
+              "DPP8": "Unspecified",
+              "DPP9": "Unspecified",
+              "PREP": "Unspecified"
+            },
+            "smiles": "C1[C@H](N(CC1(F)F)C(=O)CNC(=O)C2=C3C=C(C=CC3=NC=C2)OC[C@@H]([C@H](CF)O)O)C#N",
+            "murcko_scaffold": "O=C(NCC(=O)N1CCCC1)c1ccnc2ccccc12"
+          },
+          {
+            "pubchem_cid": 162651302,
+            "pref_name": "N-[2-[(2S)-2-cyano-4,4-difluoropyrrolidin-1-yl]-2-oxoethyl]-2-[(2-naphthalen-2-ylphenyl)methyl]-1,3-thiazole-4-carboxamide",
+            "median_value_nM": 4.0,
+            "median_pchembl": 8.398,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": true,
+            "n_measurements": 1,
+            "MW": 516.57,
+            "cLogP": 5.04,
+            "TPSA": 86.1,
+            "CNS_MPO": 2.83,
+            "QED": 0.389,
+            "SA_Score": 3.3,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "MODERATE",
+            "ddi_flags": "HIGH_CLOGP_METAB_RISK(cLogP=5.04>5.0); Prolyl_Check_DPP4=100000.0nM(Unspecified_possible_censored_gt10uM); Prolyl_OffTarget_PREP=26.0nM(Active)",
+            "exp_offtarget_min_nM": {
+              "DPP4": 100000.0,
+              "PREP": 26.0
+            },
+            "exp_offtarget_outcomes": {
+              "DPP4": "Unspecified",
+              "PREP": "Active"
+            },
+            "smiles": "C1[C@H](N(CC1(F)F)C(=O)CNC(=O)C2=CSC(=N2)CC3=CC=CC=C3C4=CC5=CC=CC=C5C=C4)C#N",
+            "murcko_scaffold": "O=C(NCC(=O)N1CCCC1)c1csc(Cc2ccccc2-c2ccc3ccccc3c2)n1"
+          },
+          {
+            "pubchem_cid": 155754752,
+            "pref_name": "N-[2-[(2S)-2-cyano-4,4-difluoropyrrolidin-1-yl]-2-oxoethyl]-2-[[4-(trifluoromethyl)phenyl]sulfanylmethyl]-1,3-thiazole-4-carboxamide",
+            "median_value_nM": 11.0,
+            "median_pchembl": 7.959,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": true,
+            "n_measurements": 1,
+            "MW": 490.48,
+            "cLogP": 3.94,
+            "TPSA": 86.1,
+            "CNS_MPO": 3.46,
+            "QED": 0.49,
+            "SA_Score": 3.44,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "MODERATE",
+            "ddi_flags": "Prolyl_Check_DPP4=100000.0nM(Unspecified_possible_censored_gt10uM); Prolyl_OffTarget_PREP=508.0nM(Active)",
+            "exp_offtarget_min_nM": {
+              "DPP4": 100000.0,
+              "PREP": 508.0
+            },
+            "exp_offtarget_outcomes": {
+              "DPP4": "Unspecified",
+              "PREP": "Active"
+            },
+            "smiles": "C1[C@H](N(CC1(F)F)C(=O)CNC(=O)C2=CSC(=N2)CSC3=CC=C(C=C3)C(F)(F)F)C#N",
+            "murcko_scaffold": "O=C(NCC(=O)N1CCCC1)c1csc(CSc2ccccc2)n1"
+          },
+          {
+            "pubchem_cid": 155754787,
+            "pref_name": "N-[2-[(2S)-2-cyano-4,4-difluoropyrrolidin-1-yl]-2-oxoethyl]-2-[[4-(4-cyanophenyl)phenyl]methyl]-1,3-thiazole-4-carboxamide",
+            "median_value_nM": 12.0,
+            "median_pchembl": 7.921,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": true,
+            "n_measurements": 1,
+            "MW": 491.52,
+            "cLogP": 3.76,
+            "TPSA": 109.9,
+            "CNS_MPO": 2.97,
+            "QED": 0.565,
+            "SA_Score": 3.3,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "MODERATE",
+            "ddi_flags": "Prolyl_Check_DPP4=100000.0nM(Unspecified_possible_censored_gt10uM); Prolyl_OffTarget_PREP=103.0nM(Active)",
+            "exp_offtarget_min_nM": {
+              "DPP4": 100000.0,
+              "PREP": 103.0
+            },
+            "exp_offtarget_outcomes": {
+              "DPP4": "Unspecified",
+              "PREP": "Active"
+            },
+            "smiles": "C1[C@H](N(CC1(F)F)C(=O)CNC(=O)C2=CSC(=N2)CC3=CC=C(C=C3)C4=CC=C(C=C4)C#N)C#N",
+            "murcko_scaffold": "O=C(NCC(=O)N1CCCC1)c1csc(Cc2ccc(-c3ccccc3)cc2)n1"
+          },
+          {
+            "pubchem_cid": 155754849,
+            "pref_name": "N-[2-[(2S)-2-cyano-4,4-difluoropyrrolidin-1-yl]-2-oxoethyl]-2-[(3,4-dichlorophenyl)sulfonylmethyl]-1,3-thiazole-4-carboxamide",
+            "median_value_nM": 19.0,
+            "median_pchembl": 7.721,
+            "standard_types": "IC50",
+            "activity_outcomes": "Active",
+            "unspecified_only": false,
+            "has_unknown_origin_species": true,
+            "n_measurements": 1,
+            "MW": 523.37,
+            "cLogP": 2.91,
+            "TPSA": 120.2,
+            "CNS_MPO": 3.38,
+            "QED": 0.622,
+            "SA_Score": 3.47,
+            "pains_brenk_alerts": 0,
+            "has_hydroxamic_acid": false,
+            "has_boronic_acid": false,
+            "ddi_risk_level": "MODERATE",
+            "ddi_flags": "Pgp_efflux_size_polarity_flag; Prolyl_Check_DPP4=100000.0nM(Unspecified_possible_censored_gt10uM); Prolyl_OffTarget_PREP=368.0nM(Active)",
+            "exp_offtarget_min_nM": {
+              "DPP4": 100000.0,
+              "PREP": 368.0
+            },
+            "exp_offtarget_outcomes": {
+              "DPP4": "Unspecified",
+              "PREP": "Active"
+            },
+            "smiles": "C1[C@H](N(CC1(F)F)C(=O)CNC(=O)C2=CSC(=N2)CS(=O)(=O)C3=CC(=C(C=C3)Cl)Cl)C#N",
+            "murcko_scaffold": "O=C(NCC(=O)N1CCCC1)c1csc(CS(=O)(=O)c2ccccc2)n1"
+          }
+        ]
+      },
+      "ESRRA": {
+        "mode": "AGONIST_ONLY",
+        "tissue_selectivity": {
+          "muscle_tpm": 108.19,
+          "m_to_cns": 2.425,
+          "m_to_vasc": 3.883,
+          "pdb": "3D24/1XB7 (3K6P BANNED)"
+        },
+        "unique_compounds_measured": 283,
+        "clean_pains_brenk_zero": 55,
+        "rejected_pains_or_brenk": 228,
+        "quarantined_unit_outliers_count": 3,
+        "quarantined_unit_outliers": [
+          {
+            "pubchem_cid": 5757,
+            "pref_name": "Estradiol",
+            "median_value_nM": 5.9,
+            "reason": "Steroid/bile-acid scaffold excluded from geriatric non-steroid lead optimization."
+          },
+          {
+            "pubchem_cid": 167274071,
+            "pref_name": "Synthesis of (6aR,6bS,7S,8aS,8bS,10R,11aR,12aS,12bS)-10-(4-((1H-indol-6-yl)methyl)phenyl)-7-hydroxy-8b-(2-hydroxyacetyl)-6a,8a-dimethyl-6a,6b,7,8,8a,8b,11a,12,12a,12b-decahydro-1H-naphtho[2',1':4,5]indeno[1,2-d][1,3]dioxolan-4(2H)-one",
+            "median_value_nM": 490.0,
+            "reason": "Steroid/bile-acid scaffold excluded from geriatric non-steroid lead optimization."
+          },
+          {
+            "pubchem_cid": 167274056,
+            "pref_name": "Synthesis of (2S,6aS,6bR,7S,8aS,8bS,10R,11aR,12aS,12bS)-10-(4-((3,4-dihydro-2H-benzo[b][1,4]oxazin-7-yl)methyl)phenyl)-2,6b-difluoro-7-hydroxy-8b-(2-hydroxyacetyl)-6a,8a-dimethyl-6a,6b,7,8,8a,8b,11a,12,12a,12b-decahydro-1H-naphtho[2',1':4,5]indeno[1,2-d][1,3]dioxolan-4(2H)-one",
+            "median_value_nM": 111.0,
+            "reason": "Steroid/bile-acid scaffold excluded from geriatric non-steroid lead optimization."
+          }
+        ],
+        "excluded_promiscuous_or_toxic_artifacts": [],
+        "esrra_excluded_inverse_agonists_or_nonagonists": 52,
+        "esrra_public_hts_verdict": "NO_CLEAN_NON_ARTIFACT_AGONIST_IN_PUBLIC_HTS: Zero clean direct P11474 agonists survived after removing off-target nuclear receptors (ESR1/ESRRG/ESRRB/Luciferase), Inconclusive rows, steroids, and toxic/promiscuous artifacts (Cerivastatin/PD-166285/Dasatinib). SLU-PP-332 (CID 5404083, 3D24 co-folding verified) is the sole mechanism-anchored probe and requires acylhydrazone bioisostere replacement.",
+        "smad3_mechanism_verdict": null,
+        "smad3_cellular_pathway_reference_only": [],
+        "eligible_clean_le_1000nM": 0,
+        "eligible_clean_le_100nM": 0,
+        "peripheral_cns_mpo_le_3_5_le_100nM": 0,
+        "peripheral_cns_mpo_le_3_5_le_1000nM": 0,
+        "peripheral_low_ddi_le_100nM": 0,
+        "unique_murcko_scaffolds_le_100nM": 0,
+        "hydroxamate_zbg_fraction_in_le100nM": 0.0,
+        "opentargets_clinical_drugs_count": 0,
+        "opentargets_black_box_or_withdrawn": [],
+        "top_clean_diverse_leads": []
+      }
+    },
+    "clinical_and_tool_benchmarks": [
+      {
+        "hub": "SMAD3",
+        "label": "SIS3",
+        "pubchem_cid": 16079005,
+        "MW": 490.0,
+        "cLogP": 5.28,
+        "TPSA": 56.6,
+        "CNS_MPO": 3.07,
+        "pains_brenk_alerts": 1,
+        "ddi_risk_level": "MODERATE",
+        "ddi_flags": "HIGH_CLOGP_METAB_RISK(cLogP=5.28>5.0)",
+        "exp_offtarget_min_nM": {},
+        "smiles": "CN1C(=C(C2=C1N=CC=C2)/C=C/C(=O)N3CCC4=CC(=C(C=C4C3)OC)OC)C5=CC=CC=C5.Cl"
+      },
+      {
+        "hub": "MMP14",
+        "label": "Marimastat",
+        "pubchem_cid": 119031,
+        "MW": 331.41,
+        "cLogP": -0.21,
+        "TPSA": 127.8,
+        "CNS_MPO": 4.0,
+        "pains_brenk_alerts": 1,
+        "ddi_risk_level": "HIGH",
+        "ddi_flags": "Pgp_efflux_size_polarity_flag; ZBG_Hydroxamate_MMP_Musculoskeletal_Risk; MMP_Isoform_OffTarget_MMP1=0.7nM; MMP_Isoform_OffTarget_MMP2=0.4nM; MMP_Isoform_OffTarget_MMP9=0.8nM; MMP_Isoform_OffTarget_MMP13=0.7nM",
+        "exp_offtarget_min_nM": {
+          "MMP1": 0.7,
+          "MMP2": 0.41,
+          "MMP13": 0.74,
+          "MMP9": 0.79,
+          "ADAMTS5": 10000.0
+        },
+        "smiles": "CC(C)C[C@H]([C@@H](C(=O)NO)O)C(=O)N[C@H](C(=O)NC)C(C)(C)C"
+      },
+      {
+        "hub": "MMP14",
+        "label": "Prinomastat",
+        "pubchem_cid": 466151,
+        "MW": 423.52,
+        "cLogP": 2.26,
+        "TPSA": 108.8,
+        "CNS_MPO": 4.29,
+        "pains_brenk_alerts": 1,
+        "ddi_risk_level": "HIGH",
+        "ddi_flags": "Pgp_efflux_size_polarity_flag; ZBG_Hydroxamate_MMP_Musculoskeletal_Risk; MMP_Isoform_OffTarget_MMP1=4.9nM; MMP_Isoform_OffTarget_MMP2=0.0nM; MMP_Isoform_OffTarget_MMP9=0.0nM; MMP_Isoform_OffTarget_MMP13=0.0nM",
+        "exp_offtarget_min_nM": {
+          "MMP1": 4.9,
+          "MMP2": 0.03,
+          "MMP9": 0.03,
+          "MMP13": 0.03
+        },
+        "smiles": "CC1([C@@H](N(CCS1)S(=O)(=O)C2=CC=C(C=C2)OC3=CC=NC=C3)C(=O)NO)C"
+      },
+      {
+        "hub": "PDGFRA",
+        "label": "Imatinib",
+        "pubchem_cid": 5291,
+        "MW": 493.62,
+        "cLogP": 4.59,
+        "TPSA": 86.3,
+        "CNS_MPO": 2.76,
+        "pains_brenk_alerts": 0,
+        "ddi_risk_level": "HIGH",
+        "ddi_flags": "Exp_CYP3A4_min=14300.0nM(>10uM;Unspecified); Exp_ABCB1_Pgp_min=580.0nM(Active/Unspecified); Aromatic_N_CYP3A4_check; Lipophilic_basic_amine_CYP3A4_substrate; Pgp_efflux_size_polarity_flag; MultiKinase_Hit_KIT=1.0nM; MultiKinase_Hit_PDGFRB=14.0nM; MultiKinase_Hit_ABL1=1.0nM; MultiKinase_Hit_CSF1R=10.0nM",
+        "exp_offtarget_min_nM": {
+          "PDGFRB": 14.0,
+          "CSF1R": 10.0,
+          "FLT3": 131.0,
+          "KIT": 1.0,
+          "ABL1": 1.0,
+          "ABCB1_Pgp": 580.0,
+          "KDR_VEGFR2": 10000.0,
+          "TGFBR1_ALK5": 10000.0,
+          "MAP3K7_TAK1": 10000.0,
+          "CYP3A4": 14300.0
+        },
+        "smiles": "CC1=C(C=C(C=C1)NC(=O)C2=CC=C(C=C2)CN3CCN(CC3)C)NC4=NC=CC(=N4)C5=CN=CC=C5"
+      },
+      {
+        "hub": "PDGFRA",
+        "label": "Avapritinib",
+        "pubchem_cid": 118023034,
+        "MW": 498.57,
+        "cLogP": 2.61,
+        "TPSA": 106.3,
+        "CNS_MPO": 3.55,
+        "pains_brenk_alerts": 0,
+        "ddi_risk_level": "MODERATE",
+        "ddi_flags": "Aromatic_N_CYP3A4_check; Pgp_efflux_size_polarity_flag; MultiKinase_Hit_KIT=0.2nM; MultiKinase_Hit_PDGFRB=22.0nM",
+        "exp_offtarget_min_nM": {
+          "KIT": 0.2,
+          "KDR_VEGFR2": 4952.0,
+          "PDGFRB": 22.0,
+          "ABL1": 2480.7
+        },
+        "smiles": "C[C@](C1=CC=C(C=C1)F)(C2=CN=C(N=C2)N3CCN(CC3)C4=NC=NN5C4=CC(=C5)C6=CN(N=C6)C)N"
+      },
+      {
+        "hub": "PDGFRA",
+        "label": "Nintedanib",
+        "pubchem_cid": 135423438,
+        "MW": 539.64,
+        "cLogP": 4.04,
+        "TPSA": 101.5,
+        "CNS_MPO": 2.85,
+        "pains_brenk_alerts": 1,
+        "ddi_risk_level": "HIGH",
+        "ddi_flags": "Exp_ABCB1_Pgp_min=276.0nM(Active); Pgp_efflux_size_polarity_flag; MultiKinase_Hit_KIT=2.7nM; MultiKinase_Hit_PDGFRB=1.8nM; MultiKinase_Hit_KDR_VEGFR2=1.0nM; MultiKinase_Hit_ABL1=10.0nM; MultiKinase_Hit_FLT3=0.4nM; MultiKinase_Hit_CSF1R=48.0nM",
+        "exp_offtarget_min_nM": {
+          "KDR_VEGFR2": 1.0,
+          "FLT3": 0.42,
+          "PDGFRB": 1.8,
+          "MAP3K7_TAK1": 4.1,
+          "KIT": 2.7,
+          "TGFBR1_ALK5": 1866.0,
+          "ABL1": 10.0,
+          "CSF1R": 48.0,
+          "ABCB1_Pgp": 276.0
+        },
+        "smiles": "CN1CCN(CC1)CC(=O)N(C)C2=CC=C(C=C2)N=C(C3=CC=CC=C3)C4=C(NC5=C4C=CC(=C5)C(=O)OC)O"
+      },
+      {
+        "hub": "FAP",
+        "label": "Talabostat",
+        "pubchem_cid": 6918572,
+        "MW": 214.07,
+        "cLogP": -1.03,
+        "TPSA": 86.8,
+        "CNS_MPO": 4.42,
+        "pains_brenk_alerts": 1,
+        "ddi_risk_level": "HIGH",
+        "ddi_flags": "Prolyl_OffTarget_DPP4=0.1nM(Active); Prolyl_OffTarget_DPP8=1.5nM(Active); Prolyl_OffTarget_DPP9=0.8nM(Active); Prolyl_OffTarget_PREP=35.0nM(Active/Unspecified)",
+        "exp_offtarget_min_nM": {
+          "DPP4": 0.1,
+          "PREP": 35.0,
+          "DPP8": 1.5,
+          "DPP9": 0.76
+        },
+        "smiles": "B([C@@H]1CCCN1C(=O)[C@H](C(C)C)N)(O)O"
+      },
+      {
+        "hub": "FAP",
+        "label": "UAMC-1110",
+        "pubchem_cid": 71621488,
+        "MW": 344.32,
+        "cLogP": 1.72,
+        "TPSA": 86.1,
+        "CNS_MPO": 5.83,
+        "pains_brenk_alerts": 0,
+        "ddi_risk_level": "MODERATE",
+        "ddi_flags": "Prolyl_OffTarget_DPP4=1000.0nM(Active/Unspecified)",
+        "exp_offtarget_min_nM": {
+          "DPP4": 1000.0,
+          "PREP": 1800.0,
+          "DPP9": 5500.0,
+          "DPP8": 4700.0
+        },
+        "smiles": "C1[C@H](N(CC1(F)F)C(=O)CNC(=O)C2=CC=NC3=CC=CC=C23)C#N"
+      },
+      {
+        "hub": "ESRRA",
+        "label": "SLU-PP-332",
+        "pubchem_cid": 5404083,
+        "MW": 290.32,
+        "cLogP": 3.31,
+        "TPSA": 61.7,
+        "CNS_MPO": 4.69,
+        "pains_brenk_alerts": 1,
+        "ddi_risk_level": "LOW_RULE_BASED_NO_EXP_DATA",
+        "ddi_flags": "None_flagged_rule_based_untested",
+        "exp_offtarget_min_nM": {},
+        "smiles": "C1=CC=C2C=C(C=CC2=C1)/C=N\\NC(=O)C3=CC=C(C=C3)O"
+      },
+      {
+        "hub": "ESRRA",
+        "label": "XCT790",
+        "pubchem_cid": 6918788,
+        "MW": 596.43,
+        "cLogP": 6.73,
+        "TPSA": 97.1,
+        "CNS_MPO": 2.6,
+        "pains_brenk_alerts": 1,
+        "ddi_risk_level": "MODERATE",
+        "ddi_flags": "HIGH_CLOGP_METAB_RISK(cLogP=6.73>5.0)",
+        "exp_offtarget_min_nM": {},
+        "smiles": "COC1=C(C=CC(=C1)/C=C(\\C#N)/C(=O)NC2=NN=C(S2)C(F)(F)F)OCC3=C(C=C(C=C3)C(F)(F)F)C(F)(F)F"
+      }
+    ],
+    "leads_grid_png": "workspace/03_chem_metabolomics/wave1c_branch2_leads_grid.png"
+  },
+  "single_cohort_metabolomics_and_ms2": {
+    "cross_cohort_pooling": false,
+    "latent_space_merging": false,
+    "bcaa_permanent_covariates_only": [
+      "L-Valine",
+      "Leucine"
+    ],
+    "bcaa_anti_collision_pmid": "39910243",
+    "ms2_panel_summary": {
+      "total_panel_entries": 9,
+      "msi_level_2a_verified_count": 4,
+      "in_silico_used": false,
+      "circular_self_matches_used": 0,
+      "self_or_mirror_hits_filtered_out": 6,
+      "insilico_lipidblast_hits_filtered_out": 0,
+      "min_authentic_nonself_cosine": 0.91,
+      "median_authentic_nonself_cosine": 0.9927,
+      "max_authentic_nonself_cosine": 0.9993,
+      "endpoint_probe": {
+        "mona": {
+          "reachable": true,
+          "http_status": 200
+        },
+        "gnps2": {
+          "reachable": false,
+          "error": "ReadTimeout: HTTPSConnectionPool(host='fastmasst.gnps2.org', port=443): Read timed out. (read timeout=8)"
+        }
+      },
+      "panel": [
+        {
+          "slug": "acetyl_l_carnitine",
+          "label": "Acetyl-L-carnitine",
+          "axis": "ESRRA_MITO_OXPHOS",
+          "formula": "C9H17NO4",
+          "neutral_monoisotopic_mass": 203.115758,
+          "inchi_key": "RDHQFKQIGNGIED-MRVPVSSYSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 204.123034,
+          "query_spectrum_excluded_id": "MoNA038501",
+          "gnps_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 10,
+            "self_or_mirror_excluded": 0,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 10,
+            "authentic_nonself_hits_count": 0,
+            "top_authentic_hit": null,
+            "authentic_hits": []
+          },
+          "mona_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 10,
+            "self_or_mirror_excluded": 1,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 1,
+            "authentic_nonself_hits_count": 8,
+            "top_authentic_hit": {
+              "source": "MoNA_Experimental_Verified_Disk_Cache",
+              "hit_id": "CCMSLIB00005464316",
+              "compound_name": "O-ACETYLCARNITINE",
+              "inchikey": "RDHQFKQIGNGIED-UHFFFAOYSA-N",
+              "ik14_connectivity_match": true,
+              "cosine": 0.9986,
+              "matched_peaks": 6,
+              "adduct": "[M+H]+"
+            },
+            "authentic_hits": [
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00005464316",
+                "compound_name": "O-ACETYLCARNITINE",
+                "inchikey": "RDHQFKQIGNGIED-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9986,
+                "matched_peaks": 6,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "AC_CAC000808",
+                "compound_name": "AC_C9H17NO4_ionMZ=204.1230_RT=56.6s_HCDnce=20",
+                "inchikey": "",
+                "ik14_connectivity_match": false,
+                "cosine": 0.9937,
+                "matched_peaks": 5,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA037081",
+                "compound_name": "ACETYL-CARNITINE",
+                "inchikey": "RDHQFKQIGNGIED-MRVPVSSYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9917,
+                "matched_peaks": 5,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA010233",
+                "compound_name": "Acetylcarnitine",
+                "inchikey": "RDHQFKQIGNGIED-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9872,
+                "matched_peaks": 5,
+                "adduct": "[M]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA010236",
+                "compound_name": "Acetylcarnitine",
+                "inchikey": "RDHQFKQIGNGIED-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9759,
+                "matched_peaks": 6,
+                "adduct": "[M]+"
+              }
+            ]
+          },
+          "ms_msi_confidence_level": 2,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "MS2 confirms C2 acylcarnitine headgroup (m/z 85.0284, 144.1019) but D/L stereochemistry requires chiral LC."
+        },
+        {
+          "slug": "palmitoyl_l_carnitine",
+          "label": "Palmitoyl-L-carnitine (AC 16:0)",
+          "axis": "ESRRA_MITO_OXPHOS",
+          "formula": "C23H45NO4",
+          "neutral_monoisotopic_mass": 399.334859,
+          "inchi_key": "XOMRRQXKHMYMOC-OAQYLSRUSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 400.342135,
+          "query_spectrum_excluded_id": "RP025003",
+          "gnps_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 10,
+            "self_or_mirror_excluded": 1,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 7,
+            "authentic_nonself_hits_count": 1,
+            "top_authentic_hit": {
+              "source": "GNPS_fastMASST_Verified_Disk_Cache",
+              "hit_id": "CCMSLIB00010116735",
+              "compound_name": "palmitoyl carnitine CollisionEnergy:205060",
+              "inchikey": "",
+              "ik14_connectivity_match": false,
+              "cosine": 0.94,
+              "matched_peaks": 3,
+              "adduct": "M"
+            },
+            "authentic_hits": [
+              {
+                "source": "GNPS_fastMASST_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00010116735",
+                "compound_name": "palmitoyl carnitine CollisionEnergy:205060",
+                "inchikey": "",
+                "ik14_connectivity_match": false,
+                "cosine": 0.94,
+                "matched_peaks": 3,
+                "adduct": "M"
+              }
+            ]
+          },
+          "mona_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 10,
+            "self_or_mirror_excluded": 1,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 0,
+            "authentic_nonself_hits_count": 8,
+            "top_authentic_hit": {
+              "source": "MoNA_Experimental_Verified_Disk_Cache",
+              "hit_id": "VF-NPL-QTOF009226",
+              "compound_name": "Palmitoylcarnitine",
+              "inchikey": "XOMRRQXKHMYMOC-NRFANRHFSA-N",
+              "ik14_connectivity_match": true,
+              "cosine": 0.9949,
+              "matched_peaks": 4,
+              "adduct": "[M+H]+"
+            },
+            "authentic_hits": [
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "VF-NPL-QTOF009226",
+                "compound_name": "Palmitoylcarnitine",
+                "inchikey": "XOMRRQXKHMYMOC-NRFANRHFSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9949,
+                "matched_peaks": 4,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA_0001937",
+                "compound_name": "Palmitoylcarnitine",
+                "inchikey": "XOMRRQXKHMYMOC-NRFANRHFSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9949,
+                "matched_peaks": 4,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA020027",
+                "compound_name": "Palmitoyl-carnitine; LC-tDDA; CE30",
+                "inchikey": "XOMRRQXKHMYMOC-OAQYLSRUSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9944,
+                "matched_peaks": 5,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "VF-NPL-QEHF000341",
+                "compound_name": "Palmitoylcarnitine",
+                "inchikey": "XOMRRQXKHMYMOC-NRFANRHFSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9943,
+                "matched_peaks": 10,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA020028",
+                "compound_name": "Palmitoyl-carnitine; LC-tDDA; CE40",
+                "inchikey": "XOMRRQXKHMYMOC-OAQYLSRUSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9938,
+                "matched_peaks": 4,
+                "adduct": "[M+H]+"
+              }
+            ]
+          },
+          "ms_msi_confidence_level": 2,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "MS2 confirms C16:0 acylcarnitine (m/z 85.0284); chiral D/L separation depends on LC."
+        },
+        {
+          "slug": "creatine",
+          "label": "Creatine",
+          "axis": "ESRRA_MITO_OXPHOS",
+          "formula": "C4H9N3O2",
+          "neutral_monoisotopic_mass": 131.069477,
+          "inchi_key": "CVSVTCORWBXHQV-UHFFFAOYSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 132.076753,
+          "query_spectrum_excluded_id": "MoNA038692",
+          "gnps_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 0,
+            "self_or_mirror_excluded": 0,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 0,
+            "authentic_nonself_hits_count": 0,
+            "top_authentic_hit": null,
+            "authentic_hits": []
+          },
+          "mona_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 10,
+            "self_or_mirror_excluded": 1,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 0,
+            "authentic_nonself_hits_count": 8,
+            "top_authentic_hit": {
+              "source": "MoNA_Experimental_Verified_Disk_Cache",
+              "hit_id": "CCMSLIB00005463966",
+              "compound_name": "CREATINE",
+              "inchikey": "CVSVTCORWBXHQV-UHFFFAOYSA-N",
+              "ik14_connectivity_match": true,
+              "cosine": 0.9993,
+              "matched_peaks": 7,
+              "adduct": "[M+H]+"
+            },
+            "authentic_hits": [
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00005463966",
+                "compound_name": "CREATINE",
+                "inchikey": "CVSVTCORWBXHQV-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9993,
+                "matched_peaks": 7,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA038483",
+                "compound_name": "CREATINE",
+                "inchikey": "CVSVTCORWBXHQV-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9991,
+                "matched_peaks": 7,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA037360",
+                "compound_name": "CREATINE",
+                "inchikey": "CVSVTCORWBXHQV-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9976,
+                "matched_peaks": 6,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "FiehnHILIC000282",
+                "compound_name": "Creatine",
+                "inchikey": "CVSVTCORWBXHQV-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9947,
+                "matched_peaks": 5,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA037048",
+                "compound_name": "CREATINE",
+                "inchikey": "CVSVTCORWBXHQV-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9938,
+                "matched_peaks": 5,
+                "adduct": "[M+H]+"
+              }
+            ]
+          },
+          "ms_msi_confidence_level": 2,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "Direct structural standard match; creatinine dehydration artifact prevented by RT separation."
+        },
+        {
+          "slug": "l_kynurenine",
+          "label": "L-Kynurenine",
+          "axis": "FIBROTIC_SASP_TRP_KYN",
+          "formula": "C10H12N2O3",
+          "neutral_monoisotopic_mass": 208.084792,
+          "inchi_key": "YGPSJZOEDVAXAB-QMMMGPOBSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 209.092069,
+          "query_spectrum_excluded_id": "VF-NPL-QTOF008276",
+          "gnps_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 9,
+            "self_or_mirror_excluded": 1,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 0,
+            "authentic_nonself_hits_count": 8,
+            "top_authentic_hit": {
+              "source": "GNPS_fastMASST_Verified_Disk_Cache",
+              "hit_id": "CCMSLIB00006681723",
+              "compound_name": "KYNURENINE",
+              "inchikey": "",
+              "ik14_connectivity_match": false,
+              "cosine": 0.91,
+              "matched_peaks": 6,
+              "adduct": "M+H"
+            },
+            "authentic_hits": [
+              {
+                "source": "GNPS_fastMASST_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00006681723",
+                "compound_name": "KYNURENINE",
+                "inchikey": "",
+                "ik14_connectivity_match": false,
+                "cosine": 0.91,
+                "matched_peaks": 6,
+                "adduct": "M+H"
+              },
+              {
+                "source": "GNPS_fastMASST_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00005720388",
+                "compound_name": "KYNURENINE",
+                "inchikey": "",
+                "ik14_connectivity_match": false,
+                "cosine": 0.87,
+                "matched_peaks": 6,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "GNPS_fastMASST_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00005720601",
+                "compound_name": "KYNURENINE",
+                "inchikey": "",
+                "ik14_connectivity_match": false,
+                "cosine": 0.86,
+                "matched_peaks": 6,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "GNPS_fastMASST_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00006683533",
+                "compound_name": "KYNURENINE",
+                "inchikey": "",
+                "ik14_connectivity_match": false,
+                "cosine": 0.85,
+                "matched_peaks": 5,
+                "adduct": "M+H"
+              },
+              {
+                "source": "GNPS_fastMASST_Verified_Disk_Cache",
+                "hit_id": "CCMSLIB00012350371",
+                "compound_name": "L-kynurenine",
+                "inchikey": "",
+                "ik14_connectivity_match": false,
+                "cosine": 0.72,
+                "matched_peaks": 5,
+                "adduct": "[M+H]+"
+              }
+            ]
+          },
+          "mona_nonself_benchmark": {
+            "skipped": false,
+            "exit_code": 0,
+            "raw_hits_count": 10,
+            "self_or_mirror_excluded": 1,
+            "insilico_excluded": 0,
+            "candidate_or_suspect_excluded": 0,
+            "authentic_nonself_hits_count": 9,
+            "top_authentic_hit": {
+              "source": "MoNA_Experimental_Verified_Disk_Cache",
+              "hit_id": "MoNA011142",
+              "compound_name": "Kynurenine",
+              "inchikey": "YGPSJZOEDVAXAB-QMMMGPOBSA-N",
+              "ik14_connectivity_match": true,
+              "cosine": 0.9905,
+              "matched_peaks": 13,
+              "adduct": "[M+H]+"
+            },
+            "authentic_hits": [
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA011142",
+                "compound_name": "Kynurenine",
+                "inchikey": "YGPSJZOEDVAXAB-QMMMGPOBSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9905,
+                "matched_peaks": 13,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA031990",
+                "compound_name": "KYNURENINE",
+                "inchikey": "YGPSJZOEDVAXAB-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9804,
+                "matched_peaks": 23,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA001784",
+                "compound_name": "KYNURENINE",
+                "inchikey": "YGPSJZOEDVAXAB-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9637,
+                "matched_peaks": 24,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA002303",
+                "compound_name": "KYNURENINE",
+                "inchikey": "YGPSJZOEDVAXAB-UHFFFAOYSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.9468,
+                "matched_peaks": 26,
+                "adduct": "[M+H]+"
+              },
+              {
+                "source": "MoNA_Experimental_Verified_Disk_Cache",
+                "hit_id": "MoNA010368",
+                "compound_name": "L-Kynurenine",
+                "inchikey": "YGPSJZOEDVAXAB-QMMMGPOBSA-N",
+                "ik14_connectivity_match": true,
+                "cosine": 0.8851,
+                "matched_peaks": 19,
+                "adduct": "[M+H]+"
+              }
+            ]
+          },
+          "ms_msi_confidence_level": 2,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "MS2 distinguishes L-kynurenine from 3-HK/TRP; D/L enantiomer specificity requires chiral LC."
+        },
+        {
+          "slug": "propionyl_l_carnitine",
+          "label": "Propionylcarnitine (C3)",
+          "axis": "ESRRA_MITO_OXPHOS",
+          "formula": "C10H19NO4",
+          "neutral_monoisotopic_mass": 217.131408,
+          "inchi_key": "UFAHZIUFPNSHSL-MRVPVSSYSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 218.138685,
+          "query_spectrum_excluded_id": null,
+          "gnps_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "GNPS2_fastMASST_unreachable_via_proxy ({'reachable': False, 'error': \"ReadTimeout: HTTPSConnectionPool(host='fastmasst.gnps2.org', port=443): Read timed out. (read timeout=8)\"})"
+          },
+          "mona_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "MoNA_REST_unreachable_via_proxy ({'reachable': True, 'http_status': 200})"
+          },
+          "ms_msi_confidence_level": 3,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "C3:0 acylcarnitine anchor; D/L chirality via LC."
+        },
+        {
+          "slug": "octanoyl_l_carnitine",
+          "label": "Octanoylcarnitine (C8)",
+          "axis": "ESRRA_MITO_OXPHOS",
+          "formula": "C15H29NO4",
+          "neutral_monoisotopic_mass": 287.209658,
+          "inchi_key": "CXTATJFJDMJMIY-CYBMUJFWSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 288.216935,
+          "query_spectrum_excluded_id": null,
+          "gnps_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "GNPS2_fastMASST_unreachable_via_proxy ({'reachable': False, 'error': \"ReadTimeout: HTTPSConnectionPool(host='fastmasst.gnps2.org', port=443): Read timed out. (read timeout=8)\"})"
+          },
+          "mona_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "MoNA_REST_unreachable_via_proxy ({'reachable': True, 'http_status': 200})"
+          },
+          "ms_msi_confidence_level": 3,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "Straight-chain octanoyl vs branched C8 acyl isomers require LC RT separation."
+        },
+        {
+          "slug": "nicotinamide",
+          "label": "Nicotinamide (NAD+ salvage)",
+          "axis": "ESRRA_MITO_OXPHOS",
+          "formula": "C6H6N2O",
+          "neutral_monoisotopic_mass": 122.048013,
+          "inchi_key": "DFPAKSUCGFBDDF-UHFFFAOYSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 123.055289,
+          "query_spectrum_excluded_id": null,
+          "gnps_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "GNPS2_fastMASST_unreachable_via_proxy ({'reachable': False, 'error': \"ReadTimeout: HTTPSConnectionPool(host='fastmasst.gnps2.org', port=443): Read timed out. (read timeout=8)\"})"
+          },
+          "mona_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "MoNA_REST_unreachable_via_proxy ({'reachable': True, 'http_status': 200})"
+          },
+          "ms_msi_confidence_level": 3,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "Distinguished from isobaric picolinamide/isonicotinamide via authentic RT & MS2."
+        },
+        {
+          "slug": "cis_4_hydroxy_proline",
+          "label": "4-Hydroxyproline (ECM/FAP turnover)",
+          "axis": "SMAD3_MMP14_FAP_ECM",
+          "formula": "C5H9NO3",
+          "neutral_monoisotopic_mass": 131.058243,
+          "inchi_key": "PMMYEEVYMWASQN-DMTCNVIQSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 132.06552,
+          "query_spectrum_excluded_id": null,
+          "gnps_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "GNPS2_fastMASST_unreachable_via_proxy ({'reachable': False, 'error': \"ReadTimeout: HTTPSConnectionPool(host='fastmasst.gnps2.org', port=443): Read timed out. (read timeout=8)\"})"
+          },
+          "mona_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "MoNA_REST_unreachable_via_proxy ({'reachable': True, 'http_status': 200})"
+          },
+          "ms_msi_confidence_level": 3,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "MS2 is identical across cis/trans 4-hydroxyproline and 3-hydroxyproline regioisomers; requires HILIC RT."
+        },
+        {
+          "slug": "glycylproline",
+          "label": "Glycylproline (FAP prolyl dipeptide)",
+          "axis": "SMAD3_MMP14_FAP_ECM",
+          "formula": "C7H12N2O3",
+          "neutral_monoisotopic_mass": 172.084792,
+          "inchi_key": "KZNQNBZMBZJQJO-YFKPBYRVSA-N",
+          "adduct": "[M+H]+",
+          "theoretical_precursor_mz": 173.092069,
+          "query_spectrum_excluded_id": null,
+          "gnps_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "GNPS2_fastMASST_unreachable_via_proxy ({'reachable': False, 'error': \"ReadTimeout: HTTPSConnectionPool(host='fastmasst.gnps2.org', port=443): Read timed out. (read timeout=8)\"})"
+          },
+          "mona_nonself_benchmark": {
+            "skipped": true,
+            "exit_code": 502,
+            "skip_reason": "MoNA_REST_unreachable_via_proxy ({'reachable': True, 'http_status': 200})"
+          },
+          "ms_msi_confidence_level": 3,
+          "is_in_silico_used": false,
+          "isomer_regio_caveat": "Di-peptide sequence isomer Pro-Gly vs Gly-Pro shares diagnostic m/z 70.0651/116.0706; LC RT resolves."
+        }
+      ]
+    },
+    "cohorts": {
+      "ST001907": {
+        "cohort_id": "ST001907",
+        "matrix": "human_skeletal_muscle_mitochondrial_biopsy",
+        "acquisition_mode": "targeted_qqq_mrm_positive_biocrates_absolute",
+        "bio_samples_analyzed": 40,
+        "unique_participants": 10,
+        "acylcarnitine_count": 35,
+        "ceramide_count": 60,
+        "ac_pr_vs_bl_nominal_p_lt_05_count": 2,
+        "cer_pr_vs_bl_nominal_p_lt_05_count": 5,
+        "pooled_summaries": [
+          {
+            "metabolite": "POOL_TOTAL_AC_35",
+            "branch2_axis": "Pooled_Summary_Metric",
+            "bl_median_pmol_mg": 29.7582,
+            "ph_median_pmol_mg": 12.9543,
+            "pr_median_pmol_mg": 20.773,
+            "friedman_p": 0.391625,
+            "pn_vs_bl_log2fc": -0.6439,
+            "pn_vs_bl_p": 0.105469,
+            "ph_vs_bl_log2fc": -1.0768,
+            "ph_vs_bl_p": 0.556641,
+            "pr_vs_bl_log2fc": -0.2029,
+            "pr_vs_bl_p": 0.769531,
+            "friedman_fdr": 0.63406
+          },
+          {
+            "metabolite": "POOL_LONG_CHAIN_AC_GE12",
+            "branch2_axis": "Pooled_Summary_Metric",
+            "bl_median_pmol_mg": 29.7011,
+            "ph_median_pmol_mg": 12.9006,
+            "pr_median_pmol_mg": 20.6489,
+            "friedman_p": 0.391625,
+            "pn_vs_bl_log2fc": -0.6652,
+            "pn_vs_bl_p": 0.105469,
+            "ph_vs_bl_log2fc": -1.0795,
+            "ph_vs_bl_p": 0.556641,
+            "pr_vs_bl_log2fc": -0.2026,
+            "pr_vs_bl_p": 0.769531,
+            "friedman_fdr": 0.63406
+          },
+          {
+            "metabolite": "POOL_TOTAL_CERAMIDES_60",
+            "branch2_axis": "Pooled_Summary_Metric",
+            "bl_median_pmol_mg": 428.5908,
+            "ph_median_pmol_mg": 566.6189,
+            "pr_median_pmol_mg": 482.1708,
+            "friedman_p": 0.160449,
+            "pn_vs_bl_log2fc": 0.1168,
+            "pn_vs_bl_p": 0.322266,
+            "ph_vs_bl_log2fc": 0.4817,
+            "ph_vs_bl_p": 0.083984,
+            "pr_vs_bl_log2fc": 0.2358,
+            "pr_vs_bl_p": 0.083984,
+            "friedman_fdr": 0.389662
+          }
+        ],
+        "top_acylcarnitines": [
+          {
+            "metabolite": "AC(14:0)-OH",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 0.1699,
+            "ph_median_pmol_mg": 0.2668,
+            "pr_median_pmol_mg": 0.4784,
+            "friedman_p": 0.060184,
+            "pn_vs_bl_log2fc": 0.9771,
+            "pn_vs_bl_p": 0.164062,
+            "ph_vs_bl_log2fc": 0.6229,
+            "ph_vs_bl_p": 0.46875,
+            "pr_vs_bl_log2fc": 1.4547,
+            "pr_vs_bl_p": 0.007812,
+            "friedman_fdr": 0.276473
+          },
+          {
+            "metabolite": "AC(18:2)",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 1.4325,
+            "ph_median_pmol_mg": 0.2226,
+            "pr_median_pmol_mg": 0.5387,
+            "friedman_p": 0.009748,
+            "pn_vs_bl_log2fc": -1.5708,
+            "pn_vs_bl_p": 0.007812,
+            "ph_vs_bl_log2fc": -2.8859,
+            "ph_vs_bl_p": 0.019531,
+            "pr_vs_bl_log2fc": -1.2975,
+            "pr_vs_bl_p": 0.037109,
+            "friedman_fdr": 0.206822
+          },
+          {
+            "metabolite": "AC(12:0)",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 0.3335,
+            "ph_median_pmol_mg": 0.2515,
+            "pr_median_pmol_mg": 0.574,
+            "friedman_p": 0.160449,
+            "pn_vs_bl_log2fc": 0.5895,
+            "pn_vs_bl_p": 0.322266,
+            "ph_vs_bl_log2fc": 0.3761,
+            "ph_vs_bl_p": 0.556641,
+            "pr_vs_bl_log2fc": 1.0777,
+            "pr_vs_bl_p": 0.130859,
+            "friedman_fdr": 0.389662
+          },
+          {
+            "metabolite": "AC(12:1)",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 0.0251,
+            "ph_median_pmol_mg": 0.0838,
+            "pr_median_pmol_mg": 0.1136,
+            "friedman_p": null,
+            "pn_vs_bl_log2fc": 1.7615,
+            "pn_vs_bl_p": 0.1875,
+            "ph_vs_bl_log2fc": 2.0433,
+            "ph_vs_bl_p": 0.625,
+            "pr_vs_bl_log2fc": 3.585,
+            "pr_vs_bl_p": 0.1875,
+            "friedman_fdr": null
+          },
+          {
+            "metabolite": "AC(18:1)",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 5.9166,
+            "ph_median_pmol_mg": 1.5448,
+            "pr_median_pmol_mg": 2.8152,
+            "friedman_p": 0.065789,
+            "pn_vs_bl_log2fc": -1.4622,
+            "pn_vs_bl_p": 0.013672,
+            "ph_vs_bl_log2fc": -1.8112,
+            "ph_vs_bl_p": 0.130859,
+            "pr_vs_bl_log2fc": -1.0887,
+            "pr_vs_bl_p": 0.193359,
+            "friedman_fdr": 0.276473
+          },
+          {
+            "metabolite": "AC(16:1)",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 1.3777,
+            "ph_median_pmol_mg": 0.5373,
+            "pr_median_pmol_mg": 1.0326,
+            "friedman_p": 0.323365,
+            "pn_vs_bl_log2fc": -0.9925,
+            "pn_vs_bl_p": 0.064453,
+            "ph_vs_bl_log2fc": -2.0464,
+            "ph_vs_bl_p": 0.193359,
+            "pr_vs_bl_log2fc": -0.7021,
+            "pr_vs_bl_p": 0.375,
+            "friedman_fdr": 0.63406
+          },
+          {
+            "metabolite": "AC(18:0)-OH",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 0.189,
+            "ph_median_pmol_mg": 0.1772,
+            "pr_median_pmol_mg": 0.2511,
+            "friedman_p": 0.773627,
+            "pn_vs_bl_log2fc": 0.8089,
+            "pn_vs_bl_p": 0.203125,
+            "ph_vs_bl_log2fc": 1.8909,
+            "ph_vs_bl_p": 0.375,
+            "pr_vs_bl_log2fc": 1.1203,
+            "pr_vs_bl_p": 0.570312,
+            "friedman_fdr": 0.876777
+          },
+          {
+            "metabolite": "AC(14:2)",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 0.1891,
+            "ph_median_pmol_mg": 0.0971,
+            "pr_median_pmol_mg": 0.1803,
+            "friedman_p": 0.418818,
+            "pn_vs_bl_log2fc": -0.3431,
+            "pn_vs_bl_p": 0.460938,
+            "ph_vs_bl_log2fc": -1.5266,
+            "ph_vs_bl_p": 0.546875,
+            "pr_vs_bl_log2fc": 0.5772,
+            "pr_vs_bl_p": 0.652344,
+            "friedman_fdr": 0.63584
+          },
+          {
+            "metabolite": "AC(16:0)",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 10.2773,
+            "ph_median_pmol_mg": 4.7215,
+            "pr_median_pmol_mg": 7.017,
+            "friedman_p": 0.17775,
+            "pn_vs_bl_log2fc": -0.6159,
+            "pn_vs_bl_p": 0.083984,
+            "ph_vs_bl_log2fc": -0.7784,
+            "ph_vs_bl_p": 0.625,
+            "pr_vs_bl_log2fc": -0.1997,
+            "pr_vs_bl_p": 0.695312,
+            "friedman_fdr": 0.4029
+          },
+          {
+            "metabolite": "AC(16:0)-OH",
+            "branch2_axis": "Acylcarnitine_ESRRA_OXPHOS",
+            "bl_median_pmol_mg": 0.4354,
+            "ph_median_pmol_mg": 0.2755,
+            "pr_median_pmol_mg": 0.3996,
+            "friedman_p": 0.652929,
+            "pn_vs_bl_log2fc": -0.2054,
+            "pn_vs_bl_p": 0.546875,
+            "ph_vs_bl_log2fc": 1.0434,
+            "ph_vs_bl_p": 0.6875,
+            "pr_vs_bl_log2fc": 0.0809,
+            "pr_vs_bl_p": 0.734375,
+            "friedman_fdr": 0.811742
+          }
+        ],
+        "top_ceramides": [
+          {
+            "metabolite": "Cer(d18:1/16:0)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 6.8592,
+            "ph_median_pmol_mg": 13.2431,
+            "pr_median_pmol_mg": 8.2893,
+            "friedman_p": 0.012166,
+            "pn_vs_bl_log2fc": 0.5446,
+            "pn_vs_bl_p": 0.064453,
+            "ph_vs_bl_log2fc": 0.9269,
+            "ph_vs_bl_p": 0.027344,
+            "pr_vs_bl_log2fc": 1.0576,
+            "pr_vs_bl_p": 0.019531,
+            "friedman_fdr": 0.206822
+          },
+          {
+            "metabolite": "Cer(d18:2/24:0)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 14.1811,
+            "ph_median_pmol_mg": 18.8522,
+            "pr_median_pmol_mg": 15.8581,
+            "friedman_p": 0.047694,
+            "pn_vs_bl_log2fc": 0.3562,
+            "pn_vs_bl_p": 0.193359,
+            "ph_vs_bl_log2fc": 0.5627,
+            "ph_vs_bl_p": 0.064453,
+            "pr_vs_bl_log2fc": 0.3948,
+            "pr_vs_bl_p": 0.083984,
+            "friedman_fdr": 0.276473
+          },
+          {
+            "metabolite": "Cer(d18:2/22:0)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 7.2871,
+            "ph_median_pmol_mg": 12.3972,
+            "pr_median_pmol_mg": 9.3172,
+            "friedman_p": 0.050331,
+            "pn_vs_bl_log2fc": 0.4096,
+            "pn_vs_bl_p": 0.130859,
+            "ph_vs_bl_log2fc": 0.5695,
+            "ph_vs_bl_p": 0.064453,
+            "pr_vs_bl_log2fc": 0.4871,
+            "pr_vs_bl_p": 0.019531,
+            "friedman_fdr": 0.276473
+          },
+          {
+            "metabolite": "Cer(d18:2/23:0)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 4.7736,
+            "ph_median_pmol_mg": 6.3403,
+            "pr_median_pmol_mg": 5.2603,
+            "friedman_p": 0.069391,
+            "pn_vs_bl_log2fc": 0.3142,
+            "pn_vs_bl_p": 0.130859,
+            "ph_vs_bl_log2fc": 0.4787,
+            "ph_vs_bl_p": 0.064453,
+            "pr_vs_bl_log2fc": 0.2233,
+            "pr_vs_bl_p": 0.160156,
+            "friedman_fdr": 0.276473
+          },
+          {
+            "metabolite": "Cer(d17:1/24:1)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 1.4709,
+            "ph_median_pmol_mg": 2.2185,
+            "pr_median_pmol_mg": 1.9499,
+            "friedman_p": 0.073184,
+            "pn_vs_bl_log2fc": 0.4957,
+            "pn_vs_bl_p": 0.009766,
+            "ph_vs_bl_log2fc": 0.7805,
+            "ph_vs_bl_p": 0.275391,
+            "pr_vs_bl_log2fc": 0.9371,
+            "pr_vs_bl_p": 0.048828,
+            "friedman_fdr": 0.276473
+          },
+          {
+            "metabolite": "Cer(d18:1/20:0)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 1.6207,
+            "ph_median_pmol_mg": 3.312,
+            "pr_median_pmol_mg": 2.1947,
+            "friedman_p": 0.073184,
+            "pn_vs_bl_log2fc": 0.624,
+            "pn_vs_bl_p": 0.027344,
+            "ph_vs_bl_log2fc": 1.1992,
+            "ph_vs_bl_p": 0.027344,
+            "pr_vs_bl_log2fc": 0.8759,
+            "pr_vs_bl_p": 0.048828,
+            "friedman_fdr": 0.276473
+          },
+          {
+            "metabolite": "Cer(d18:1/23:0)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 28.3974,
+            "ph_median_pmol_mg": 43.3588,
+            "pr_median_pmol_mg": 35.3766,
+            "friedman_p": 0.144744,
+            "pn_vs_bl_log2fc": 0.0652,
+            "pn_vs_bl_p": 0.232422,
+            "ph_vs_bl_log2fc": 0.4873,
+            "ph_vs_bl_p": 0.027344,
+            "pr_vs_bl_log2fc": 0.4564,
+            "pr_vs_bl_p": 0.083984,
+            "friedman_fdr": 0.389662
+          },
+          {
+            "metabolite": "Cer(d18:1/24:0)",
+            "branch2_axis": "Ceramide_FIBROTIC_SASP",
+            "bl_median_pmol_mg": 148.1827,
+            "ph_median_pmol_mg": 224.7237,
+            "pr_median_pmol_mg": 208.5507,
+            "friedman_p": 0.144744,
+            "pn_vs_bl_log2fc": 0.1086,
+            "pn_vs_bl_p": 0.375,
+            "ph_vs_bl_log2fc": 0.6208,
+            "ph_vs_bl_p": 0.048828,
+            "pr_vs_bl_log2fc": 0.3468,
+            "pr_vs_bl_p": 0.064453,
+            "friedman_fdr": 0.389662
+          }
+        ]
+      },
+      "ST004303": {
+        "cohort_id": "ST004303",
+        "acquisition_mode": "untargeted_ms1_plus_pooled_qc_dda_ms2",
+        "acquisition_disclosure": "Sample-level quantification uses Orbitrap IQ-X pos/neg MS1; metabolite IDs rely on Pooled-QC DDA MS2.",
+        "raw_columns_total": 67,
+        "removed_qc_blank_rows": 10,
+        "bio_samples_analyzed": 57,
+        "unique_participants": 19,
+        "arm_counts": {
+          "SIE": 10,
+          "MIE": 9
+        },
+        "unit_overlap_count": 0,
+        "covariates_locked": [
+          "L-Valine",
+          "Leucine"
+        ],
+        "locked_covariate_audit": [
+          {
+            "covariate": "L-Valine",
+            "role": "LOCKED_REGRESSION_COVARIATE_ONLY_PMID_39910243",
+            "qc_pool_rsd_pct": 9.41,
+            "all_4P_vs_1P_log2fc": -0.1709,
+            "all_4P_vs_1P_p": 0.002399
+          },
+          {
+            "covariate": "Leucine",
+            "role": "LOCKED_REGRESSION_COVARIATE_ONLY_PMID_39910243",
+            "qc_pool_rsd_pct": 10.65,
+            "all_4P_vs_1P_log2fc": 4.3279,
+            "all_4P_vs_1P_p": 8e-06
+          }
+        ],
+        "qc_pool_rsd_above_20pct_flags": [
+          {
+            "metabolite": "Glycylproline",
+            "qc_pool_rsd_pct": 24.34
+          },
+          {
+            "metabolite": "Prolylleucine",
+            "qc_pool_rsd_pct": 22.62
+          }
+        ],
+        "max_annotated_qc_pool_rsd": {
+          "metabolite": "Glycylproline",
+          "qc_pool_rsd_pct": 24.34
+        },
+        "branch2_axis_results": [
+          {
+            "metabolite": "L-Carnitine",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 13.56,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.02437,
+            "friedman_all_n19_p": 0.008317,
+            "all_2P_vs_1P_log2fc": 0.1166,
+            "all_2P_vs_1P_p": 0.000965,
+            "all_4P_vs_1P_log2fc": 0.0103,
+            "all_4P_vs_1P_p": 0.650749,
+            "sie_n10_2P_vs_1P_log2fc": 0.1016,
+            "sie_n10_2P_vs_1P_p": 0.037109,
+            "sie_n10_4P_vs_1P_log2fc": 0.0122,
+            "sie_n10_4P_vs_1P_p": 0.492188,
+            "mie_n9_2P_vs_1P_log2fc": 0.2098,
+            "mie_n9_2P_vs_1P_p": 0.019531,
+            "mie_n9_4P_vs_1P_log2fc": 0.0103,
+            "mie_n9_4P_vs_1P_p": 0.910156,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.1683,
+              "intercept_p": 0.000718,
+              "sie_vs_mie_adj_beta": -0.0384,
+              "sie_vs_mie_adj_p": 0.689439
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0616,
+              "intercept_p": 0.325808,
+              "sie_vs_mie_adj_beta": 0.2433,
+              "sie_vs_mie_adj_p": 0.110864
+            },
+            "friedman_all_n19_fdr": 0.011881,
+            "all_2P_vs_1P_fdr": 0.004008,
+            "all_4P_vs_1P_fdr": 0.715187
+          },
+          {
+            "metabolite": "Acetyl-L-carnitine",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 10.37,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.00337,
+            "friedman_all_n19_p": 1e-06,
+            "all_2P_vs_1P_log2fc": 0.9149,
+            "all_2P_vs_1P_p": 4e-06,
+            "all_4P_vs_1P_log2fc": 1.1821,
+            "all_4P_vs_1P_p": 4e-06,
+            "sie_n10_2P_vs_1P_log2fc": 1.1647,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": 1.1393,
+            "sie_n10_4P_vs_1P_p": 0.001953,
+            "mie_n9_2P_vs_1P_log2fc": 0.8235,
+            "mie_n9_2P_vs_1P_p": 0.003906,
+            "mie_n9_4P_vs_1P_log2fc": 1.1821,
+            "mie_n9_4P_vs_1P_p": 0.003906,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 1.017,
+              "intercept_p": 0.0,
+              "sie_vs_mie_adj_beta": 0.2795,
+              "sie_vs_mie_adj_p": 0.035625
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 1.1224,
+              "intercept_p": 0.0,
+              "sie_vs_mie_adj_beta": -0.1189,
+              "sie_vs_mie_adj_p": 0.602963
+            },
+            "friedman_all_n19_fdr": 7e-06,
+            "all_2P_vs_1P_fdr": 4e-05,
+            "all_4P_vs_1P_fdr": 2.7e-05
+          },
+          {
+            "metabolite": "Propionylcarnitine",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 14.03,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.06169,
+            "friedman_all_n19_p": 2e-06,
+            "all_2P_vs_1P_log2fc": 0.0259,
+            "all_2P_vs_1P_p": 0.087429,
+            "all_4P_vs_1P_log2fc": -0.5181,
+            "all_4P_vs_1P_p": 8e-06,
+            "sie_n10_2P_vs_1P_log2fc": 0.1099,
+            "sie_n10_2P_vs_1P_p": 0.193359,
+            "sie_n10_4P_vs_1P_log2fc": -0.5241,
+            "sie_n10_4P_vs_1P_p": 0.001953,
+            "mie_n9_2P_vs_1P_log2fc": 0.0247,
+            "mie_n9_2P_vs_1P_p": 0.359375,
+            "mie_n9_4P_vs_1P_log2fc": -0.5181,
+            "mie_n9_4P_vs_1P_p": 0.007812,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.1401,
+              "intercept_p": 0.067938,
+              "sie_vs_mie_adj_beta": 0.2058,
+              "sie_vs_mie_adj_p": 0.241472
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.5007,
+              "intercept_p": 0.0,
+              "sie_vs_mie_adj_beta": -0.0996,
+              "sie_vs_mie_adj_p": 0.420401
+            },
+            "friedman_all_n19_fdr": 1e-05,
+            "all_2P_vs_1P_fdr": 0.174858,
+            "all_4P_vs_1P_fdr": 4e-05
+          },
+          {
+            "metabolite": "Butyryl-carnitine; AIF; CE10; CorrDec",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 15.77,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.10838,
+            "friedman_all_n19_p": 0.000258,
+            "all_2P_vs_1P_log2fc": 0.2276,
+            "all_2P_vs_1P_p": 0.007145,
+            "all_4P_vs_1P_log2fc": -0.3386,
+            "all_4P_vs_1P_p": 0.005329,
+            "sie_n10_2P_vs_1P_log2fc": 0.2433,
+            "sie_n10_2P_vs_1P_p": 0.064453,
+            "sie_n10_4P_vs_1P_log2fc": -0.2166,
+            "sie_n10_4P_vs_1P_p": 0.009766,
+            "mie_n9_2P_vs_1P_log2fc": 0.2093,
+            "mie_n9_2P_vs_1P_p": 0.074219,
+            "mie_n9_4P_vs_1P_log2fc": -0.3975,
+            "mie_n9_4P_vs_1P_p": 0.128906,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.2013,
+              "intercept_p": 0.004622,
+              "sie_vs_mie_adj_beta": 0.1879,
+              "sie_vs_mie_adj_p": 0.210305
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.247,
+              "intercept_p": 0.005116,
+              "sie_vs_mie_adj_beta": 0.1528,
+              "sie_vs_mie_adj_p": 0.406053
+            },
+            "friedman_all_n19_fdr": 0.000573,
+            "all_2P_vs_1P_fdr": 0.020414,
+            "all_4P_vs_1P_fdr": 0.008882
+          },
+          {
+            "metabolite": "Valeryl-carnitine; AIF; CE30; MS2Dec",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 14.78,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.07022,
+            "friedman_all_n19_p": 0.000205,
+            "all_2P_vs_1P_log2fc": -0.0909,
+            "all_2P_vs_1P_p": 0.144582,
+            "all_4P_vs_1P_log2fc": -0.5102,
+            "all_4P_vs_1P_p": 0.00021,
+            "sie_n10_2P_vs_1P_log2fc": -0.1459,
+            "sie_n10_2P_vs_1P_p": 0.130859,
+            "sie_n10_4P_vs_1P_log2fc": -0.5786,
+            "sie_n10_4P_vs_1P_p": 0.001953,
+            "mie_n9_2P_vs_1P_log2fc": -0.0132,
+            "mie_n9_2P_vs_1P_p": 0.742188,
+            "mie_n9_4P_vs_1P_log2fc": -0.3376,
+            "mie_n9_4P_vs_1P_p": 0.054688,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.1042,
+              "intercept_p": 0.176864,
+              "sie_vs_mie_adj_beta": -0.0593,
+              "sie_vs_mie_adj_p": 0.738183
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.4508,
+              "intercept_p": 0.0001,
+              "sie_vs_mie_adj_beta": -0.3037,
+              "sie_vs_mie_adj_p": 0.157149
+            },
+            "friedman_all_n19_fdr": 0.000573,
+            "all_2P_vs_1P_fdr": 0.222434,
+            "all_4P_vs_1P_fdr": 0.0007
+          },
+          {
+            "metabolite": "Hexanoylcarnitine",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 11.96,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.26,
+            "friedman_all_n19_p": 0.005025,
+            "all_2P_vs_1P_log2fc": -0.126,
+            "all_2P_vs_1P_p": 0.56776,
+            "all_4P_vs_1P_log2fc": 0.5962,
+            "all_4P_vs_1P_p": 0.000536,
+            "sie_n10_2P_vs_1P_log2fc": -0.6576,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": 0.4488,
+            "sie_n10_4P_vs_1P_p": 0.019531,
+            "mie_n9_2P_vs_1P_log2fc": 0.7875,
+            "mie_n9_2P_vs_1P_p": 0.003906,
+            "mie_n9_4P_vs_1P_log2fc": 1.0867,
+            "mie_n9_4P_vs_1P_p": 0.007812,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.1331,
+              "intercept_p": 0.204518,
+              "sie_vs_mie_adj_beta": -1.5307,
+              "sie_vs_mie_adj_p": 1.1e-05
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.7066,
+              "intercept_p": 9e-05,
+              "sie_vs_mie_adj_beta": -0.4481,
+              "sie_vs_mie_adj_p": 0.176887
+            },
+            "friedman_all_n19_fdr": 0.008375,
+            "all_2P_vs_1P_fdr": 0.7097,
+            "all_4P_vs_1P_fdr": 0.001531
+          },
+          {
+            "metabolite": "OCTANOYLCARNITINE",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 8.36,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.05641,
+            "friedman_all_n19_p": 0.002754,
+            "all_2P_vs_1P_log2fc": -0.3188,
+            "all_2P_vs_1P_p": 0.952984,
+            "all_4P_vs_1P_log2fc": 1.0521,
+            "all_4P_vs_1P_p": 0.000965,
+            "sie_n10_2P_vs_1P_log2fc": -0.8041,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": 0.3883,
+            "sie_n10_4P_vs_1P_p": 0.130859,
+            "mie_n9_2P_vs_1P_log2fc": 0.9002,
+            "mie_n9_2P_vs_1P_p": 0.007812,
+            "mie_n9_4P_vs_1P_log2fc": 1.3862,
+            "mie_n9_4P_vs_1P_p": 0.007812,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0305,
+              "intercept_p": 0.861673,
+              "sie_vs_mie_adj_beta": -1.9916,
+              "sie_vs_mie_adj_p": 0.000198
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.927,
+              "intercept_p": 0.00025,
+              "sie_vs_mie_adj_beta": -0.8504,
+              "sie_vs_mie_adj_p": 0.084899
+            },
+            "friedman_all_n19_fdr": 0.005007,
+            "all_2P_vs_1P_fdr": 0.952984,
+            "all_4P_vs_1P_fdr": 0.002413
+          },
+          {
+            "metabolite": "Decanoylcarnitine",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 11.3,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.01088,
+            "friedman_all_n19_p": 0.007486,
+            "all_2P_vs_1P_log2fc": -0.2559,
+            "all_2P_vs_1P_p": 0.798252,
+            "all_4P_vs_1P_log2fc": 1.2418,
+            "all_4P_vs_1P_p": 0.001411,
+            "sie_n10_2P_vs_1P_log2fc": -0.9272,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": 0.4772,
+            "sie_n10_4P_vs_1P_p": 0.193359,
+            "mie_n9_2P_vs_1P_log2fc": 1.1114,
+            "mie_n9_2P_vs_1P_p": 0.003906,
+            "mie_n9_4P_vs_1P_log2fc": 1.5085,
+            "mie_n9_4P_vs_1P_p": 0.007812,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.009,
+              "intercept_p": 0.966088,
+              "sie_vs_mie_adj_beta": -2.2455,
+              "sie_vs_mie_adj_p": 0.000384
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 1.0255,
+              "intercept_p": 0.000511,
+              "sie_vs_mie_adj_beta": -0.9564,
+              "sie_vs_mie_adj_p": 0.103441
+            },
+            "friedman_all_n19_fdr": 0.011517,
+            "all_2P_vs_1P_fdr": 0.886947,
+            "all_4P_vs_1P_fdr": 0.003136
+          },
+          {
+            "metabolite": "Creatine",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 8.94,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.00581,
+            "friedman_all_n19_p": 0.000258,
+            "all_2P_vs_1P_log2fc": 0.1774,
+            "all_2P_vs_1P_p": 0.036068,
+            "all_4P_vs_1P_log2fc": -0.2484,
+            "all_4P_vs_1P_p": 0.003918,
+            "sie_n10_2P_vs_1P_log2fc": 0.1036,
+            "sie_n10_2P_vs_1P_p": 0.160156,
+            "sie_n10_4P_vs_1P_log2fc": -0.3492,
+            "sie_n10_4P_vs_1P_p": 0.003906,
+            "mie_n9_2P_vs_1P_log2fc": 0.2905,
+            "mie_n9_2P_vs_1P_p": 0.164062,
+            "mie_n9_4P_vs_1P_log2fc": -0.2232,
+            "mie_n9_4P_vs_1P_p": 0.300781,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.147,
+              "intercept_p": 0.033933,
+              "sie_vs_mie_adj_beta": -0.0164,
+              "sie_vs_mie_adj_p": 0.913936
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.231,
+              "intercept_p": 0.00769,
+              "sie_vs_mie_adj_beta": -0.2048,
+              "sie_vs_mie_adj_p": 0.26782
+            },
+            "friedman_all_n19_fdr": 0.000573,
+            "all_2P_vs_1P_fdr": 0.09017,
+            "all_4P_vs_1P_fdr": 0.007836
+          },
+          {
+            "metabolite": "Nicotinamide",
+            "branch2_axis": "ESRRA_MITO_OXPHOS",
+            "qc_pool_rsd_pct": 19.88,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.4375,
+            "friedman_all_n19_p": 0.22908,
+            "all_2P_vs_1P_log2fc": 0.9157,
+            "all_2P_vs_1P_p": 0.123188,
+            "all_4P_vs_1P_log2fc": -0.238,
+            "all_4P_vs_1P_p": 0.679428,
+            "sie_n10_2P_vs_1P_log2fc": 1.0575,
+            "sie_n10_2P_vs_1P_p": 0.013672,
+            "sie_n10_4P_vs_1P_log2fc": -0.442,
+            "sie_n10_4P_vs_1P_p": 0.921875,
+            "mie_n9_2P_vs_1P_log2fc": 0.1894,
+            "mie_n9_2P_vs_1P_p": 0.910156,
+            "mie_n9_4P_vs_1P_log2fc": 0.5564,
+            "mie_n9_4P_vs_1P_p": 0.425781,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.7684,
+              "intercept_p": 0.228574,
+              "sie_vs_mie_adj_beta": 0.0844,
+              "sie_vs_mie_adj_p": 0.954396
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0676,
+              "intercept_p": 0.729734,
+              "sie_vs_mie_adj_beta": -0.9248,
+              "sie_vs_mie_adj_p": 0.060219
+            },
+            "friedman_all_n19_fdr": 0.254533,
+            "all_2P_vs_1P_fdr": 0.205313,
+            "all_4P_vs_1P_fdr": 0.715187
+          },
+          {
+            "metabolite": "cis-4-Hydroxy-D-proline",
+            "branch2_axis": "SMAD3_MMP14_FAP_ECM",
+            "qc_pool_rsd_pct": 7.92,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.00373,
+            "friedman_all_n19_p": 0.053267,
+            "all_2P_vs_1P_log2fc": -0.1075,
+            "all_2P_vs_1P_p": 0.327144,
+            "all_4P_vs_1P_log2fc": -0.0902,
+            "all_4P_vs_1P_p": 0.00497,
+            "sie_n10_2P_vs_1P_log2fc": -0.1092,
+            "sie_n10_2P_vs_1P_p": 1.0,
+            "sie_n10_4P_vs_1P_log2fc": -0.0348,
+            "sie_n10_4P_vs_1P_p": 0.128906,
+            "mie_n9_2P_vs_1P_log2fc": -0.1075,
+            "mie_n9_2P_vs_1P_p": 0.25,
+            "mie_n9_4P_vs_1P_log2fc": -0.2248,
+            "mie_n9_4P_vs_1P_p": 0.027344,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.0602,
+              "intercept_p": 0.343158,
+              "sie_vs_mie_adj_beta": 0.2016,
+              "sie_vs_mie_adj_p": 0.186783
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.2077,
+              "intercept_p": 0.004531,
+              "sie_vs_mie_adj_beta": -0.0437,
+              "sie_vs_mie_adj_p": 0.771229
+            },
+            "friedman_all_n19_fdr": 0.071023,
+            "all_2P_vs_1P_fdr": 0.436192,
+            "all_4P_vs_1P_fdr": 0.008882
+          },
+          {
+            "metabolite": "4-Oxoproline",
+            "branch2_axis": "SMAD3_MMP14_FAP_ECM",
+            "qc_pool_rsd_pct": 1.92,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.13298,
+            "friedman_all_n19_p": 0.776209,
+            "all_2P_vs_1P_log2fc": -0.1312,
+            "all_2P_vs_1P_p": 0.072834,
+            "all_4P_vs_1P_log2fc": 0.0076,
+            "all_4P_vs_1P_p": 0.541218,
+            "sie_n10_2P_vs_1P_log2fc": -0.3466,
+            "sie_n10_2P_vs_1P_p": 0.003906,
+            "sie_n10_4P_vs_1P_log2fc": 0.0214,
+            "sie_n10_4P_vs_1P_p": 0.845703,
+            "mie_n9_2P_vs_1P_log2fc": 0.1123,
+            "mie_n9_2P_vs_1P_p": 0.074219,
+            "mie_n9_4P_vs_1P_log2fc": 0.0076,
+            "mie_n9_4P_vs_1P_p": 0.570312,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.1212,
+              "intercept_p": 0.003976,
+              "sie_vs_mie_adj_beta": -0.4181,
+              "sie_vs_mie_adj_p": 0.000176
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.0015,
+              "intercept_p": 0.966892,
+              "sie_vs_mie_adj_beta": -0.0803,
+              "sie_vs_mie_adj_p": 0.352166
+            },
+            "friedman_all_n19_fdr": 0.776209,
+            "all_2P_vs_1P_fdr": 0.161853,
+            "all_4P_vs_1P_fdr": 0.636727
+          },
+          {
+            "metabolite": "Proline",
+            "branch2_axis": "SMAD3_MMP14_FAP_ECM",
+            "qc_pool_rsd_pct": 7.8,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.13759,
+            "friedman_all_n19_p": 0.19562,
+            "all_2P_vs_1P_log2fc": 0.0814,
+            "all_2P_vs_1P_p": 0.275341,
+            "all_4P_vs_1P_log2fc": 0.0576,
+            "all_4P_vs_1P_p": 0.921715,
+            "sie_n10_2P_vs_1P_log2fc": 0.1505,
+            "sie_n10_2P_vs_1P_p": 0.019531,
+            "sie_n10_4P_vs_1P_log2fc": 0.0883,
+            "sie_n10_4P_vs_1P_p": 0.845703,
+            "mie_n9_2P_vs_1P_log2fc": -0.0656,
+            "mie_n9_2P_vs_1P_p": 0.496094,
+            "mie_n9_4P_vs_1P_log2fc": 0.008,
+            "mie_n9_4P_vs_1P_p": 0.820312,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0564,
+              "intercept_p": 0.265054,
+              "sie_vs_mie_adj_beta": 0.2967,
+              "sie_vs_mie_adj_p": 0.021383
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.0046,
+              "intercept_p": 0.944099,
+              "sie_vs_mie_adj_beta": 0.2797,
+              "sie_vs_mie_adj_p": 0.090245
+            },
+            "friedman_all_n19_fdr": 0.230141,
+            "all_2P_vs_1P_fdr": 0.393344,
+            "all_4P_vs_1P_fdr": 0.921715
+          },
+          {
+            "metabolite": "Glycylproline",
+            "branch2_axis": "SMAD3_MMP14_FAP_ECM",
+            "qc_pool_rsd_pct": 24.34,
+            "qc_rsd_gt_20pct_flag": true,
+            "blank_to_bio_median_ratio": 0.02274,
+            "friedman_all_n19_p": 0.377822,
+            "all_2P_vs_1P_log2fc": -0.0057,
+            "all_2P_vs_1P_p": 0.921715,
+            "all_4P_vs_1P_log2fc": -0.1775,
+            "all_4P_vs_1P_p": 0.044559,
+            "sie_n10_2P_vs_1P_log2fc": 0.2089,
+            "sie_n10_2P_vs_1P_p": 0.556641,
+            "sie_n10_4P_vs_1P_log2fc": -0.3619,
+            "sie_n10_4P_vs_1P_p": 0.064453,
+            "mie_n9_2P_vs_1P_log2fc": -0.0467,
+            "mie_n9_2P_vs_1P_p": 0.425781,
+            "mie_n9_4P_vs_1P_log2fc": 0.0354,
+            "mie_n9_4P_vs_1P_p": 0.734375,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0842,
+              "intercept_p": 0.677713,
+              "sie_vs_mie_adj_beta": 0.7106,
+              "sie_vs_mie_adj_p": 0.151907
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.2922,
+              "intercept_p": 0.122068,
+              "sie_vs_mie_adj_beta": -0.1915,
+              "sie_vs_mie_adj_p": 0.65687
+            },
+            "friedman_all_n19_fdr": 0.397707,
+            "all_2P_vs_1P_fdr": 0.952984,
+            "all_4P_vs_1P_fdr": 0.068552
+          },
+          {
+            "metabolite": "Prolylleucine",
+            "branch2_axis": "SMAD3_MMP14_FAP_ECM",
+            "qc_pool_rsd_pct": 22.62,
+            "qc_rsd_gt_20pct_flag": true,
+            "blank_to_bio_median_ratio": 0.00101,
+            "friedman_all_n19_p": 0.087161,
+            "all_2P_vs_1P_log2fc": 0.2006,
+            "all_2P_vs_1P_p": 0.104156,
+            "all_4P_vs_1P_log2fc": 0.1311,
+            "all_4P_vs_1P_p": 0.195633,
+            "sie_n10_2P_vs_1P_log2fc": 0.295,
+            "sie_n10_2P_vs_1P_p": 0.160156,
+            "sie_n10_4P_vs_1P_log2fc": 0.0554,
+            "sie_n10_4P_vs_1P_p": 0.431641,
+            "mie_n9_2P_vs_1P_log2fc": 0.0202,
+            "mie_n9_2P_vs_1P_p": 0.425781,
+            "mie_n9_4P_vs_1P_log2fc": 0.1315,
+            "mie_n9_4P_vs_1P_p": 0.425781,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.1439,
+              "intercept_p": 0.1142,
+              "sie_vs_mie_adj_beta": 0.0271,
+              "sie_vs_mie_adj_p": 0.895834
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0944,
+              "intercept_p": 0.189729,
+              "sie_vs_mie_adj_beta": -0.0072,
+              "sie_vs_mie_adj_p": 0.965532
+            },
+            "friedman_all_n19_fdr": 0.108951,
+            "all_2P_vs_1P_fdr": 0.189375,
+            "all_4P_vs_1P_fdr": 0.260844
+          },
+          {
+            "metabolite": "L-Kynurenine",
+            "branch2_axis": "FIBROTIC_SASP_TRP_KYN",
+            "qc_pool_rsd_pct": 7.13,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.00158,
+            "friedman_all_n19_p": 1e-06,
+            "all_2P_vs_1P_log2fc": 0.0327,
+            "all_2P_vs_1P_p": 0.708557,
+            "all_4P_vs_1P_log2fc": -0.254,
+            "all_4P_vs_1P_p": 0.000196,
+            "sie_n10_2P_vs_1P_log2fc": 0.0223,
+            "sie_n10_2P_vs_1P_p": 0.845703,
+            "sie_n10_4P_vs_1P_log2fc": -0.2847,
+            "sie_n10_4P_vs_1P_p": 0.001953,
+            "mie_n9_2P_vs_1P_log2fc": 0.0444,
+            "mie_n9_2P_vs_1P_p": 0.820312,
+            "mie_n9_4P_vs_1P_log2fc": -0.2479,
+            "mie_n9_4P_vs_1P_p": 0.007812,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0102,
+              "intercept_p": 0.707407,
+              "sie_vs_mie_adj_beta": 0.0857,
+              "sie_vs_mie_adj_p": 0.19705
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.3032,
+              "intercept_p": 4e-06,
+              "sie_vs_mie_adj_beta": -0.0988,
+              "sie_vs_mie_adj_p": 0.349514
+            },
+            "friedman_all_n19_fdr": 7e-06,
+            "all_2P_vs_1P_fdr": 0.833596,
+            "all_4P_vs_1P_fdr": 0.0007
+          },
+          {
+            "metabolite": "D-(+)-Tryptophan",
+            "branch2_axis": "FIBROTIC_SASP_TRP_KYN",
+            "qc_pool_rsd_pct": 9.09,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.00221,
+            "friedman_all_n19_p": 1.3e-05,
+            "all_2P_vs_1P_log2fc": -0.4021,
+            "all_2P_vs_1P_p": 0.001002,
+            "all_4P_vs_1P_log2fc": -0.4282,
+            "all_4P_vs_1P_p": 4e-06,
+            "sie_n10_2P_vs_1P_log2fc": -0.7126,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": -0.5535,
+            "sie_n10_4P_vs_1P_p": 0.001953,
+            "mie_n9_2P_vs_1P_log2fc": -0.0229,
+            "mie_n9_2P_vs_1P_p": 0.296875,
+            "mie_n9_4P_vs_1P_log2fc": -0.3775,
+            "mie_n9_4P_vs_1P_p": 0.003906,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.3959,
+              "intercept_p": 0.0,
+              "sie_vs_mie_adj_beta": -0.4754,
+              "sie_vs_mie_adj_p": 0.000405
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": -0.4198,
+              "intercept_p": 2e-06,
+              "sie_vs_mie_adj_beta": -0.2423,
+              "sie_vs_mie_adj_p": 0.090801
+            },
+            "friedman_all_n19_fdr": 5.2e-05,
+            "all_2P_vs_1P_fdr": 0.004008,
+            "all_4P_vs_1P_fdr": 2.7e-05
+          },
+          {
+            "metabolite": "Taurine",
+            "branch2_axis": "SKELETAL_MUSCLE_REDOX",
+            "qc_pool_rsd_pct": 6.23,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.00142,
+            "friedman_all_n19_p": 0.001464,
+            "all_2P_vs_1P_log2fc": 0.2546,
+            "all_2P_vs_1P_p": 0.004578,
+            "all_4P_vs_1P_log2fc": 0.0726,
+            "all_4P_vs_1P_p": 0.241253,
+            "sie_n10_2P_vs_1P_log2fc": 0.303,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": 0.0465,
+            "sie_n10_4P_vs_1P_p": 0.492188,
+            "mie_n9_2P_vs_1P_log2fc": 0.0286,
+            "mie_n9_2P_vs_1P_p": 0.425781,
+            "mie_n9_4P_vs_1P_log2fc": 0.1506,
+            "mie_n9_4P_vs_1P_p": 0.496094,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.2086,
+              "intercept_p": 0.002444,
+              "sie_vs_mie_adj_beta": 0.2734,
+              "sie_vs_mie_adj_p": 0.062772
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.0057,
+              "intercept_p": 0.937168,
+              "sie_vs_mie_adj_beta": -0.1684,
+              "sie_vs_mie_adj_p": 0.335022
+            },
+            "friedman_all_n19_fdr": 0.002928,
+            "all_2P_vs_1P_fdr": 0.01526,
+            "all_4P_vs_1P_fdr": 0.301566
+          },
+          {
+            "metabolite": "RATIO_AcetylCarnitine_div_L_Carnitine",
+            "branch2_axis": "ESRRA_MITO_OXPHOS_FLUX_RATIO",
+            "qc_pool_rsd_pct": 5.99,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.13529,
+            "friedman_all_n19_p": 1e-06,
+            "all_2P_vs_1P_log2fc": 0.9005,
+            "all_2P_vs_1P_p": 4e-06,
+            "all_4P_vs_1P_log2fc": 1.0185,
+            "all_4P_vs_1P_p": 4e-06,
+            "sie_n10_2P_vs_1P_log2fc": 1.0152,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": 0.9454,
+            "sie_n10_4P_vs_1P_p": 0.001953,
+            "mie_n9_2P_vs_1P_log2fc": 0.6918,
+            "mie_n9_2P_vs_1P_p": 0.003906,
+            "mie_n9_4P_vs_1P_log2fc": 1.078,
+            "mie_n9_4P_vs_1P_p": 0.003906,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.8487,
+              "intercept_p": 0.0,
+              "sie_vs_mie_adj_beta": 0.3178,
+              "sie_vs_mie_adj_p": 0.008541
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 1.0608,
+              "intercept_p": 0.0,
+              "sie_vs_mie_adj_beta": -0.3622,
+              "sie_vs_mie_adj_p": 0.143965
+            },
+            "friedman_all_n19_fdr": 7e-06,
+            "all_2P_vs_1P_fdr": 4e-05,
+            "all_4P_vs_1P_fdr": 2.7e-05
+          },
+          {
+            "metabolite": "RATIO_Kynurenine_div_Tryptophan",
+            "branch2_axis": "FIBROTIC_SASP_IDO_TDO_RATIO",
+            "qc_pool_rsd_pct": 3.67,
+            "qc_rsd_gt_20pct_flag": false,
+            "blank_to_bio_median_ratio": 0.72548,
+            "friedman_all_n19_p": 0.000188,
+            "all_2P_vs_1P_log2fc": 0.3713,
+            "all_2P_vs_1P_p": 0.00021,
+            "all_4P_vs_1P_log2fc": 0.1387,
+            "all_4P_vs_1P_p": 0.049366,
+            "sie_n10_2P_vs_1P_log2fc": 0.7248,
+            "sie_n10_2P_vs_1P_p": 0.001953,
+            "sie_n10_4P_vs_1P_log2fc": 0.1838,
+            "sie_n10_4P_vs_1P_p": 0.037109,
+            "mie_n9_2P_vs_1P_log2fc": 0.0774,
+            "mie_n9_2P_vs_1P_p": 0.203125,
+            "mie_n9_4P_vs_1P_log2fc": 0.0495,
+            "mie_n9_4P_vs_1P_p": 0.734375,
+            "val_leu_adjusted_2P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.4062,
+              "intercept_p": 0.0,
+              "sie_vs_mie_adj_beta": 0.5611,
+              "sie_vs_mie_adj_p": 0.000157
+            },
+            "val_leu_adjusted_4P_vs_1P": {
+              "n": 19,
+              "overall_mean_adj_beta": 0.1166,
+              "intercept_p": 0.046474,
+              "sie_vs_mie_adj_beta": 0.1435,
+              "sie_vs_mie_adj_p": 0.277419
+            },
+            "friedman_all_n19_fdr": 0.000573,
+            "all_2P_vs_1P_fdr": 0.0014,
+            "all_4P_vs_1P_fdr": 0.070523
+          }
+        ]
+      },
+      "MSV000097935": {
+        "cohort_id": "MSV000097935",
+        "study_title": "Healthy Aging Metabolomics Study (Rancho Bernardo Study)",
+        "platform": "Thermo Q Exactive positive-mode + Phenomenex Polar C18 RP-LC DDA MS2",
+        "exercise_intervention_arm": false,
+        "clinical_phenotype_access": "controlled_access_not_publicly_downloadable",
+        "branch2_analytical_coverage": "Positive ESI + Polar C18 covers [M+H]+ acylcarnitines (C2-C16), creatine, nicotinamide, proline/hydroxyproline/glycylproline, and L-kynurenine spectral libraries, while sample-level clinical aging phenotype metadata remain DUA/IRB-gated.",
+        "single_cohort_statistical_test_run": false
+      }
+    }
+  },
+  "oracle_guardrail_metrics": {
+    "pains_brenk_alerts": 0,
+    "pains_brenk_alerts_scope": "curated_inhibitor_top_clean_diverse_leads_only",
+    "esrra_mechanism_anchor_slupp332_pains_brenk_alerts": 1,
+    "esrra_mechanism_anchor_alert_note": "SLU-PP-332 carries 1 acylhydrazone Brenk alert (imine_1/Oxygen-nitrogen_single_bond) requiring bioisostere replacement.",
+    "participant_leakage_overlap": 0,
+    "ms_msi_confidence_level": 2,
+    "ms2_cosine_similarity": 0.9927,
+    "ms2_cosine_similarity_basis": "median_authentic_nonself_cosine_excluding_mirror_ge_0.9999",
+    "ms2_cosine_similarity_median": 0.9927,
+    "ms2_cosine_similarity_min": 0.91,
+    "ms2_cosine_similarity_max": 0.9993,
+    "st004303_max_annotated_qc_pool_rsd": {
+      "metabolite": "Glycylproline",
+      "qc_pool_rsd_pct": 24.34
+    },
+    "st004303_qc_rsd_above_20pct_flags": [
+      {
+        "metabolite": "Glycylproline",
+        "qc_pool_rsd_pct": 24.34
+      },
+      {
+        "metabolite": "Prolylleucine",
+        "qc_pool_rsd_pct": 22.62
+      }
+    ],
+    "provenance_sha256_missing_files": 0,
+    "citation_unsupported_claims": null,
+    "citation_audit_status": "deferred_to_manuscript_phase",
+    "batch_confounding_fdr": null,
+    "batch_confounding_fdr_status": "not_applicable_single_cohort_independent_tests_zero_pooling"
+  },
+  "oracle_live_execution_audit": {
+    "executed_at_utc": "2026-12-11T02:53:15Z",
+    "verify_domain_invariants": {
+      "passed": true,
+      "domain_id": "molecular_sports_medicine",
+      "independent_unit_col": "participant_id",
+      "device": "cpu",
+      "base_probe_passed": true,
+      "se3_max_error": 1.3322676295501878e-15,
+      "ms_adduct_roundtrip_error": 0.0,
+      "ms_example_glucose_mh_mz": 181.070664566621,
+      "anti_leakage_probe_passed": true
+    },
+    "audit_multimodal_dossier": {
+      "passed": true,
+      "domain_id": "molecular_sports_medicine",
+      "split_summary": null,
+      "violations": [],
+      "bottleneck_literature_request": null
+    }
+  },
+  "provenance_sha256": {
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/pdb/w1c_round1_triage_and_pdb.json": "c7c2ebcbe01605f945c5e8dd441807bee84c8f42bca318e1e7b8f0fab5515094",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/chembl/w1c_5hub_curation_summary.json": "5ad7896032cddefcdc3917589c51557073d933e10739f473647f4e939c228a0a",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/rdkit/w1c_5hub_sar_safety_summary.json": "c06006aaf2e07d3754ff01ca466c59a77f6e93bd6cf8d33b8abaf7eafe70cc78",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/cohorts/w1c_branch2_single_cohort_stats.json": "2d38cbfd8329de10c83d77b7ba06b9dba322feb7a661fccd3f77f557dacb0740",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/ms2/w1c_branch2_ms2_benchmark.json": "1a3cc114a19c466b7aa8b13fc7d03922cd23a1134e56cc1803b1887a3763f1a3",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/chembl/w1c_5hub_opentargets_drugs.json": "8b721823b94b6a501aed5e6e78abf3df41aba26a47c27737c0c8cf95af08eb25",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/pdb/pdb_00001bqq.cif": "548dd4778bc9d413b1d7517f3c02f90337bbc089514b7d14fed8b394e1b40351",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/pdb/pdb_00003ma2.cif": "8516861e9157634c3ef4f2d7f5cfb33865b736592a31461ad372a1c3c7794b74",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/cofolding/esrra_lbd_pgc1a_slupp332_af3.json": "ee6bb08bbbcb85aacb004c73af9339a5a52d6cbe061bc72bff9a942b6b05e2ec",
+    "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/cofolding/esrra_lbd_pgc1a_slupp332_boltz2.yaml": "7be6080bda5858500244378bfed8bab066d78ea861727476dedabc212900386f"
+  }
+}

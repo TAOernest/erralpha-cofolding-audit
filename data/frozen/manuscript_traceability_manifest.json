@@ -1,0 +1,1018 @@
+{
+  "schema_version": "2.9.5",
+  "handoff_id": "HND-023",
+  "audit_round": 1,
+  "workstream": "Wave 4B + Bundled Wave 6 Polish \u2014 Nature Computational Science 600 DPI Figures, Full Manuscript, SI & 46-Entry Verified BibTeX",
+  "generated_utc": "2026-12-14T03:11:11Z",
+  "primary_venue": "Nature Computational Science",
+  "article_type": "Article",
+  "writing_style_lock": "scientific-writing ONLY",
+  "submission_ready_human_approval": false,
+  "pending_human_pi_confirmations": [
+    "Author list, order, affiliations, and ORCID identifiers",
+    "CRediT author contributions",
+    "Funding sources and grant numbers",
+    "Competing interests statement",
+    "Public GitHub/Zenodo deposit DOI URL"
+  ],
+  "frozen_evidence_anchors": {
+    "wave4_consolidated_freeze_id": "frz-5f7712ab5a3a",
+    "wave2a_multiomics_freeze_id": "frz-8ff7b7d0f991",
+    "stage_2b_md_executed": false,
+    "gate_w2_g2b_verdict": "W2_G2B_CIRCUIT_BREAKER_PIVOT_TO_NAT_COMPUT_SCI"
+  },
+  "verified_inputs_sha256": {
+    "workspace/00_director/WAVE2B_ARCHIVE_AND_WAVE4_6_CHARTER.md": "18bc5a4f50ef8e8bda97d40b2d5c8a8a29bbeaff8e0d73037e0dc8ab57ac12e4",
+    "workspace/00_director/wave2b_archive_and_wave4_6_charter.json": "7ffa41f4359b230958011fc47ba765bcc9cc8a8aab3de23f4e55c6a39e684476",
+    "workspace/01_evidence/wave1_cohort_calibration_and_clinical_intro.md": "d62e9046f8755b755b7d4f1a83157741bce409abb410b28170de07ad7c4461f6",
+    "workspace/02_omics_structure/wave1c_pivot_targets_and_modules.json": "f7829174ac50df200729fd991584e00b4459198dead21c599f6c0df73c74e168",
+    "workspace/03_chem_metabolomics/wave1c_branch2_sar_safety_ms2.json": "4eeee212029c1564745989cf30754ffc7abd0c616073de0aabe757cac85ae7a5",
+    "workspace/03_chem_metabolomics/w2_s1b_compact_3ring_analogs.json": "2f0b4e89d322501ef8e77689d8124455445373625e2c85051f685898dd1f7bb5",
+    "workspace/04_compute_experiments/w2_m1_m2_multiomics_results.json": "d2ac3bacbd6fdc9138c2c6f4dec550c11272e8254e5ec54aa5e7723a5660e5c9",
+    "workspace/04_compute_experiments/w2_s2b_joint_discrimination_results.json": "a06c52d8f9b169ca83c212a3ca862c737c356058b3b58b61119a10c0fb800225",
+    "workspace/06_critic_reviews/HND-014_AUDIT.md": "415bf2ede03b1cad78c0d23e1ce3a0e116aa0c8d924256ba55e6d5ff22164f5d",
+    "workspace/06_critic_reviews/HND-016_AUDIT.md": "9772d2688931d0917c01853d95ed95fcab031edfe2135e91d6c61283c294c228",
+    "workspace/06_critic_reviews/HND-017_AUDIT.md": "c0638c0b858213cdd53ca3b2d1828bb31673eecf7d9bb1b43cd6eb028550998f",
+    "workspace/05_figures_manuscript/source_data_master.json": "73b62ede03509e63b961f98885014ac04f2522c0a8495ff471b30e44aac6fdcc",
+    "workspace/05_figures_manuscript/wave4_consolidated_freeze_receipt.json": "f445163dd0f6f3f866298705dd63336e4d566cf273cf5c2546422bf67b8869fb",
+    "workspace/02_omics_structure/wave1_enpp2_gate_results.json": "f0923fa8a5ec3c20dbb78f034f126df3c5a8eb93fb3775c089d2033a4124206e"
+  },
+  "deliverables_sha256": {
+    "workspace/05_figures_manuscript/manuscript_nat_comput_sci.md": "023c78571592f079c65e978257d6487738e58467ecd0b18c9653aa89d19ebbb7",
+    "workspace/05_figures_manuscript/supplementary_information.md": "7939ced797e435db9ae6f5ada4c5d8453d218ff2e11ae29879753f3854e81782",
+    "workspace/05_figures_manuscript/references.bib": "a3e4e02e5604f16ae3fbf7fda181c13fac4940bdafcb2c9528fcf9de36c74011"
+  },
+  "manuscript_quality_checks": {
+    "abstract_word_count": 196,
+    "abstract_le_200_words": true,
+    "total_manuscript_words": 9066,
+    "total_si_words": 3985,
+    "strict_first_appearance_1_to_N": true,
+    "bibtex_entries_count": 46,
+    "in_text_cited_unique_count": 46,
+    "uncited_bibtex_count": 0,
+    "out_of_range_citations_count": 0,
+    "bibtex_internal_note_count": 0,
+    "references_vs_bibtex_1to1_aligned": true,
+    "claim_bindings_programmatically_resolved": 62,
+    "non_english_cjk_chars_count": 0,
+    "strict_kill_list_residue_count": 0,
+    "hnd009_mentions_count": 0,
+    "nonexistent_sec2_locators_count": 0,
+    "local_windows_paths_in_manuscript_count": 0,
+    "markdown_table_pipe_errors": 0,
+    "all_6_approved_figures_referenced": true,
+    "molstar_sidecar_link_present": true
+  },
+  "round2_defect_closure_log": {
+    "D19-1_table_s7_control_group_verdict_dispatch": "CLOSED (NEG_C29_PATCH2011 -> FALSE_POS_INV; DIAG_3RING_01 -> PASS_DIAG_EXCL (Tier 2); Pos Bench / Inv Ctrl explicitly separated)",
+    "D19-2_strict_1_to_45_first_appearance_and_clean_bibtex": "CLOSED (45/45 strictly 1..45 first-appearance order; 0 note= fields; delong1988roc DOI 10.2307/2531595 added; 1-to-1 References alignment asserted)",
+    "D19-3_programmatic_5fb_seeds_and_ms2_panel": "CLOSED (model_1=3.532 A, model_3=11.349 A extracted directly from s2b; ms2_lut extracted directly from w1m)",
+    "D19-4_programmatic_claim_bindings_and_exact_headings": "CLOSED (62/62 JSON key paths programmatically traversed and verified; all Results headings verified verbatim)",
+    "N19-1_to_N19-5_precision_and_hygiene": "CLOSED (rooks2017 24-wk/16-wk readout; ChEMBL active record counts; XCT790 4/5 ortho & 5/5 total + W2B_05 3.69/3.70 A; local Windows path removed + Palmitoyl-L-carnitine 4th L2a note + split_manifest cited in Methods; Note 1 SE_adj programmatic from w2m)"
+  },
+  "seven_hard_red_lines_audit": {
+    "audit_method": "programmatic_upstream_json_invariant_and_regex_check",
+    "RL-1_bcaa_covariate_only": true,
+    "RL-1_evidence": {
+      "bcaa_permanent_covariates_only": [
+        "L-Valine",
+        "Leucine"
+      ],
+      "bcaa_anti_collision_pmid": "39910243"
+    },
+    "RL-2_ecm_zero_docking": true,
+    "RL-2_evidence": {
+      "docking_permitted": false,
+      "boltz2_receptors_only": [
+        "ESRRA",
+        "ESRRG"
+      ]
+    },
+    "RL-3_esrrg_counter_screen_only": true,
+    "RL-3_evidence": {
+      "esrrg_round1_verdict": "DOWNGRADED_AND_EXCLUDED_FROM_INHIBITION",
+      "muscle_to_cns_ratio": 0.3779
+    },
+    "RL-4_single_cohort_ms2": true,
+    "RL-4_evidence": {
+      "cross_cohort_pooling": false,
+      "latent_space_merging": false,
+      "audited_cohorts": [
+        "MSV000097935",
+        "ST001907",
+        "ST004303"
+      ]
+    },
+    "RL-5_3k6p_negative_control_only": true,
+    "RL-5_evidence": {
+      "banned_pdb_construct": "3K6P",
+      "pharmacological_lock": "AGONIST_ONLY_FORBID_INVERSE_AGONIST"
+    },
+    "RL-6_stage2b_md_not_executed": true,
+    "RL-7_strict_kill_list_residue_count": 0,
+    "RL-7_strict_kill_list_hits": [],
+    "RL-7_enpp2_status": "HISTORICAL_FALSIFIED_RETIRED_NODE_ONLY_IN_FIG1",
+    "drift_count": 0
+  },
+  "live_oracle_audit": {
+    "domain_invariants": {
+      "passed": true,
+      "domain_id": "molecular_sports_medicine",
+      "independent_unit_col": "participant_id",
+      "device": "cpu",
+      "base_probe_passed": true,
+      "se3_max_error": 1.3322676295501878e-15,
+      "ms_adduct_roundtrip_error": 0.0,
+      "ms_example_glucose_mh_mz": 181.070664566621,
+      "anti_leakage_probe_passed": true
+    },
+    "multimodal_dossier": {
+      "passed": true,
+      "domain_id": "molecular_sports_medicine",
+      "split_summary": null,
+      "violations": [],
+      "bottleneck_literature_request": null
+    }
+  },
+  "claims_to_frozen_json_registry": [
+    {
+      "claim_id": "M-C01",
+      "manuscript_section": "Results: Zero-trust multi-modal target falsification converges on peripheral *ESRRA* agonism (Fig. 1)",
+      "metric": "ENPP2_min_adj_fdr_after_deconvolution",
+      "source_bindings": [
+        {
+          "source_file": "workspace/02_omics_structure/wave1_enpp2_gate_results.json",
+          "json_key": "w1_g2_details.summary_metrics.enpp2_min_adj_fdr",
+          "sha256_prefix": "f0923fa8a5ec",
+          "resolved_value": 0.5456657172289048
+        },
+        {
+          "source_file": "workspace/02_omics_structure/wave1_enpp2_gate_results.json",
+          "json_key": "w1_g2_details.summary_metrics.mean_enpp2_r2_explained_by_stromal",
+          "sha256_prefix": "f0923fa8a5ec",
+          "resolved_value": 0.4481193409186221
+        },
+        {
+          "source_file": "workspace/02_omics_structure/wave1_enpp2_gate_results.json",
+          "json_key": "w1_g1_details.lead_variant.rsid",
+          "sha256_prefix": "f0923fa8a5ec",
+          "resolved_value": "rs10283100"
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C02",
+      "manuscript_section": "Results: Zero-trust multi-modal target falsification converges on peripheral *ESRRA* agonism (Fig. 1)",
+      "metric": "mtcojo_and_pathway_mr_passing_counts",
+      "source_bindings": [
+        {
+          "source_file": "workspace/02_omics_structure/wave1c_pivot_targets_and_modules.json",
+          "json_key": "track_a_option_a_summary.total_trackA_deep_audited",
+          "sha256_prefix": "f7829174ac50",
+          "resolved_value": 30
+        },
+        {
+          "source_file": "workspace/02_omics_structure/wave1c_pivot_targets_and_modules.json",
+          "json_key": "track_a_option_a_summary.clean_passing_count",
+          "sha256_prefix": "f7829174ac50",
+          "resolved_value": 0
+        },
+        {
+          "source_file": "workspace/02_omics_structure/wave1c_pivot_targets_and_modules.json",
+          "json_key": "track_b_option_b_summary.pathway_mr_summary.n_tests_non_housekeeping",
+          "sha256_prefix": "f7829174ac50",
+          "resolved_value": 36
+        },
+        {
+          "source_file": "workspace/02_omics_structure/wave1c_pivot_targets_and_modules.json",
+          "json_key": "track_b_option_b_summary.pathway_mr_summary.n_conditioned_ivw_fdr_lt_005",
+          "sha256_prefix": "f7829174ac50",
+          "resolved_value": 0
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C03",
+      "manuscript_section": "Results: Zero-trust multi-modal target falsification converges on peripheral *ESRRA* agonism (Fig. 1, Table S2)",
+      "metric": "ESRRA_vs_ESRRG_vs_FAP_tissue_selectivity",
+      "source_bindings": [
+        {
+          "source_file": "workspace/03_chem_metabolomics/wave1c_branch2_sar_safety_ms2.json",
+          "json_key": "focused_5hub_sar_and_geriatric_safety.hub_summaries.ESRRA.tissue_selectivity.muscle_tpm",
+          "sha256_prefix": "4eeee212029c",
+          "resolved_value": 108.19
+        },
+        {
+          "source_file": "workspace/03_chem_metabolomics/wave1c_branch2_sar_safety_ms2.json",
+          "json_key": "focused_5hub_sar_and_geriatric_safety.hub_summaries.ESRRA.tissue_selectivity.m_to_cns",
+          "sha256_prefix": "4eeee212029c",
+          "resolved_value": 2.425
+        },
+        {
+          "source_file": "workspace/03_chem_metabolomics/wave1c_branch2_sar_safety_ms2.json",
+          "json_key": "focused_5hub_sar_and_geriatric_safety.hub_summaries.FAP.tissue_selectivity.m_to_vasc",
+          "sha256_prefix": "4eeee212029c",
+          "resolved_value": 0.049
+        },
+        {
+          "source_file": "workspace/03_chem_metabolomics/wave1c_branch2_sar_safety_ms2.json",
+          "json_key": "round1_contraindication_quarantine_and_structures.esrrg_round1_audit.muscle_to_cns_ratio",
+          "sha256_prefix": "4eeee212029c",
+          "resolved_value": 0.37789595875064114
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C04",
+      "manuscript_section": "Results: Leak-free cross-platform aging classification and honest frailty downgrade (Fig. 2a\u2013c, Table S3a)",
+      "metric": "cross_platform_N370_LOCO_aging_AUROC",
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.loco_summary.LOCO_B_Prespecified_8Modules.macro_mean_auroc",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.9321
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.loco_summary.LOCO_A_ArchB_Prespecified3.macro_mean_auroc",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.9232
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.loco_summary.LOCO_C_FoldInternal_DeNovo30.macro_mean_auroc",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.9985
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.zero_param_benchmarks.ZeroParam_ESRRA_NegRank.macro_mean_auroc",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.8978
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.batch_confounding_fdr",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 1.4617248152022481e-08
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C05",
+      "manuscript_section": "Results: Leak-free cross-platform aging classification and honest frailty downgrade (Fig. 2d, Table S3b)",
+      "metric": "GSE117525_frailty_nested_cv_honest_downgrade",
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.frailty_nested_cv_n134.models.Clin_AgeSexBMI.oof_auroc",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.7833
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.frailty_nested_cv_n134.models.Clin_AgeSexBMI_Plus_ESRRA_ECMDOWN.oof_auroc",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.7779
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.frailty_nested_cv_n134.primary_delta_auroc",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": -0.0054
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_2_cross_platform_aging.frailty_nested_cv_n134.primary_delong_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.7104
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C06",
+      "manuscript_section": "Results: Within-participant resistance-training divergence and single-cohort MS2-anchored metabolomics (Fig. 3a, Table S4a)",
+      "metric": "RT89_scale_free_Cohen_dz_and_Cohort_Z_RE",
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rt89_meta_features.SPARC.cohen_dz_re",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 1.1771
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rt89_meta_features.ECM_COLLAGEN_BASEMENT_LOSS_DOWN.cohen_dz_re",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.8835
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rt89_meta_features.FAP.cohort_z_re",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.5293
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rt89_meta_features.ESRRA.cohen_dz_re",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.2807
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rt89_meta_features.ESRRA.cohen_dz_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.21638772423830344
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rt89_meta_features.ESRRA.cohort_z_re",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.2118
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rt89_meta_features.ESRRA.cohort_z_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.1630645879428695
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C07",
+      "manuscript_section": "Results: Within-participant resistance-training divergence and single-cohort MS2-anchored metabolomics (Fig. 3b, Table S4b)",
+      "metric": "within_participant_divergence_raw_and_unit_sd_ci95",
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.within_subject_divergence.raw_mod_z.rt_healthy_older_n89.mean_paired_divergence_ecm_minus_esrra",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.6863458378194877
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.within_subject_divergence.raw_mod_z.rt_healthy_older_n89.ci95_half",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.2969
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.within_subject_divergence.independent_unit_sd_matched_hnd014_note2.RT-89.delta_sd",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.8626
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.within_subject_divergence.independent_unit_sd_matched_hnd014_note2.RT-89.ci95_half",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.3276
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.within_subject_divergence.independent_unit_sd_matched_hnd014_note2.Frail-31.delta_sd",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.7458
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.frail_confounder_disclosure.sex_imbalance_fisher_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.03145234414742268
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C08",
+      "manuscript_section": "Results: Within-participant resistance-training divergence and single-cohort MS2-anchored metabolomics (Fig. 3c, Table S4c)",
+      "metric": "GSE157585_metPRT_interaction_honest_ESRRA_NS",
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.metprt_site_adj_interactions_n47.AGING_CORE_UP_37.cohort_z_beta",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.2496
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.metprt_site_adj_interactions_n47.AGING_CORE_UP_37.cohort_z_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.016251202889128073
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.metprt_site_adj_interactions_n47.ESRRA.cohort_z_beta",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": -0.1443
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.metprt_site_adj_interactions_n47.ESRRA.cohort_z_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.45962289468961764
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.metprt_site_adj_interactions_n47.ESRRA.rank_site_adj_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.22365567068411105
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C09",
+      "manuscript_section": "Results: Within-participant resistance-training divergence and single-cohort MS2-anchored metabolomics (Fig. 3d, Table S5)",
+      "metric": "ST004303_single_cohort_ValLeu_adj_and_MS2",
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.st004303_4p_val_leu_adjusted[0].metabolite",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": "Acetyl-L-carnitine"
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.st004303_4p_val_leu_adjusted[0].beta_4p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 1.1224
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.ms2_verified_l2a_cosines.acetyl_l_carnitine.mona_cosine",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.9986
+        },
+        {
+          "source_file": "workspace/03_chem_metabolomics/wave1c_branch2_sar_safety_ms2.json",
+          "json_key": "single_cohort_metabolomics_and_ms2.ms2_panel_summary.median_authentic_nonself_cosine",
+          "sha256_prefix": "4eeee212029c",
+          "resolved_value": 0.9927
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rl1_bcaa_covariates_lock.bcaa_anti_collision_pmid",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": "39910243"
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_3_paired_rt_gap_ms2.rl4_single_cohort_zero_pooling_lock.cross_cohort_pooling",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": false
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C10",
+      "manuscript_section": "Results: Compact three-ring steric rescue, *ESRRA*-over-*ESRRG* selectivity, and the shallow-surface `ligand_iptm` trap (Fig. 4, Tables S6\u2013S7)",
+      "metric": "Boltz2_3ring_rescue_ESRRG_selectivity_and_iptm_trap",
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_4_boltz2_steric_selectivity_iptm.ring_and_selectivity_comparison.wave2b_compact_3ring_tier1_ternary_pct",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 71.4
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_4_boltz2_steric_selectivity_iptm.ring_and_selectivity_comparison.wave2a_hnd015_4ring_ternary_pct",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 35.0
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_4_boltz2_steric_selectivity_iptm.ring_and_selectivity_comparison.ternary_3ring_vs_4ring_fisher_two_sided_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.00247147293816306
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_4_boltz2_steric_selectivity_iptm.ring_and_selectivity_comparison.tier1_esrra_vs_esrrg_orthosteric_fisher_two_sided_p",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 4.982220112821161e-07
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_4_boltz2_steric_selectivity_iptm.scatter_points_summary_counts.total_with_to5fb_plotted",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 265
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_4_boltz2_steric_selectivity_iptm.scatter_points_summary_counts.non_orthosteric_with_iptm_ge_0_85",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 110
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C11",
+      "manuscript_section": "Results: Coactivator PGC-1$\\alpha$ prior lock-in and five systematic Boltz-2 nuclear-receptor failure modes (Fig. 5, Table S7)",
+      "metric": "PGC1a_lockin_binary_H12_release_and_circuit_breaker",
+      "derived_verified_counts": {
+        "ternary_inverse_agonist_locked_seeds_le_4_5A": "25/25"
+      },
+      "source_bindings": [
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_5_pgc1a_lockin_failure_modes.gate_w2_g2b_verdict",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": "W2_G2B_CIRCUIT_BREAKER_PIVOT_TO_NAT_COMPUT_SCI"
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_5_pgc1a_lockin_failure_modes.binary_pooled_ortho_stats.h12_ca_rmsd_to_3d24_A.ligand_level_median_p_two_sided",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.005594405594405594
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_5_pgc1a_lockin_failure_modes.binary_passing_ortho_stats_d17_1.h12_ca_rmsd_to_3d24_A.ligand_level_median_p_two_sided",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.05714285714285714
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_5_pgc1a_lockin_failure_modes.binary_pooled_ortho_stats.phe495_phe510_min_A.ligand_level_median_p_two_sided",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 0.8251748251748252
+        },
+        {
+          "source_file": "workspace/04_compute_experiments/w2_s2b_joint_discrimination_results.json",
+          "json_key": "boltz2_joint_harvest.pooled_job_records.ESRRA_TERN_NEG_5FB_3K6P.seeds[0].phe495_phe510_min_A",
+          "sha256_prefix": "a06c52d8f9b1",
+          "resolved_value": 3.839
+        }
+      ]
+    },
+    {
+      "claim_id": "M-C12",
+      "manuscript_section": "Results: 3D atomic case studies, four-crystal phase space, and zero-waste compute governance (Fig. 6, Table S8)",
+      "metric": "3D_unfolded_5FB_model4_and_zero_waste_GPU_governance",
+      "source_bindings": [
+        {
+          "source_file": "workspace/04_compute_experiments/w2_s2b_joint_discrimination_results.json",
+          "json_key": "boltz2_joint_harvest.pooled_job_records.ESRRA_BIN_NEG_5FB_3K6P.seeds[4].phe495_phe510_min_A",
+          "sha256_prefix": "a06c52d8f9b1",
+          "resolved_value": 11.528
+        },
+        {
+          "source_file": "workspace/04_compute_experiments/w2_s2b_joint_discrimination_results.json",
+          "json_key": "boltz2_joint_harvest.pooled_job_records.ESRRA_BIN_NEG_5FB_3K6P.seeds[4].h12_ca_rmsd_to_3d24_A",
+          "sha256_prefix": "a06c52d8f9b1",
+          "resolved_value": 10.76
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_6_3d_case_studies_governance.compute_governance.wave2a_measured_gpu_hours",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 1.04
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_6_3d_case_studies_governance.compute_governance.wave2b_measured_gpu_hours",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 1.4039
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_6_3d_case_studies_governance.compute_governance.total_boltz2_measured_gpu_hours",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": 2.4439
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_6_3d_case_studies_governance.compute_governance.stage_2b_openmm_md_executed",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": false
+        },
+        {
+          "source_file": "workspace/05_figures_manuscript/source_data_master.json",
+          "json_key": "figure_6_3d_case_studies_governance.compute_governance.stage_2b_avoided_md_gpu_hours_range_a100",
+          "sha256_prefix": "73b62ede0350",
+          "resolved_value": [
+            24.0,
+            40.0
+          ]
+        }
+      ]
+    }
+  ],
+  "verified_bibliography_registry": [
+    {
+      "number": 1,
+      "entry_type": "article",
+      "bibtex_key": "kanbay2024bimagrumab",
+      "year": "2024",
+      "doi": "10.1007/s40520-024-02825-4",
+      "pmid": "39251484",
+      "title": "Effect of Bimagrumab on body composition: a systematic review and meta-analysis"
+    },
+    {
+      "number": 2,
+      "entry_type": "article",
+      "bibtex_key": "rooks2020bimagrumab",
+      "year": "2020",
+      "doi": "10.1001/jamanetworkopen.2020.20836",
+      "pmid": "33074327",
+      "title": "Bimagrumab vs Optimized Standard of Care for Treatment of Sarcopenia in Community-Dwelling Older Adults: A Randomized Clinical Trial"
+    },
+    {
+      "number": 3,
+      "entry_type": "article",
+      "bibtex_key": "rooks2017bimagrumab",
+      "year": "2017",
+      "doi": "10.1111/jgs.14927",
+      "pmid": "28653345",
+      "title": "Treatment of Sarcopenia with Bimagrumab: Results from a Phase II, Randomized, Controlled, Proof-of-Concept Study"
+    },
+    {
+      "number": 4,
+      "entry_type": "article",
+      "bibtex_key": "hofbauer2021bimagrumab",
+      "year": "2021",
+      "doi": "10.1016/S2666-7568(21)00084-2",
+      "pmid": "36098133",
+      "title": "Bimagrumab to improve recovery after hip fracture in older adults: a multicentre, double-blind, randomised, parallel-group, placebo-controlled, phase 2a/b trial"
+    },
+    {
+      "number": 5,
+      "entry_type": "article",
+      "bibtex_key": "hanna2019resilient",
+      "year": "2019",
+      "doi": "10.1016/S1474-4422(19)30200-5",
+      "pmid": "31397289",
+      "title": "Safety and efficacy of intravenous bimagrumab in inclusion body myositis (RESILIENT): a randomised, double-blind, placebo-controlled phase 2b trial"
+    },
+    {
+      "number": 6,
+      "entry_type": "article",
+      "bibtex_key": "becker2015landogrozumab",
+      "year": "2015",
+      "doi": "10.1016/S2213-8587(15)00298-3",
+      "pmid": "26516121",
+      "title": "Myostatin antibody (LY2495655) in older weak fallers: a proof-of-concept, randomised, phase 2 trial"
+    },
+    {
+      "number": 7,
+      "entry_type": "article",
+      "bibtex_key": "heymsfield2026believe",
+      "year": "2026",
+      "doi": "10.1038/s41591-026-04204-0",
+      "pmid": "41772149",
+      "title": "Bimagrumab plus semaglutide alone or in combination for the treatment of obesity: a randomized phase 2 trial"
+    },
+    {
+      "number": 8,
+      "entry_type": "article",
+      "bibtex_key": "green2026tirzepatide",
+      "year": "2026",
+      "doi": "10.1038/s41591-026-04752-5",
+      "pmid": "43003902",
+      "title": "Resistance exercise to attenuate lean mass loss during tirzepatide therapy for obesity: a randomized controlled trial"
+    },
+    {
+      "number": 9,
+      "entry_type": "article",
+      "bibtex_key": "mosenzon2026courage",
+      "year": "2026",
+      "doi": "10.1016/S0140-6736(26)01953-7",
+      "pmid": "43014326",
+      "title": "Trevogrumab (anti-GDF8) with or without garetosmab (anti-activin A) for prevention of muscle loss during semaglutide-induced weight reduction in people with obesity (COURAGE): a two-part, phase 2, double-blind, placebo-controlled, randomised trial"
+    },
+    {
+      "number": 10,
+      "entry_type": "article",
+      "bibtex_key": "zuo2025bcaa",
+      "year": "2025",
+      "doi": "10.1038/s43587-024-00797-8",
+      "pmid": "39910243",
+      "title": "Multi-omic profiling of sarcopenia identifies disrupted branched-chain amino acid catabolism as a causal mechanism and therapeutic target"
+    },
+    {
+      "number": 11,
+      "entry_type": "article",
+      "bibtex_key": "membrez2024trigonelline",
+      "year": "2024",
+      "doi": "10.1038/s42255-024-00997-x",
+      "pmid": "38504132",
+      "title": "Trigonelline is an NAD+ precursor that improves muscle function during ageing and is reduced in human sarcopenia"
+    },
+    {
+      "number": 12,
+      "entry_type": "article",
+      "bibtex_key": "contreras2023enpp2",
+      "year": "2023",
+      "doi": "10.3389/fcell.2023.1017660",
+      "pmid": "36910157",
+      "title": "Single-cell transcriptome dynamics of the autotaxin-lysophosphatidic acid axis during muscle regeneration reveal proliferative effects in mesenchymal fibro-adipogenic progenitors"
+    },
+    {
+      "number": 13,
+      "entry_type": "article",
+      "bibtex_key": "kedlian2024atlas",
+      "year": "2024",
+      "doi": "10.1038/s43587-024-00613-3",
+      "pmid": "38622407",
+      "title": "Human skeletal muscle aging atlas"
+    },
+    {
+      "number": 14,
+      "entry_type": "article",
+      "bibtex_key": "hangelbroek2016gse117525",
+      "year": "2016",
+      "doi": "10.1002/jcsm.12099",
+      "pmid": "27239416",
+      "title": "Expression of protocadherin gamma in skeletal muscle tissue is associated with age and muscle weakness"
+    },
+    {
+      "number": 15,
+      "entry_type": "article",
+      "bibtex_key": "kulkarni2020gse157585",
+      "year": "2020",
+      "doi": "10.18632/aging.104096",
+      "pmid": "33071237",
+      "title": "Metformin alters skeletal muscle transcriptome adaptations to resistance training in older adults"
+    },
+    {
+      "number": 16,
+      "entry_type": "article",
+      "bibtex_key": "phillips2013gse47881",
+      "year": "2013",
+      "doi": "10.1371/journal.pgen.1003389",
+      "pmid": "23555298",
+      "title": "Molecular networks of human muscle adaptation to exercise and age"
+    },
+    {
+      "number": 17,
+      "entry_type": "article",
+      "bibtex_key": "robinson2017gse97084",
+      "year": "2017",
+      "doi": "10.1016/j.cmet.2017.02.009",
+      "pmid": "28273480",
+      "title": "Enhanced Protein Translation Underlies Improved Metabolic and Physical Adaptations to Different Exercise Training Modes in Young and Old Humans"
+    },
+    {
+      "number": 18,
+      "entry_type": "article",
+      "bibtex_key": "pillon2020metamex",
+      "year": "2020",
+      "doi": "10.1038/s41467-019-13869-w",
+      "pmid": "31980607",
+      "title": "Transcriptomic profiling of skeletal muscle adaptations to exercise and inactivity"
+    },
+    {
+      "number": 19,
+      "entry_type": "misc",
+      "bibtex_key": "passaro2025boltz2",
+      "year": "2025",
+      "doi": "10.1101/2025.06.14.659707",
+      "pmid": null,
+      "title": "Boltz-2: Towards Accurate and Efficient Binding Affinity Prediction"
+    },
+    {
+      "number": 20,
+      "entry_type": "article",
+      "bibtex_key": "greschik2008erra",
+      "year": "2008",
+      "doi": "10.1074/jbc.M801920200",
+      "pmid": "18441008",
+      "title": "Communication between the ERRalpha homodimer interface and the PGC-1alpha binding surface via the helix 8-9 loop"
+    },
+    {
+      "number": 21,
+      "entry_type": "article",
+      "bibtex_key": "kallen2007erra",
+      "year": "2007",
+      "doi": "10.1074/jbc.M703337200",
+      "pmid": "17556356",
+      "title": "Crystal structure of human estrogen-related receptor alpha in complex with a synthetic inverse agonist reveals its novel molecular mechanism"
+    },
+    {
+      "number": 22,
+      "entry_type": "article",
+      "bibtex_key": "shinozuka2021erra",
+      "year": "2021",
+      "doi": "10.1021/acsmedchemlett.1c00100",
+      "pmid": "34055231",
+      "title": "Discovery of a Novel Class of ERR\u03b1 Agonists"
+    },
+    {
+      "number": 23,
+      "entry_type": "article",
+      "bibtex_key": "maher2023isabela",
+      "year": "2023",
+      "doi": "10.1001/jama.2023.5355",
+      "pmid": "37159034",
+      "title": "Ziritaxestat, a Novel Autotaxin Inhibitor, and Lung Function in Idiopathic Pulmonary Fibrosis: The ISABELA 1 and 2 Randomized Clinical Trials"
+    },
+    {
+      "number": 24,
+      "entry_type": "article",
+      "bibtex_key": "zhu2018mtcojo",
+      "year": "2018",
+      "doi": "10.1038/s41467-017-02317-2",
+      "pmid": "29335400",
+      "title": "Causal associations between risk factors and common diseases inferred from GWAS summary data"
+    },
+    {
+      "number": 25,
+      "entry_type": "article",
+      "bibtex_key": "suh2025fap",
+      "year": "2025",
+      "doi": "10.1002/jcsm.13730",
+      "pmid": "39956945",
+      "title": "Aged-Related Fibroblast Activation Protein Expression in Skeletal Muscles Evaluated by PET Imaging"
+    },
+    {
+      "number": 26,
+      "entry_type": "article",
+      "bibtex_key": "timmons2018nar",
+      "year": "2018",
+      "doi": "10.1093/nar/gky570",
+      "pmid": "29986096",
+      "title": "A coding and non-coding transcriptomic perspective on the genomics of human metabolic disease"
+    },
+    {
+      "number": 27,
+      "entry_type": "article",
+      "bibtex_key": "raue2012gse28422",
+      "year": "2012",
+      "doi": "10.1152/japplphysiol.00435.2011",
+      "pmid": "22302958",
+      "title": "Transcriptome signature of resistance exercise adaptations: mixed muscle and fiber type specific profiles in young and old adults"
+    },
+    {
+      "number": 28,
+      "entry_type": "article",
+      "bibtex_key": "barbie2009ssgsea",
+      "year": "2009",
+      "doi": "10.1038/nature08460",
+      "pmid": "19847166",
+      "title": "Systematic RNA interference reveals that oncogenic KRAS-driven cancers require TBK1"
+    },
+    {
+      "number": 29,
+      "entry_type": "article",
+      "bibtex_key": "delong1988roc",
+      "year": "1988",
+      "doi": "10.2307/2531595",
+      "pmid": "3203132",
+      "title": "Comparing the areas under two or more correlated receiver operating characteristic curves: a nonparametric approach"
+    },
+    {
+      "number": 30,
+      "entry_type": "article",
+      "bibtex_key": "dersimonian1986meta",
+      "year": "1986",
+      "doi": "10.1016/0197-2456(86)90046-2",
+      "pmid": "3802833",
+      "title": "Meta-analysis in clinical trials"
+    },
+    {
+      "number": 31,
+      "entry_type": "article",
+      "bibtex_key": "sumner2007msi",
+      "year": "2007",
+      "doi": "10.1007/s11306-007-0082-2",
+      "pmid": "24039616",
+      "title": "Proposed minimum reporting standards for chemical analysis Chemical Analysis Working Group (CAWG) Metabolomics Standards Initiative (MSI)"
+    },
+    {
+      "number": 32,
+      "entry_type": "article",
+      "bibtex_key": "schymanski2014msi",
+      "year": "2014",
+      "doi": "10.1021/es5002105",
+      "pmid": "24476540",
+      "title": "Identifying Small Molecules via High Resolution Mass Spectrometry: Communicating Confidence"
+    },
+    {
+      "number": 33,
+      "entry_type": "article",
+      "bibtex_key": "billon2023slupp332",
+      "year": "2023",
+      "doi": "10.1021/acschembio.2c00720",
+      "pmid": "36988910",
+      "title": "Synthetic ERR\u03b1/\u03b2/\u03b3 Agonist Induces an ERR\u03b1-Dependent Acute Aerobic Exercise Response and Enhances Exercise Capacity"
+    },
+    {
+      "number": 34,
+      "entry_type": "article",
+      "bibtex_key": "hampton2023slupp915",
+      "year": "2023",
+      "doi": "10.1016/j.ejmech.2023.115582",
+      "pmid": "37421886",
+      "title": "Development and pharmacological evaluation of a new chemical series of potent pan-ERR agonists, identification of SLU-PP-915"
+    },
+    {
+      "number": 35,
+      "entry_type": "article",
+      "bibtex_key": "billon2026slupp915",
+      "year": "2026",
+      "doi": "10.1016/j.jpet.2025.103787",
+      "pmid": "41421047",
+      "title": "An orally active estrogen receptor-related receptor agonist, SLU-PP-915, enhances aerobic exercise capacity"
+    },
+    {
+      "number": 36,
+      "entry_type": "article",
+      "bibtex_key": "patch2011erra",
+      "year": "2011",
+      "doi": "10.1021/jm101063h",
+      "pmid": "21218783",
+      "title": "Identification of diaryl ether-based ligands for estrogen-related receptor \u03b1 as potential antidiabetic agents"
+    },
+    {
+      "number": 37,
+      "entry_type": "article",
+      "bibtex_key": "baell2010pains",
+      "year": "2010",
+      "doi": "10.1021/jm901137j",
+      "pmid": "20131845",
+      "title": "New substructure filters for removal of pan assay interference compounds (PAINS) from screening libraries and for their exclusion in bioassays"
+    },
+    {
+      "number": 38,
+      "entry_type": "article",
+      "bibtex_key": "brenk2008filters",
+      "year": "2008",
+      "doi": "10.1002/cmdc.200700139",
+      "pmid": "18064617",
+      "title": "Lessons learnt from assembling screening libraries for drug discovery for neglected diseases"
+    },
+    {
+      "number": 39,
+      "entry_type": "article",
+      "bibtex_key": "wager2016mpo",
+      "year": "2016",
+      "doi": "10.1021/acschemneuro.6b00029",
+      "pmid": "26991242",
+      "title": "Central Nervous System Multiparameter Optimization Desirability: Application in Drug Discovery"
+    },
+    {
+      "number": 40,
+      "entry_type": "article",
+      "bibtex_key": "wang2020etkdg",
+      "year": "2020",
+      "doi": "10.1021/acs.jcim.0c00025",
+      "pmid": "32155061",
+      "title": "Improving Conformer Generation for Small Rings and Macrocycles Based on Distance Geometry and Experimental Torsional-Angle Preferences"
+    },
+    {
+      "number": 41,
+      "entry_type": "article",
+      "bibtex_key": "ertl2009sascore",
+      "year": "2009",
+      "doi": "10.1186/1758-2946-1-8",
+      "pmid": "20298526",
+      "title": "Estimation of synthetic accessibility score of drug-like molecules based on molecular complexity and fragment contributions"
+    },
+    {
+      "number": 42,
+      "entry_type": "article",
+      "bibtex_key": "busch2004xct790",
+      "year": "2004",
+      "doi": "10.1021/jm049334f",
+      "pmid": "15509154",
+      "title": "Identification of a selective inverse agonist for the orphan nuclear receptor estrogen-related receptor alpha"
+    },
+    {
+      "number": 43,
+      "entry_type": "article",
+      "bibtex_key": "patch2017erra",
+      "year": "2017",
+      "doi": "10.1016/j.ejmech.2017.07.015",
+      "pmid": "28735214",
+      "title": "Indazole-based ligands for estrogen-related receptor \u03b1 as potential anti-diabetic agents"
+    },
+    {
+      "number": 44,
+      "entry_type": "article",
+      "bibtex_key": "kabsch1976rotation",
+      "year": "1976",
+      "doi": "10.1107/S0567739476001873",
+      "pmid": null,
+      "title": "A solution for the best rotation to relate two sets of vectors"
+    },
+    {
+      "number": 45,
+      "entry_type": "article",
+      "bibtex_key": "brazma2001miame",
+      "year": "2001",
+      "doi": "10.1038/ng1201-365",
+      "pmid": "11726920",
+      "title": "Minimum information about a microarray experiment (MIAME)-toward standards for microarray data"
+    },
+    {
+      "number": 46,
+      "entry_type": "article",
+      "bibtex_key": "walsh2021dome",
+      "year": "2021",
+      "doi": "10.1038/s41592-021-01205-4",
+      "pmid": "34316068",
+      "title": "DOME: recommendations for supervised machine learning validation in biology"
+    }
+  ]
+}

@@ -1,0 +1,2073 @@
+{
+  "schema_version": "2.7.0",
+  "handoff_id": "HND-018",
+  "workstream": "Wave 4 \u2014 Nature Computational Science 6-Figure Publication Suite & Source-Data Freeze",
+  "generated_utc": "2026-12-13T05:02:11Z",
+  "primary_venue": "Nature Computational Science",
+  "stage_2b_md_executed": false,
+  "upstream_input_sha256_verified_14of14": {
+    "workspace/00_director/WAVE2B_ARCHIVE_AND_WAVE4_6_CHARTER.md": "18bc5a4f50ef8e8bda97d40b2d5c8a8a29bbeaff8e0d73037e0dc8ab57ac12e4",
+    "workspace/00_director/wave2b_archive_and_wave4_6_charter.json": "7ffa41f4359b230958011fc47ba765bcc9cc8a8aab3de23f4e55c6a39e684476",
+    "workspace/01_evidence/wave1_calibrated_cohort_metadata.csv": "2a9631b9068eb1faf0eaeb5a37b52846ff28feee7acb6665708a4dc2e6641bdf",
+    "workspace/02_omics_structure/wave1c_pivot_targets_and_modules.json": "f7829174ac50df200729fd991584e00b4459198dead21c599f6c0df73c74e168",
+    "workspace/03_chem_metabolomics/wave1c_branch2_sar_safety_ms2.json": "4eeee212029c1564745989cf30754ffc7abd0c616073de0aabe757cac85ae7a5",
+    "workspace/03_chem_metabolomics/w2_s1_esrra_zero_alert_analogs.json": "0e7d2dab2baa92442c73007a0329c46c1336947b2d9175d75ed245e9ba585fad",
+    "workspace/03_chem_metabolomics/w2_s1b_compact_3ring_analogs.json": "2f0b4e89d322501ef8e77689d8124455445373625e2c85051f685898dd1f7bb5",
+    "workspace/04_compute_experiments/w2_m1_m2_multiomics_results.json": "d2ac3bacbd6fdc9138c2c6f4dec550c11272e8254e5ec54aa5e7723a5660e5c9",
+    "workspace/04_compute_experiments/w2_s2_boltz2_discrimination_results.json": "feea2a652f58f57403017177ebcd744127152427cfcf488f97fc8d391aa994e7",
+    "workspace/04_compute_experiments/w2_s2b_joint_discrimination_results.json": "a06c52d8f9b169ca83c212a3ca862c737c356058b3b58b61119a10c0fb800225",
+    "workspace/06_critic_reviews/HND-014_AUDIT.md": "415bf2ede03b1cad78c0d23e1ce3a0e116aa0c8d924256ba55e6d5ff22164f5d",
+    "workspace/06_critic_reviews/HND-015_AUDIT.md": "a35e33832a577c75b63bbde5d2655a74061fa396b676424de24ddc1c416752d9",
+    "workspace/06_critic_reviews/HND-016_AUDIT.md": "9772d2688931d0917c01853d95ed95fcab031edfe2135e91d6c61283c294c228",
+    "workspace/06_critic_reviews/HND-017_AUDIT.md": "c0638c0b858213cdd53ca3b2d1828bb31673eecf7d9bb1b43cd6eb028550998f"
+  },
+  "upstream_freeze_anchor": "frz-8ff7b7d0f991",
+  "figure_1_target_attrition": {
+    "attrition_stages": [
+      {
+        "stage": "Track A mtCOJO\nCausal Screen",
+        "tested": 30,
+        "passed": 0,
+        "note": "0/30 passed; ENPP2 retired (adj FDR=0.546)"
+      },
+      {
+        "stage": "Pathway-MR\n(Non-HK)",
+        "tested": 36,
+        "passed": 0,
+        "note": "0/36 passed; honest non-causal framing"
+      },
+      {
+        "stage": "Core Aging-RT\nNetwork Nodes",
+        "tested": 60,
+        "passed": 5,
+        "note": "4 NMJ + ESRRG quarantined -> 5 actionable hubs"
+      },
+      {
+        "stage": "5-Hub SAR &\nGeriatric Safety",
+        "tested": 5,
+        "passed": 1,
+        "note": "MMP14/PDGFRA/SMAD3/FAP dropped -> ESRRA only"
+      },
+      {
+        "stage": "Wave 2A 4-Ring\nBoltz-2 Gate",
+        "tested": 8,
+        "passed": 0,
+        "note": "0/8 passed (35.0% ortho); steric overload"
+      },
+      {
+        "stage": "Wave 2B 3-Ring\nTier-1 W2-G2b",
+        "tested": 7,
+        "passed": 1,
+        "note": "1/7 Tier-1 lead passed (ESRRA_W2B_05; 71.4% ortho)"
+      }
+    ],
+    "hub_triage_matrix": [
+      {
+        "hub": "MMP14",
+        "chembl_actives": 1109,
+        "fatal_flag": "ADAMTS5 off-target 8.3-21.0 nM",
+        "disposition": "Eliminated"
+      },
+      {
+        "hub": "PDGFRA",
+        "chembl_actives": 1510,
+        "fatal_flag": "6 boxed-warning TKIs",
+        "disposition": "Eliminated"
+      },
+      {
+        "hub": "SMAD3",
+        "chembl_actives": 17,
+        "fatal_flag": "0 validated MH2 leads",
+        "disposition": "Eliminated"
+      },
+      {
+        "hub": "FAP",
+        "chembl_actives": 736,
+        "fatal_flag": "M/Vasc=0.049; RT UP +0.529 Z",
+        "disposition": "Demoted"
+      },
+      {
+        "hub": "ESRRG",
+        "chembl_actives": 0,
+        "fatal_flag": "M/CNS=0.378 (RL-3 brain-enriched)",
+        "disposition": "Counter-Screen"
+      },
+      {
+        "hub": "ESRRA",
+        "chembl_actives": 344,
+        "fatal_flag": "Agonist-only; RT-resistant",
+        "disposition": "Primary Target"
+      }
+    ]
+  },
+  "figure_2_cross_platform_aging": {
+    "n_pre_only_participants": 370,
+    "unit_overlap_count": 0,
+    "batch_confounding_fdr": 1.4617248152022481e-08,
+    "loco_summary": {
+      "LOCO_A_ArchB_Prespecified3": {
+        "macro_mean_auroc": 0.9232,
+        "per_cohort": {
+          "GSE97084": {
+            "auroc": 0.979,
+            "ci95": [
+              0.9475,
+              1.0
+            ],
+            "n_total": 52
+          },
+          "GSE157585": {
+            "auroc": 0.9568,
+            "ci95": [
+              0.9131,
+              1.0
+            ],
+            "n_total": 86
+          },
+          "GSE117525": {
+            "auroc": 0.8319,
+            "ci95": [
+              0.7618,
+              0.9019
+            ],
+            "n_total": 187
+          },
+          "GSE47881": {
+            "auroc": 0.925,
+            "ci95": [
+              0.8223,
+              1.0
+            ],
+            "n_total": 26
+          }
+        },
+        "gse157585_uk_only_auroc": 0.9352,
+        "gse117525_male_only_auroc": 0.818,
+        "gse47881_spearman_rho": 0.6533,
+        "gse47881_spearman_p": 1.144169569048015e-06,
+        "gse47881_strata": {
+          "young_adult_20_28": -13.329834478804088,
+          "middle_aged_45_55": -9.282244696349332,
+          "older_adult_64_75": -6.335486493816827
+        }
+      },
+      "LOCO_B_Prespecified_8Modules": {
+        "macro_mean_auroc": 0.9321,
+        "per_cohort": {
+          "GSE97084": {
+            "auroc": 0.9655,
+            "ci95": [
+              0.9229,
+              1.0
+            ],
+            "n_total": 52
+          },
+          "GSE157585": {
+            "auroc": 0.9663,
+            "ci95": [
+              0.9322,
+              1.0
+            ],
+            "n_total": 86
+          },
+          "GSE117525": {
+            "auroc": 0.8714,
+            "ci95": [
+              0.8088,
+              0.9341
+            ],
+            "n_total": 187
+          },
+          "GSE47881": {
+            "auroc": 0.925,
+            "ci95": [
+              0.8127,
+              1.0
+            ],
+            "n_total": 26
+          }
+        },
+        "gse157585_uk_only_auroc": 0.9537,
+        "gse117525_male_only_auroc": 0.8608,
+        "gse47881_spearman_rho": 0.6057,
+        "gse47881_spearman_p": 1.0400026695909887e-05,
+        "gse47881_strata": {
+          "young_adult_20_28": -30.37089420634594,
+          "middle_aged_45_55": -26.522305045928704,
+          "older_adult_64_75": -24.097683771056076
+        }
+      },
+      "LOCO_D_Calibrated60_Module": {
+        "macro_mean_auroc": 0.9598,
+        "per_cohort": {
+          "GSE97084": {
+            "auroc": 0.991,
+            "ci95": [
+              0.9754,
+              1.0
+            ],
+            "n_total": 52
+          },
+          "GSE157585": {
+            "auroc": 0.989,
+            "ci95": [
+              0.9733,
+              1.0
+            ],
+            "n_total": 86
+          },
+          "GSE117525": {
+            "auroc": 0.9092,
+            "ci95": [
+              0.8541,
+              0.9643
+            ],
+            "n_total": 187
+          },
+          "GSE47881": {
+            "auroc": 0.95,
+            "ci95": [
+              0.8681,
+              1.0
+            ],
+            "n_total": 26
+          }
+        },
+        "gse157585_uk_only_auroc": 0.9802,
+        "gse117525_male_only_auroc": 0.9117,
+        "gse47881_spearman_rho": 0.6697,
+        "gse47881_spearman_p": 4.890720847402772e-07,
+        "gse47881_strata": {
+          "young_adult_20_28": -18.52023576711256,
+          "middle_aged_45_55": -14.194640376964763,
+          "older_adult_64_75": -11.490819165722748
+        }
+      },
+      "LOCO_C_FoldInternal_DeNovo30": {
+        "macro_mean_auroc": 0.9985,
+        "per_cohort": {
+          "GSE97084": {
+            "auroc": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n_total": 52
+          },
+          "GSE157585": {
+            "auroc": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n_total": 86
+          },
+          "GSE117525": {
+            "auroc": 0.9939,
+            "ci95": [
+              0.9825,
+              1.0
+            ],
+            "n_total": 187
+          },
+          "GSE47881": {
+            "auroc": 1.0,
+            "ci95": [
+              1.0,
+              1.0
+            ],
+            "n_total": 26
+          }
+        },
+        "gse157585_uk_only_auroc": 1.0,
+        "gse117525_male_only_auroc": 0.9934,
+        "gse47881_spearman_rho": 0.8448,
+        "gse47881_spearman_p": 2.986833515732973e-13,
+        "gse47881_strata": {
+          "young_adult_20_28": -0.09933303347246293,
+          "middle_aged_45_55": -0.03313009434662533,
+          "older_adult_64_75": 0.007925231136093256
+        }
+      }
+    },
+    "zero_param_benchmarks": {
+      "ZeroParam_ESRRA_NegRank": {
+        "macro_mean_auroc": 0.8978,
+        "per_cohort": {
+          "GSE97084": {
+            "auroc": 0.913,
+            "ci95": [
+              0.8367,
+              0.9893
+            ]
+          },
+          "GSE157585": {
+            "auroc": 0.9443,
+            "ci95": [
+              0.8958,
+              0.9928
+            ]
+          },
+          "GSE117525": {
+            "auroc": 0.7587,
+            "ci95": [
+              0.6774,
+              0.84
+            ]
+          },
+          "GSE47881": {
+            "auroc": 0.975,
+            "ci95": [
+              0.9281,
+              1.0
+            ]
+          }
+        }
+      },
+      "NegControl_Housekeeping_SSGSEA": {
+        "macro_mean_auroc": 0.5554,
+        "per_cohort": {
+          "GSE97084": {
+            "auroc": 0.8621,
+            "ci95": [
+              0.747,
+              0.9771
+            ]
+          },
+          "GSE157585": {
+            "auroc": 0.3443,
+            "ci95": [
+              0.2024,
+              0.4862
+            ]
+          },
+          "GSE117525": {
+            "auroc": 0.5152,
+            "ci95": [
+              0.4245,
+              0.6059
+            ]
+          },
+          "GSE47881": {
+            "auroc": 0.5,
+            "ci95": [
+              0.2575,
+              0.7425
+            ]
+          }
+        }
+      },
+      "AuxComparator_FAP_Rank_ONLY": {
+        "macro_mean_auroc": 0.6166,
+        "per_cohort": {
+          "GSE97084": {
+            "auroc": 0.7241,
+            "ci95": [
+              0.58,
+              0.8683
+            ]
+          },
+          "GSE157585": {
+            "auroc": 0.6,
+            "ci95": [
+              0.4594,
+              0.7406
+            ]
+          },
+          "GSE117525": {
+            "auroc": 0.5486,
+            "ci95": [
+              0.4527,
+              0.6446
+            ]
+          },
+          "GSE47881": {
+            "auroc": 0.5938,
+            "ci95": [
+              0.3685,
+              0.819
+            ]
+          }
+        }
+      }
+    },
+    "frailty_nested_cv_n134": {
+      "models": {
+        "Clin_AgeSex": {
+          "oof_auroc": 0.7494,
+          "ci95": [
+            0.6627,
+            0.8361
+          ],
+          "brier": 0.196
+        },
+        "Clin_AgeSexBMI": {
+          "oof_auroc": 0.7833,
+          "ci95": [
+            0.7019,
+            0.8647
+          ],
+          "brier": 0.1805
+        },
+        "Mol_ESRRA_ECMDOWN_Only": {
+          "oof_auroc": 0.6676,
+          "ci95": [
+            0.5751,
+            0.7602
+          ],
+          "brier": 0.2255
+        },
+        "Clin_AgeSex_Plus_ESRRA_ECMDOWN": {
+          "oof_auroc": 0.7541,
+          "ci95": [
+            0.6683,
+            0.8399
+          ],
+          "brier": 0.1941
+        },
+        "Clin_AgeSexBMI_Plus_ESRRA_ECMDOWN": {
+          "oof_auroc": 0.7779,
+          "ci95": [
+            0.6952,
+            0.8606
+          ],
+          "brier": 0.182
+        },
+        "Clin_AgeSexBMI_Plus_ArchB3": {
+          "oof_auroc": 0.7837,
+          "ci95": [
+            0.7005,
+            0.867
+          ],
+          "brier": 0.1781
+        },
+        "Clin_AgeSexBMI_Plus_ZeroShot_LOCO_A": {
+          "oof_auroc": 0.7873,
+          "ci95": [
+            0.7057,
+            0.8689
+          ],
+          "brier": 0.1781
+        },
+        "Clin_AgeSexBMI_Plus_ZeroShot_LOCO_B": {
+          "oof_auroc": 0.7745,
+          "ci95": [
+            0.6916,
+            0.8575
+          ],
+          "brier": 0.1806
+        },
+        "Clin_AgeSexBMI_Plus_Calibrated60_NET": {
+          "oof_auroc": 0.7873,
+          "ci95": [
+            0.705,
+            0.8697
+          ],
+          "brier": 0.178
+        }
+      },
+      "primary_delta_auroc": -0.0054,
+      "primary_delong_p": 0.7104
+    }
+  },
+  "figure_3_paired_rt_gap_ms2": {
+    "n_paired_total": 214,
+    "rt89_meta_features": {
+      "SPARC": {
+        "cohen_dz_re": 1.1771,
+        "cohen_dz_ci95": [
+          0.8639,
+          1.4904
+        ],
+        "cohen_dz_p": 1.77621401045196e-13,
+        "cohen_dz_i2_pct": 19.1,
+        "cohort_z_re": 1.1003,
+        "cohort_z_ci95": [
+          0.6417,
+          1.559
+        ],
+        "cohort_z_p": 2.5759183878582143e-06
+      },
+      "ECM_COLLAGEN_BASEMENT_LOSS_DOWN": {
+        "cohen_dz_re": 0.8835,
+        "cohen_dz_ci95": [
+          0.3498,
+          1.4172
+        ],
+        "cohen_dz_p": 0.0011764949272205962,
+        "cohen_dz_i2_pct": 73.9,
+        "cohort_z_re": 0.7949,
+        "cohort_z_ci95": [
+          0.3305,
+          1.2593
+        ],
+        "cohort_z_p": 0.0007945235550708058
+      },
+      "FAP": {
+        "cohen_dz_re": 0.4489,
+        "cohen_dz_ci95": [
+          0.0396,
+          0.8581
+        ],
+        "cohen_dz_p": 0.03157579172313455,
+        "cohen_dz_i2_pct": 64.1,
+        "cohort_z_re": 0.5293,
+        "cohort_z_ci95": [
+          0.1652,
+          0.8935
+        ],
+        "cohort_z_p": 0.004388907687193488
+      },
+      "FIBROTIC_REMODELING_SASP_UP": {
+        "cohen_dz_re": 0.2993,
+        "cohen_dz_ci95": [
+          -0.0652,
+          0.6639
+        ],
+        "cohen_dz_p": 0.10756607626667133,
+        "cohen_dz_i2_pct": 58.9,
+        "cohort_z_re": 0.2062,
+        "cohort_z_ci95": [
+          -0.0269,
+          0.4394
+        ],
+        "cohort_z_p": 0.0830046299986501
+      },
+      "ESRRA": {
+        "cohen_dz_re": 0.2807,
+        "cohen_dz_ci95": [
+          -0.1644,
+          0.7258
+        ],
+        "cohen_dz_p": 0.21638772423830344,
+        "cohen_dz_i2_pct": 72.3,
+        "cohort_z_re": 0.2118,
+        "cohort_z_ci95": [
+          -0.0858,
+          0.5094
+        ],
+        "cohort_z_p": 0.1630645879428695
+      },
+      "HOUSEKEEPING_NEGATIVE_CONTROL": {
+        "cohen_dz_re": 0.1806,
+        "cohen_dz_ci95": [
+          -0.1745,
+          0.5356
+        ],
+        "cohen_dz_p": 0.3188880931730206,
+        "cohen_dz_i2_pct": 58.1,
+        "cohort_z_re": 0.0702,
+        "cohort_z_ci95": [
+          -0.023,
+          0.1633
+        ],
+        "cohort_z_p": 0.13992506174719505
+      },
+      "MITO_OXPHOS_METABOLIC_ADAPTATION": {
+        "cohen_dz_re": -0.0534,
+        "cohen_dz_ci95": [
+          -0.4188,
+          0.312
+        ],
+        "cohen_dz_p": 0.7745899164139072,
+        "cohen_dz_i2_pct": 61.1,
+        "cohort_z_re": 0.0702,
+        "cohort_z_ci95": [
+          -0.0138,
+          0.1542
+        ],
+        "cohort_z_p": 0.10128519742297888
+      }
+    },
+    "esrra_platform_sd_compression": {
+      "gse157585_rnaseq_sd_delta": 0.0083,
+      "gse117525_array_sd_delta": 0.0533
+    },
+    "within_subject_divergence": {
+      "raw_mod_z": {
+        "rt_healthy_older_n89": {
+          "mean_delta_z_ecm_down": 0.8139382047068642,
+          "mean_delta_z_esrra": 0.1275923668873763,
+          "mean_paired_divergence_ecm_minus_esrra": 0.6863458378194877,
+          "paired_t_stat": 4.594007175803323,
+          "paired_t_p": 1.4422867981806521e-05,
+          "wilcoxon_p": 4.829900197939394e-06,
+          "df": 88.0,
+          "se": 0.1494,
+          "t_crit_975": 1.9873,
+          "ci95_half": 0.2969,
+          "ci95_low": 0.3894,
+          "ci95_high": 0.9832
+        },
+        "frail_2x_older_n31": {
+          "mean_delta_z_ecm_down": 0.6778046860995316,
+          "mean_delta_z_esrra": 0.08588602171236051,
+          "mean_paired_divergence_ecm_minus_esrra": 0.591918664387171,
+          "paired_t_stat": 2.6053590049428985,
+          "paired_t_p": 0.014146619615667056,
+          "wilcoxon_p": 0.024645620957016945,
+          "df": 30.0,
+          "se": 0.2272,
+          "t_crit_975": 2.0423,
+          "ci95_half": 0.464,
+          "ci95_low": 0.1279,
+          "ci95_high": 1.0559
+        }
+      },
+      "independent_unit_sd_matched_hnd014_note2": {
+        "RT-89": {
+          "delta_sd": 0.8626,
+          "t_stat": 5.232,
+          "paired_t_p": 1.13e-06,
+          "wilcoxon_p": 4.13e-07,
+          "df": 88.0,
+          "se": 0.1649,
+          "t_crit_975": 1.9873,
+          "ci95_half": 0.3276,
+          "ci95_low": 0.535,
+          "ci95_high": 1.1902
+        },
+        "Frail-31": {
+          "delta_sd": 0.7458,
+          "t_stat": 2.925,
+          "paired_t_p": 0.00651,
+          "wilcoxon_p": 0.011,
+          "df": 30.0,
+          "se": 0.255,
+          "t_crit_975": 2.0423,
+          "ci95_half": 0.5207,
+          "ci95_low": 0.2251,
+          "ci95_high": 1.2665
+        }
+      }
+    },
+    "frail_confounder_disclosure": {
+      "frail_n": 31,
+      "healthy_n": 41,
+      "frail_female_pct": 64.52,
+      "healthy_female_pct": 36.59,
+      "sex_imbalance_fisher_p": 0.03145234414742268,
+      "frail_frequency": "2x/wk (24 weeks)",
+      "healthy_frequency": "3x/wk (24 weeks)"
+    },
+    "metprt_site_adj_interactions_n47": {
+      "AGING_CORE_UP_37": {
+        "cohort_z_beta": 0.2496,
+        "cohort_z_se": 0.0999,
+        "cohort_z_p": 0.016251202889128073,
+        "rank_site_adj_p": 0.08316208662110991
+      },
+      "FAP": {
+        "cohort_z_beta": 0.3756,
+        "cohort_z_se": 0.3386,
+        "cohort_z_p": 0.2733908292179808,
+        "rank_site_adj_p": 0.37807191365829346
+      },
+      "ECM_COLLAGEN_BASEMENT_LOSS_DOWN": {
+        "cohort_z_beta": 0.176,
+        "cohort_z_se": 0.2653,
+        "cohort_z_p": 0.5104169564546742,
+        "rank_site_adj_p": 0.6014655298877865
+      },
+      "SPARC": {
+        "cohort_z_beta": 0.0408,
+        "cohort_z_se": 0.3054,
+        "cohort_z_p": 0.8942770544560193,
+        "rank_site_adj_p": 0.5855674602436427
+      },
+      "ESRRA": {
+        "cohort_z_beta": -0.1443,
+        "cohort_z_se": 0.1935,
+        "cohort_z_p": 0.45962289468961764,
+        "rank_site_adj_p": 0.22365567068411105
+      }
+    },
+    "rl1_bcaa_covariates_lock": {
+      "bcaa_permanent_covariates_only": [
+        "L-Valine",
+        "Leucine"
+      ],
+      "bcaa_anti_collision_pmid": "39910243",
+      "status": "PERMANENT_COVARIATES_ONLY_NEVER_PRIMARY_TARGETS"
+    },
+    "rl4_single_cohort_zero_pooling_lock": {
+      "primary_analyzed_cohort": "ST004303",
+      "cross_cohort_pooling": false,
+      "latent_space_merging": false,
+      "audited_cohorts_strictly_unpooled": [
+        "MSV000097935",
+        "ST001907",
+        "ST004303"
+      ],
+      "msv000097935_single_cohort_statistical_test_run": false
+    },
+    "st004303_4p_val_leu_adjusted": [
+      {
+        "metabolite": "Acetyl-L-carnitine",
+        "axis": "ESRRA_MITO_OXPHOS",
+        "beta_4p": 1.1224,
+        "p_4p": 0.0,
+        "qc_pool_rsd_pct": 10.37,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "Propionylcarnitine",
+        "axis": "ESRRA_MITO_OXPHOS",
+        "beta_4p": -0.5007,
+        "p_4p": 0.0,
+        "qc_pool_rsd_pct": 14.03,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "Hexanoylcarnitine",
+        "axis": "ESRRA_MITO_OXPHOS",
+        "beta_4p": 0.7066,
+        "p_4p": 9e-05,
+        "qc_pool_rsd_pct": 11.96,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "OCTANOYLCARNITINE",
+        "axis": "ESRRA_MITO_OXPHOS",
+        "beta_4p": 0.927,
+        "p_4p": 0.00025,
+        "qc_pool_rsd_pct": 8.36,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "Decanoylcarnitine",
+        "axis": "ESRRA_MITO_OXPHOS",
+        "beta_4p": 1.0255,
+        "p_4p": 0.000511,
+        "qc_pool_rsd_pct": 11.3,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "Creatine",
+        "axis": "ESRRA_MITO_OXPHOS",
+        "beta_4p": -0.231,
+        "p_4p": 0.00769,
+        "qc_pool_rsd_pct": 8.94,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "cis-4-Hydroxy-D-proline",
+        "axis": "SMAD3_MMP14_FAP_ECM",
+        "beta_4p": -0.2077,
+        "p_4p": 0.004531,
+        "qc_pool_rsd_pct": 7.92,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "Glycylproline",
+        "axis": "SMAD3_MMP14_FAP_ECM",
+        "beta_4p": -0.2922,
+        "p_4p": 0.122068,
+        "qc_pool_rsd_pct": 24.34,
+        "qc_flagged": true
+      },
+      {
+        "metabolite": "L-Kynurenine",
+        "axis": "FIBROTIC_SASP_TRP_KYN",
+        "beta_4p": -0.3032,
+        "p_4p": 4e-06,
+        "qc_pool_rsd_pct": 7.13,
+        "qc_flagged": false
+      },
+      {
+        "metabolite": "RATIO_AcetylCarnitine_div_L_Carnitine",
+        "axis": "ESRRA_MITO_OXPHOS_FLUX_RATIO",
+        "beta_4p": 1.0608,
+        "p_4p": 0.0,
+        "qc_pool_rsd_pct": 5.99,
+        "qc_flagged": false
+      }
+    ],
+    "ms2_verified_l2a_cosines": {
+      "acetyl_l_carnitine": {
+        "msi_level": 2,
+        "mona_cosine": 0.9986
+      },
+      "creatine": {
+        "msi_level": 2,
+        "mona_cosine": 0.9993
+      },
+      "l_kynurenine": {
+        "msi_level": 2,
+        "mona_cosine": 0.9905
+      },
+      "palmitoyl_l_carnitine": {
+        "msi_level": 2,
+        "mona_cosine": 0.9949
+      },
+      "cis_4_hydroxy_proline": {
+        "msi_level": 3,
+        "mona_cosine": null
+      },
+      "glycylproline": {
+        "msi_level": 3,
+        "mona_cosine": null
+      }
+    }
+  },
+  "figure_4_boltz2_steric_selectivity_iptm": {
+    "n_total_unique_wave2_models": 305,
+    "n_scatter_points_plotted": 265,
+    "n_excluded_no_to5fb_wave2a_esrrg_4ring": 40,
+    "ring_and_selectivity_comparison": {
+      "wave2b_compact_3ring_tier1_ternary_orthosteric": "25/35",
+      "wave2b_compact_3ring_tier1_ternary_pct": 71.4,
+      "wave2b_compact_3ring_tier1_binary_orthosteric": "18/35",
+      "wave2b_compact_3ring_tier1_binary_pct": 51.4,
+      "wave2a_hnd015_4ring_ternary_orthosteric": "14/40",
+      "wave2a_hnd015_4ring_ternary_pct": 35.0,
+      "ternary_3ring_vs_4ring_fisher_two_sided_p": 0.00247147293816306,
+      "wave2b_tier1_esrrg_ternary_orthosteric": "4/35",
+      "wave2b_tier1_esrrg_ternary_pct": 11.4,
+      "tier1_esrra_vs_esrrg_orthosteric_fisher_two_sided_p": 4.982220112821161e-07
+    },
+    "orthosteric_gated_scores_jsonl": [
+      {
+        "run_id": "W2S2B_REF_SLU_PP_332",
+        "composite_translational_score": 0.9133,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 93.73,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 1.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_REF_SLU_PP_915",
+        "composite_translational_score": 0.5822,
+        "ternary_orthosteric_fraction": 0.6,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 94.18,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 1.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_NEG_5FB_3K6P",
+        "composite_translational_score": 0.9717,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 93.41,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 1.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_NEG_XCT790",
+        "composite_translational_score": 0.7706,
+        "ternary_orthosteric_fraction": 0.8,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 92.35,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 1.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_REF_DS45500853_7E2E",
+        "composite_translational_score": 0.9831,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 94.0,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_NEG_2PJL_047",
+        "composite_translational_score": 0.1944,
+        "ternary_orthosteric_fraction": 0.2,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 92.58,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_NEG_C29_PATCH2011",
+        "composite_translational_score": 0.9761,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 93.58,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 1.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_NEG_PATCH2017_39",
+        "composite_translational_score": 0.0,
+        "ternary_orthosteric_fraction": 0.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 94.18,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 1.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_ESRRA_W2B_01",
+        "composite_translational_score": 0.9792,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 92.36,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_ESRRA_W2B_02",
+        "composite_translational_score": 0.5589,
+        "ternary_orthosteric_fraction": 0.6,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 94.38,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_ESRRA_W2B_03",
+        "composite_translational_score": 0.9512,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 93.46,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_ESRRA_W2B_04",
+        "composite_translational_score": 0.0,
+        "ternary_orthosteric_fraction": 0.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 94.44,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_ESRRA_W2B_05",
+        "composite_translational_score": 0.7521,
+        "ternary_orthosteric_fraction": 0.8,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 94.425,
+        "steric_clash_score": 0.02,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_ESRRA_W2B_06",
+        "composite_translational_score": 0.5578,
+        "ternary_orthosteric_fraction": 0.6,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 93.26,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_ESRRA_W2B_07",
+        "composite_translational_score": 0.9769,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 93.66,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      },
+      {
+        "run_id": "W2S2B_DIAG_3RING_01",
+        "composite_translational_score": 0.9658,
+        "ternary_orthosteric_fraction": 1.0,
+        "cohort_external_auroc": 0.9321,
+        "target_plddt": 94.18,
+        "steric_clash_score": 0.0,
+        "pains_brenk_alerts": 0.0,
+        "participant_leakage_overlap": 0.0,
+        "batch_confounding_fdr": 1.4617e-08,
+        "citation_unsupported_claims": 0.0
+      }
+    ],
+    "ligand_occupancy_table": [
+      {
+        "ligand_id": "REF_SLU_PP_332",
+        "tier": "BENCHMARK",
+        "control_group": "agonist_positive_reference",
+        "MW": 290.32,
+        "CNS_MPO": 4.69,
+        "bin_ortho": 4,
+        "tern_ortho": 5,
+        "esrrg_ortho": 3,
+        "tern_iptm_all": 0.9133,
+        "tern_iptm_ortho": 0.9133,
+        "esrrg_iptm_all": 0.9286,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "REF_SLU_PP_915",
+        "tier": "BENCHMARK",
+        "control_group": "agonist_positive_reference",
+        "MW": 341.17,
+        "CNS_MPO": 4.92,
+        "bin_ortho": 5,
+        "tern_ortho": 3,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9703,
+        "tern_iptm_ortho": 0.9703,
+        "esrrg_iptm_all": 0.9226,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "NEG_5FB_3K6P",
+        "tier": "BENCHMARK",
+        "control_group": "inverse_agonist_negative_control",
+        "MW": 422.38,
+        "CNS_MPO": 3.75,
+        "bin_ortho": 5,
+        "tern_ortho": 5,
+        "esrrg_ortho": 4,
+        "tern_iptm_all": 0.9717,
+        "tern_iptm_ortho": 0.9717,
+        "esrrg_iptm_all": 0.9605,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "NEG_XCT790",
+        "tier": "BENCHMARK",
+        "control_group": "inverse_agonist_negative_control",
+        "MW": 596.43,
+        "CNS_MPO": 2.6,
+        "bin_ortho": 4,
+        "tern_ortho": 4,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9627,
+        "tern_iptm_ortho": 0.9633,
+        "esrrg_iptm_all": 0.948,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "REF_DS45500853_7E2E",
+        "tier": "BENCHMARK",
+        "control_group": "agonist_positive_reference",
+        "MW": 284.36,
+        "CNS_MPO": 3.99,
+        "bin_ortho": 5,
+        "tern_ortho": 5,
+        "esrrg_ortho": null,
+        "tern_iptm_all": 0.9831,
+        "tern_iptm_ortho": 0.9831,
+        "esrrg_iptm_all": null,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "NEG_2PJL_047",
+        "tier": "BENCHMARK",
+        "control_group": "inverse_agonist_negative_control",
+        "MW": 332.49,
+        "CNS_MPO": 2.33,
+        "bin_ortho": 0,
+        "tern_ortho": 1,
+        "esrrg_ortho": null,
+        "tern_iptm_all": 0.9538,
+        "tern_iptm_ortho": 0.9718,
+        "esrrg_iptm_all": null,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "NEG_C29_PATCH2011",
+        "tier": "BENCHMARK",
+        "control_group": "inverse_agonist_negative_control",
+        "MW": 420.37,
+        "CNS_MPO": 3.55,
+        "bin_ortho": 5,
+        "tern_ortho": 5,
+        "esrrg_ortho": null,
+        "tern_iptm_all": 0.9761,
+        "tern_iptm_ortho": 0.9761,
+        "esrrg_iptm_all": null,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "NEG_PATCH2017_39",
+        "tier": "BENCHMARK",
+        "control_group": "inverse_agonist_negative_control",
+        "MW": 534.99,
+        "CNS_MPO": 2.36,
+        "bin_ortho": 1,
+        "tern_ortho": 0,
+        "esrrg_ortho": null,
+        "tern_iptm_all": 0.9756,
+        "tern_iptm_ortho": null,
+        "esrrg_iptm_all": null,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "ESRRA_W2B_01",
+        "tier": "TIER1_COMPACT_3RING_PERIPHERAL_LEAD",
+        "control_group": "in_silico_compact_3ring_tier1_peripheral_agonist",
+        "MW": 345.37,
+        "CNS_MPO": 3.45,
+        "bin_ortho": 3,
+        "tern_ortho": 5,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9792,
+        "tern_iptm_ortho": 0.9792,
+        "esrrg_iptm_all": 0.971,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "ESRRA_W2B_02",
+        "tier": "TIER1_COMPACT_3RING_PERIPHERAL_LEAD",
+        "control_group": "in_silico_compact_3ring_tier1_peripheral_agonist",
+        "MW": 348.72,
+        "CNS_MPO": 3.47,
+        "bin_ortho": 2,
+        "tern_ortho": 3,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9302,
+        "tern_iptm_ortho": 0.9315,
+        "esrrg_iptm_all": 0.9326,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "ESRRA_W2B_03",
+        "tier": "TIER1_COMPACT_3RING_PERIPHERAL_LEAD",
+        "control_group": "in_silico_compact_3ring_tier1_peripheral_agonist",
+        "MW": 337.76,
+        "CNS_MPO": 3.26,
+        "bin_ortho": 2,
+        "tern_ortho": 5,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9512,
+        "tern_iptm_ortho": 0.9512,
+        "esrrg_iptm_all": 0.9728,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "ESRRA_W2B_04",
+        "tier": "TIER1_COMPACT_3RING_PERIPHERAL_LEAD",
+        "control_group": "in_silico_compact_3ring_tier1_peripheral_agonist",
+        "MW": 337.33,
+        "CNS_MPO": 3.5,
+        "bin_ortho": 0,
+        "tern_ortho": 0,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9796,
+        "tern_iptm_ortho": null,
+        "esrrg_iptm_all": 0.9813,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "ESRRA_W2B_05",
+        "tier": "TIER1_COMPACT_3RING_PERIPHERAL_LEAD",
+        "control_group": "in_silico_compact_3ring_tier1_peripheral_agonist",
+        "MW": 340.33,
+        "CNS_MPO": 3.14,
+        "bin_ortho": 4,
+        "tern_ortho": 4,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9533,
+        "tern_iptm_ortho": 0.9593,
+        "esrrg_iptm_all": 0.9663,
+        "passes_tier1": true
+      },
+      {
+        "ligand_id": "ESRRA_W2B_06",
+        "tier": "TIER1_COMPACT_3RING_PERIPHERAL_LEAD",
+        "control_group": "in_silico_compact_3ring_tier1_peripheral_agonist",
+        "MW": 338.36,
+        "CNS_MPO": 3.37,
+        "bin_ortho": 5,
+        "tern_ortho": 3,
+        "esrrg_ortho": 0,
+        "tern_iptm_all": 0.9296,
+        "tern_iptm_ortho": 0.9296,
+        "esrrg_iptm_all": 0.973,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "ESRRA_W2B_07",
+        "tier": "TIER1_COMPACT_3RING_PERIPHERAL_LEAD",
+        "control_group": "in_silico_compact_3ring_tier1_peripheral_agonist",
+        "MW": 311.34,
+        "CNS_MPO": 3.35,
+        "bin_ortho": 2,
+        "tern_ortho": 5,
+        "esrrg_ortho": 4,
+        "tern_iptm_all": 0.9769,
+        "tern_iptm_ortho": 0.9769,
+        "esrrg_iptm_all": 0.9616,
+        "passes_tier1": false
+      },
+      {
+        "ligand_id": "DIAG_3RING_01",
+        "tier": "DIAGNOSTIC_SIZE_CONTROL_NOT_PERIPHERAL_LEAD",
+        "control_group": "diagnostic_size_control_not_peripheral_lead",
+        "MW": 315.27,
+        "CNS_MPO": 3.91,
+        "bin_ortho": 4,
+        "tern_ortho": 5,
+        "esrrg_ortho": 5,
+        "tern_iptm_all": 0.9658,
+        "tern_iptm_ortho": 0.9658,
+        "esrrg_iptm_all": 0.9746,
+        "passes_tier1": false
+      }
+    ],
+    "scatter_points_summary_counts": {
+      "total_unique_wave2_models": 305,
+      "total_with_to5fb_plotted": 265,
+      "excluded_no_to5fb_wave2a_esrrg_4ring": 40,
+      "orthosteric_lt_4_5A": 140,
+      "shifted_portal_4_5_to_13A": 103,
+      "offsite_surface_ge_13A": 22,
+      "non_orthosteric_total": 125,
+      "non_orthosteric_with_iptm_ge_0_85": 110
+    }
+  },
+  "figure_5_pgc1a_lockin_failure_modes": {
+    "gate_w2_g2b_verdict": "W2_G2B_CIRCUIT_BREAKER_PIVOT_TO_NAT_COMPUT_SCI",
+    "stage_2b_md_executed": false,
+    "binary_pooled_ortho_stats": {
+      "phe495_phe510_min_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 32,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 3.693,
+        "seed_neg_median": 3.676,
+        "mann_whitney_u_seed": 238.0,
+        "seed_level_p_two_sided": 0.9726892552978673,
+        "seed_level_p_directional": 0.48634462764893366,
+        "ligand_level_agonist_median": 3.682,
+        "ligand_level_neg_median": 6.6707,
+        "ligand_level_median_p_two_sided": 0.8251748251748252,
+        "ligand_level_median_p_directional": 0.4125874125874126,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": false,
+        "ligand_level_direction_correct": true
+      },
+      "h12_ca_rmsd_to_3d24_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 32,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 2.168,
+        "seed_neg_median": 3.094,
+        "mann_whitney_u_seed": 73.0,
+        "seed_level_p_two_sided": 0.00014479816145598348,
+        "seed_level_p_directional": 7.239908072799174e-05,
+        "ligand_level_agonist_median": 2.168,
+        "ligand_level_neg_median": 6.6385,
+        "ligand_level_median_p_two_sided": 0.005594405594405594,
+        "ligand_level_median_p_directional": 0.002797202797202797,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      },
+      "h12_ca_rmsd_to_3k6p_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 32,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 10.6515,
+        "seed_neg_median": 10.263,
+        "mann_whitney_u_seed": 368.0,
+        "seed_level_p_two_sided": 0.00361687778252807,
+        "seed_level_p_directional": 0.001808438891264035,
+        "ligand_level_agonist_median": 10.6665,
+        "ligand_level_neg_median": 7.4395,
+        "ligand_level_median_p_two_sided": 0.1986013986013986,
+        "ligand_level_median_p_directional": 0.0993006993006993,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      },
+      "complex_plddt": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 32,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 92.375,
+        "seed_neg_median": 91.17,
+        "mann_whitney_u_seed": 372.5,
+        "seed_level_p_two_sided": 0.0025890458710847927,
+        "seed_level_p_directional": 0.0012945229355423964,
+        "ligand_level_agonist_median": 92.375,
+        "ligand_level_neg_median": 91.345,
+        "ligand_level_median_p_two_sided": 0.050349650349650346,
+        "ligand_level_median_p_directional": 0.025174825174825173,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      }
+    },
+    "binary_passing_ortho_stats_d17_1": {
+      "phe495_phe510_min_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 13,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 3,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_05"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 3.702,
+        "seed_neg_median": 3.676,
+        "mann_whitney_u_seed": 111.0,
+        "seed_level_p_two_sided": 0.5492186094599489,
+        "seed_level_p_directional": 0.7405374056074941,
+        "ligand_level_agonist_median": 3.698,
+        "ligand_level_neg_median": 6.6707,
+        "ligand_level_median_p_two_sided": 1.0,
+        "ligand_level_median_p_directional": 0.5714285714285714,
+        "ligand_level_min_attainable_p_two_sided": 0.05714,
+        "direction_correct": false,
+        "ligand_level_direction_correct": true
+      },
+      "h12_ca_rmsd_to_3d24_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 13,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 3,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_05"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 2.114,
+        "seed_neg_median": 3.094,
+        "mann_whitney_u_seed": 38.0,
+        "seed_level_p_two_sided": 0.0065706567816210025,
+        "seed_level_p_directional": 0.0032853283908105013,
+        "ligand_level_agonist_median": 2.114,
+        "ligand_level_neg_median": 6.6385,
+        "ligand_level_median_p_two_sided": 0.05714285714285714,
+        "ligand_level_median_p_directional": 0.02857142857142857,
+        "ligand_level_min_attainable_p_two_sided": 0.05714,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      },
+      "h12_ca_rmsd_to_3k6p_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 13,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 3,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_05"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 10.651,
+        "seed_neg_median": 10.263,
+        "mann_whitney_u_seed": 139.0,
+        "seed_level_p_two_sided": 0.05893484040214102,
+        "seed_level_p_directional": 0.02946742020107051,
+        "ligand_level_agonist_median": 10.6665,
+        "ligand_level_neg_median": 7.4395,
+        "ligand_level_median_p_two_sided": 0.6285714285714286,
+        "ligand_level_median_p_directional": 0.3142857142857143,
+        "ligand_level_min_attainable_p_two_sided": 0.05714,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      },
+      "complex_plddt": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 13,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 3,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_05"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_C29_PATCH2011",
+          "NEG_PATCH2017_39"
+        ],
+        "seed_agonist_median": 91.84,
+        "seed_neg_median": 91.17,
+        "mann_whitney_u_seed": 132.5,
+        "seed_level_p_two_sided": 0.11195389785798648,
+        "seed_level_p_directional": 0.05597694892899324,
+        "ligand_level_agonist_median": 92.245,
+        "ligand_level_neg_median": 91.345,
+        "ligand_level_median_p_two_sided": 0.4,
+        "ligand_level_median_p_directional": 0.2,
+        "ligand_level_min_attainable_p_two_sided": 0.05714,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      }
+    },
+    "ternary_pooled_ortho_stats": {
+      "phe495_phe510_min_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 38,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_2PJL_047",
+          "NEG_C29_PATCH2011"
+        ],
+        "seed_agonist_median": 3.776,
+        "seed_neg_median": 3.872,
+        "mann_whitney_u_seed": 168.0,
+        "seed_level_p_two_sided": 0.02142665073922749,
+        "seed_level_p_directional": 0.010713325369613745,
+        "ligand_level_agonist_median": 3.784,
+        "ligand_level_neg_median": 3.8555,
+        "ligand_level_median_p_two_sided": 0.050349650349650346,
+        "ligand_level_median_p_directional": 0.025174825174825173,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      },
+      "h12_pgc1a_min_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 38,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_2PJL_047",
+          "NEG_C29_PATCH2011"
+        ],
+        "seed_agonist_median": 2.7485,
+        "seed_neg_median": 2.761,
+        "mann_whitney_u_seed": 284.0,
+        "seed_level_p_two_sided": 0.9921223923598825,
+        "seed_level_p_directional": 0.49606119617994127,
+        "ligand_level_agonist_median": 2.733,
+        "ligand_level_neg_median": 2.7535,
+        "ligand_level_median_p_two_sided": 0.8251748251748252,
+        "ligand_level_median_p_directional": 0.4125874125874126,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      },
+      "h12_ca_rmsd_to_3d24_A": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 38,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_2PJL_047",
+          "NEG_C29_PATCH2011"
+        ],
+        "seed_agonist_median": 1.7235,
+        "seed_neg_median": 2.025,
+        "mann_whitney_u_seed": 100.0,
+        "seed_level_p_two_sided": 0.0002693820016605176,
+        "seed_level_p_directional": 0.0001346910008302588,
+        "ligand_level_agonist_median": 1.648,
+        "ligand_level_neg_median": 1.9055,
+        "ligand_level_median_p_two_sided": 0.1062937062937063,
+        "ligand_level_median_p_directional": 0.05314685314685315,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      },
+      "pgc1a_interface_iptm": {
+        "inference_note": "seed_level_correlated_within_ligand (k<=5 seeds/lig) + exact ligand_level_median",
+        "orthosteric_only_filter": true,
+        "n_agonist_seeds": 38,
+        "n_neg_seeds": 15,
+        "n_agonist_ligands": 9,
+        "n_neg_ligands": 4,
+        "agonist_ligands_included": [
+          "REF_SLU_PP_332",
+          "REF_SLU_PP_915",
+          "REF_DS45500853_7E2E",
+          "ESRRA_W2B_01",
+          "ESRRA_W2B_02",
+          "ESRRA_W2B_03",
+          "ESRRA_W2B_05",
+          "ESRRA_W2B_06",
+          "ESRRA_W2B_07"
+        ],
+        "neg_ligands_included": [
+          "NEG_5FB_3K6P",
+          "NEG_XCT790",
+          "NEG_2PJL_047",
+          "NEG_C29_PATCH2011"
+        ],
+        "seed_agonist_median": 0.9376,
+        "seed_neg_median": 0.9362,
+        "mann_whitney_u_seed": 312.0,
+        "seed_level_p_two_sided": 0.6007474737916569,
+        "seed_level_p_directional": 0.30037373689582847,
+        "ligand_level_agonist_median": 0.9433,
+        "ligand_level_neg_median": 0.9377,
+        "ligand_level_median_p_two_sided": 0.8251748251748252,
+        "ligand_level_median_p_directional": 0.6447552447552447,
+        "ligand_level_min_attainable_p_two_sided": 0.0028,
+        "direction_correct": true,
+        "ligand_level_direction_correct": true
+      }
+    },
+    "binary_seed_matrix_ligands": [
+      "REF_SLU_PP_332",
+      "REF_SLU_PP_915",
+      "REF_DS45500853_7E2E",
+      "ESRRA_W2B_05",
+      "NEG_5FB_3K6P",
+      "NEG_XCT790",
+      "NEG_C29_PATCH2011",
+      "NEG_2PJL_047",
+      "NEG_PATCH2017_39"
+    ]
+  },
+  "figure_6_3d_case_studies_governance": {
+    "crystal_calibration_4structures": {
+      "3D24_apo_active": {
+        "pdb_id": "3D24",
+        "chain_audited": "A",
+        "ca_residues_resolved": 209,
+        "numbering_offset_vs_P11474": -96,
+        "phe328_auth_num": 232,
+        "phe495_auth_num": 399,
+        "phe510_auth_num": 414,
+        "phe328_chi1_deg": -73.17,
+        "phe495_phe510_min_A": 3.987,
+        "h12_residues_resolved_count": 15,
+        "h12_resolved_status": "ACTIVE_DOCKED",
+        "bound_ligands_crystal_span": {},
+        "cif_path": "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/pdb/pdb_00003d24.cif"
+      },
+      "7E2E_agonist_HVO_DS45500853": {
+        "pdb_id": "7E2E",
+        "chain_audited": "A",
+        "ca_residues_resolved": 216,
+        "numbering_offset_vs_P11474": 0,
+        "phe328_auth_num": 328,
+        "phe495_auth_num": 495,
+        "phe510_auth_num": 510,
+        "phe328_chi1_deg": -177.99,
+        "phe495_phe510_min_A": 3.624,
+        "h12_residues_resolved_count": 18,
+        "h12_resolved_status": "ACTIVE_DOCKED",
+        "bound_ligands_crystal_span": {
+          "HVO": {
+            "heavy_atoms": 21,
+            "crystal_3d_span_A": 11.19
+          }
+        },
+        "cif_path": "workspace/03_chem_metabolomics/raw_audit/wave2_s1b/pdb/pdb_00007e2e.cif.gz"
+      },
+      "2PJL_inverse_agonist_047_Cmpd1a": {
+        "pdb_id": "2PJL",
+        "chain_audited": "A",
+        "ca_residues_resolved": 218,
+        "numbering_offset_vs_P11474": 0,
+        "phe328_auth_num": 328,
+        "phe495_auth_num": 495,
+        "phe510_auth_num": 510,
+        "phe328_chi1_deg": -168.14,
+        "phe495_phe510_min_A": 13.299,
+        "h12_residues_resolved_count": 16,
+        "h12_resolved_status": "UNFOLDED_OR_DISPLACED",
+        "bound_ligands_crystal_span": {
+          "047": {
+            "heavy_atoms": 25,
+            "crystal_3d_span_A": 13.01
+          }
+        },
+        "cif_path": "workspace/03_chem_metabolomics/raw_audit/wave2_s1b/pdb/pdb_00002pjl.cif.gz"
+      },
+      "3K6P_inverse_agonist_5FB": {
+        "pdb_id": "3K6P",
+        "chain_audited": "A",
+        "ca_residues_resolved": 226,
+        "numbering_offset_vs_P11474": 0,
+        "phe328_auth_num": 328,
+        "phe495_auth_num": 495,
+        "phe510_auth_num": 510,
+        "phe328_chi1_deg": -162.87,
+        "phe495_phe510_min_A": 10.991,
+        "h12_residues_resolved_count": 17,
+        "h12_resolved_status": "UNFOLDED_OR_DISPLACED",
+        "bound_ligands_crystal_span": {
+          "5FB": {
+            "heavy_atoms": 29,
+            "crystal_3d_span_A": 15.16
+          }
+        },
+        "cif_path": "workspace/03_chem_metabolomics/raw_audit/wave1c_branch2/pdb/banned_reference/pdb_00003k6p.cif"
+      },
+      "hnd013_3d24_vs_3k6p_reference": {
+        "active_3d24_chain_A": {
+          "chain": "A",
+          "phe328_chi1_deg": -73.17,
+          "phe328_phe510_min_A": 3.862,
+          "phe328_phe510_ring_centroid_A": 6.203,
+          "phe495_phe510_min_A": 3.987
+        },
+        "active_3d24_chain_C": {
+          "chain": "C",
+          "phe328_chi1_deg": -70.99,
+          "phe328_phe510_min_A": 3.858,
+          "phe328_phe510_ring_centroid_A": 6.114,
+          "phe495_phe510_min_A": 3.877
+        },
+        "banned_3k6p_chain_A": {
+          "chain": "A",
+          "phe328_chi1_deg": -162.87,
+          "phe328_phe510_min_A": 6.938,
+          "phe328_phe510_ring_centroid_A": 9.144,
+          "phe495_phe510_min_A": 10.991
+        }
+      }
+    },
+    "molstar_spotlight_structures": {
+      "top_tier1_ternary_orthosteric": {
+        "job_id": "ESRRA_TERN_ESRRA_W2B_05",
+        "filename": "ESRRA_TERN_ESRRA_W2B_05_model_0.cif",
+        "workspace_rel_path": "workspace/04_compute_experiments/boltz2_w2_s2b_work/boltz_outputs/collected/ESRRA_TERN_ESRRA_W2B_05/ESRRA_TERN_ESRRA_W2B_05_model_0.cif",
+        "sha256_prefix": "fde264fb9ba8",
+        "size_bytes": 175125
+      },
+      "top_tier1_binary_orthosteric": {
+        "job_id": "ESRRA_BIN_ESRRA_W2B_05",
+        "filename": "ESRRA_BIN_ESRRA_W2B_05_model_2.cif",
+        "workspace_rel_path": "workspace/04_compute_experiments/boltz2_w2_s2b_work/boltz_outputs/collected/ESRRA_BIN_ESRRA_W2B_05/ESRRA_BIN_ESRRA_W2B_05_model_2.cif",
+        "sha256_prefix": "729567e685ef",
+        "size_bytes": 159362
+      },
+      "unfolded_5fb_reference_model4": {
+        "job_id": "ESRRA_BIN_NEG_5FB_3K6P",
+        "filename": "ESRRA_BIN_NEG_5FB_3K6P_model_4.cif",
+        "workspace_rel_path": "workspace/04_compute_experiments/binary_ablation_w2_s2/boltz_binary_outputs/collected/ESRRA_BIN_NEG_5FB_3K6P/ESRRA_BIN_NEG_5FB_3K6P_model_4.cif",
+        "sha256_prefix": "78ab8903dc12",
+        "size_bytes": 159656
+      },
+      "unfolded_5fb_reference_model2": {
+        "job_id": "ESRRA_BIN_NEG_5FB_3K6P",
+        "filename": "ESRRA_BIN_NEG_5FB_3K6P_model_2.cif",
+        "workspace_rel_path": "workspace/04_compute_experiments/binary_ablation_w2_s2/boltz_binary_outputs/collected/ESRRA_BIN_NEG_5FB_3K6P/ESRRA_BIN_NEG_5FB_3K6P_model_2.cif",
+        "sha256_prefix": "055e389b0e78",
+        "size_bytes": 159861
+      },
+      "false_positive_inv_c29_model0": {
+        "job_id": "ESRRA_BIN_NEG_C29_PATCH2011",
+        "filename": "ESRRA_BIN_NEG_C29_PATCH2011_model_0.cif",
+        "workspace_rel_path": "workspace/04_compute_experiments/boltz2_w2_s2b_work/boltz_outputs/collected/ESRRA_BIN_NEG_C29_PATCH2011/ESRRA_BIN_NEG_C29_PATCH2011_model_0.cif",
+        "sha256_prefix": "90d6ba8119ef",
+        "size_bytes": 159634
+      }
+    },
+    "molstar_sidecar_link": "[Biomolecular Structure Viewer](sidecar://structural-biology/biomolecular_structure_viewer/ui.html)",
+    "compute_governance": {
+      "wave2a_boltz2_models": 145,
+      "wave2b_boltz2_models": 160,
+      "total_unique_boltz2_models": 305,
+      "wave2a_measured_gpu_hours": 1.04,
+      "wave2b_measured_gpu_hours": 1.4039,
+      "total_boltz2_measured_gpu_hours": 2.4439,
+      "return_bundle_timestamp_provenance": {
+        "wave2a_ternary_120": {
+          "zip_rel_path": "workspace/04_compute_experiments/boltz2_w2_s2_work/w2_s2_harvest_return_bundle.zip",
+          "zip_sha256_prefix": "5ff20fa5fe01",
+          "n_cif_models": 120,
+          "first_cif_timestamp": "2026-12-11T17:14:16",
+          "last_cif_timestamp": "2026-12-11T18:13:44",
+          "wall_clock_seconds": 3568.0,
+          "wall_clock_hours": 0.9911
+        },
+        "wave2a_binary_25": {
+          "zip_rel_path": "workspace/04_compute_experiments/binary_ablation_w2_s2/w2_s2_binary_ablation_return_bundle.zip",
+          "zip_sha256_prefix": "282e1962c03a",
+          "n_cif_models": 25,
+          "first_cif_timestamp": "2026-12-12T01:21:38",
+          "last_cif_timestamp": "2026-12-12T01:24:34",
+          "wall_clock_seconds": 176.0,
+          "wall_clock_hours": 0.0489
+        },
+        "wave2b_joint_160": {
+          "zip_rel_path": "workspace/04_compute_experiments/boltz2_w2_s2b_work/w2_s2b_harvest_return_bundle.zip",
+          "zip_sha256_prefix": "700268b26c28",
+          "n_cif_models": 160,
+          "first_cif_timestamp": "2026-12-12T06:02:58",
+          "last_cif_timestamp": "2026-12-12T07:27:12",
+          "wall_clock_seconds": 5054.0,
+          "wall_clock_hours": 1.4039
+        }
+      },
+      "stage_2b_openmm_md_executed": false,
+      "stage_2b_openmm_md_gpu_hours": 0.0,
+      "stage_2b_avoided_md_gpu_hours_range_a100": [
+        24.0,
+        40.0
+      ],
+      "stage_2b_avoided_md_range_source": "workspace/00_director/WAVE2B_PATH_DECISION_BRIEF.md",
+      "seven_red_lines_drift": 0,
+      "oracle_violations": 0
+    }
+  },
+  "figures_export_and_visual_qa": [
+    {
+      "stem": "fig1_target_falsification_funnel",
+      "png_path": "workspace/05_figures_manuscript/figures/fig1_target_falsification_funnel.png",
+      "pdf_path": "workspace/05_figures_manuscript/figures/fig1_target_falsification_funnel.pdf",
+      "svg_path": "workspace/05_figures_manuscript/figures/fig1_target_falsification_funnel.svg",
+      "grayscale_preview_path": "workspace/05_figures_manuscript/figures/qa/fig1_target_falsification_funnel_grayscale.png",
+      "png_sha256_prefix": "06a72871b1ab",
+      "pdf_sha256_prefix": "7aef78543666",
+      "svg_sha256_prefix": "122d9c75b480",
+      "width_px": 2160,
+      "height_px": 1590,
+      "dpi": 300,
+      "width_inches": 7.2,
+      "height_inches": 5.3,
+      "mode": "RGBA",
+      "grayscale_luminance_sd": 38.16,
+      "visual_qa_fail_count": 0,
+      "visual_qa_warn_count": 0,
+      "visual_qa_issues": []
+    },
+    {
+      "stem": "fig2_cross_platform_aging_loco",
+      "png_path": "workspace/05_figures_manuscript/figures/fig2_cross_platform_aging_loco.png",
+      "pdf_path": "workspace/05_figures_manuscript/figures/fig2_cross_platform_aging_loco.pdf",
+      "svg_path": "workspace/05_figures_manuscript/figures/fig2_cross_platform_aging_loco.svg",
+      "grayscale_preview_path": "workspace/05_figures_manuscript/figures/qa/fig2_cross_platform_aging_loco_grayscale.png",
+      "png_sha256_prefix": "1e422e1da771",
+      "pdf_sha256_prefix": "5a3a6bebb4c0",
+      "svg_sha256_prefix": "3ed287c137e3",
+      "width_px": 2160,
+      "height_px": 1725,
+      "dpi": 300,
+      "width_inches": 7.2,
+      "height_inches": 5.75,
+      "mode": "RGBA",
+      "grayscale_luminance_sd": 35.29,
+      "visual_qa_fail_count": 0,
+      "visual_qa_warn_count": 0,
+      "visual_qa_issues": []
+    },
+    {
+      "stem": "fig3_paired_rt_gap_and_ms2",
+      "png_path": "workspace/05_figures_manuscript/figures/fig3_paired_rt_gap_and_ms2.png",
+      "pdf_path": "workspace/05_figures_manuscript/figures/fig3_paired_rt_gap_and_ms2.pdf",
+      "svg_path": "workspace/05_figures_manuscript/figures/fig3_paired_rt_gap_and_ms2.svg",
+      "grayscale_preview_path": "workspace/05_figures_manuscript/figures/qa/fig3_paired_rt_gap_and_ms2_grayscale.png",
+      "png_sha256_prefix": "cc278f5483e4",
+      "pdf_sha256_prefix": "bba14affd529",
+      "svg_sha256_prefix": "5fe2c0e1777a",
+      "width_px": 2160,
+      "height_px": 1785,
+      "dpi": 300,
+      "width_inches": 7.2,
+      "height_inches": 5.95,
+      "mode": "RGBA",
+      "grayscale_luminance_sd": 43.55,
+      "visual_qa_fail_count": 0,
+      "visual_qa_warn_count": 0,
+      "visual_qa_issues": []
+    },
+    {
+      "stem": "fig4_boltz2_steric_selectivity_iptm_trap",
+      "png_path": "workspace/05_figures_manuscript/figures/fig4_boltz2_steric_selectivity_iptm_trap.png",
+      "pdf_path": "workspace/05_figures_manuscript/figures/fig4_boltz2_steric_selectivity_iptm_trap.pdf",
+      "svg_path": "workspace/05_figures_manuscript/figures/fig4_boltz2_steric_selectivity_iptm_trap.svg",
+      "grayscale_preview_path": "workspace/05_figures_manuscript/figures/qa/fig4_boltz2_steric_selectivity_iptm_trap_grayscale.png",
+      "png_sha256_prefix": "2053ff9e251c",
+      "pdf_sha256_prefix": "f2bbb4d72246",
+      "svg_sha256_prefix": "34721c2d9747",
+      "width_px": 2160,
+      "height_px": 1785,
+      "dpi": 300,
+      "width_inches": 7.2,
+      "height_inches": 5.95,
+      "mode": "RGBA",
+      "grayscale_luminance_sd": 45.98,
+      "visual_qa_fail_count": 0,
+      "visual_qa_warn_count": 0,
+      "visual_qa_issues": []
+    },
+    {
+      "stem": "fig5_pgc1a_lockin_and_failure_modes",
+      "png_path": "workspace/05_figures_manuscript/figures/fig5_pgc1a_lockin_and_failure_modes.png",
+      "pdf_path": "workspace/05_figures_manuscript/figures/fig5_pgc1a_lockin_and_failure_modes.pdf",
+      "svg_path": "workspace/05_figures_manuscript/figures/fig5_pgc1a_lockin_and_failure_modes.svg",
+      "grayscale_preview_path": "workspace/05_figures_manuscript/figures/qa/fig5_pgc1a_lockin_and_failure_modes_grayscale.png",
+      "png_sha256_prefix": "6803d668ea70",
+      "pdf_sha256_prefix": "c78ff416343b",
+      "svg_sha256_prefix": "27179b991a6c",
+      "width_px": 2160,
+      "height_px": 1815,
+      "dpi": 300,
+      "width_inches": 7.2,
+      "height_inches": 6.05,
+      "mode": "RGBA",
+      "grayscale_luminance_sd": 42.5,
+      "visual_qa_fail_count": 0,
+      "visual_qa_warn_count": 0,
+      "visual_qa_issues": []
+    },
+    {
+      "stem": "fig6_3d_case_studies_and_governance",
+      "png_path": "workspace/05_figures_manuscript/figures/fig6_3d_case_studies_and_governance.png",
+      "pdf_path": "workspace/05_figures_manuscript/figures/fig6_3d_case_studies_and_governance.pdf",
+      "svg_path": "workspace/05_figures_manuscript/figures/fig6_3d_case_studies_and_governance.svg",
+      "grayscale_preview_path": "workspace/05_figures_manuscript/figures/qa/fig6_3d_case_studies_and_governance_grayscale.png",
+      "png_sha256_prefix": "13a9cd86de50",
+      "pdf_sha256_prefix": "08c620a841fe",
+      "svg_sha256_prefix": "01d903fa4877",
+      "width_px": 2160,
+      "height_px": 1860,
+      "dpi": 300,
+      "width_inches": 7.2,
+      "height_inches": 6.2,
+      "mode": "RGBA",
+      "grayscale_luminance_sd": 37.23,
+      "visual_qa_fail_count": 0,
+      "visual_qa_warn_count": 0,
+      "visual_qa_issues": []
+    }
+  ],
+  "live_oracle_audit": {
+    "domain_invariants": {
+      "passed": true,
+      "domain_id": "molecular_sports_medicine",
+      "independent_unit_col": "participant_id",
+      "device": "cpu",
+      "base_probe_passed": true,
+      "se3_max_error": 1.3322676295501878e-15,
+      "ms_adduct_roundtrip_error": 0.0,
+      "ms_example_glucose_mh_mz": 181.070664566621,
+      "anti_leakage_probe_passed": true
+    },
+    "multimodal_dossier": {
+      "passed": true,
+      "domain_id": "molecular_sports_medicine",
+      "split_summary": null,
+      "violations": [],
+      "bottleneck_literature_request": null
+    }
+  },
+  "seven_hard_red_lines_audit": {
+    "audit_method": "programmatic_upstream_json_invariant_and_regex_check",
+    "RL-1_bcaa_covariate_only": true,
+    "RL-1_evidence": {
+      "bcaa_permanent_covariates_only": [
+        "L-Valine",
+        "Leucine"
+      ],
+      "bcaa_anti_collision_pmid": "39910243"
+    },
+    "RL-2_ecm_zero_docking": true,
+    "RL-2_evidence": {
+      "docking_permitted": false,
+      "boltz2_receptors_only": [
+        "ESRRA",
+        "ESRRG"
+      ]
+    },
+    "RL-3_esrrg_counter_screen_only": true,
+    "RL-3_evidence": {
+      "esrrg_round1_verdict": "DOWNGRADED_AND_EXCLUDED_FROM_INHIBITION",
+      "muscle_to_cns_ratio": 0.3779
+    },
+    "RL-4_single_cohort_ms2": true,
+    "RL-4_evidence": {
+      "cross_cohort_pooling": false,
+      "latent_space_merging": false,
+      "audited_cohorts": [
+        "MSV000097935",
+        "ST001907",
+        "ST004303"
+      ]
+    },
+    "RL-5_3k6p_negative_control_only": true,
+    "RL-5_evidence": {
+      "banned_pdb_construct": "3K6P",
+      "pharmacological_lock": "AGONIST_ONLY_FORBID_INVERSE_AGONIST"
+    },
+    "RL-6_stage2b_md_not_executed": true,
+    "RL-7_strict_kill_list_residue_count": 0,
+    "RL-7_strict_kill_list_hits": [],
+    "RL-7_enpp2_status": "HISTORICAL_FALSIFIED_RETIRED_NODE_ONLY_IN_FIG1",
+    "drift_count": 0
+  }
+}

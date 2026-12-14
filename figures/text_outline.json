@@ -1,0 +1,291 @@
+{
+ "before": [
+  [
+   1,
+   "Boltz-2 predicts active-like ERR\u03b1 structures for inverse agonists in coactivator complexes",
+   1
+  ],
+  [
+   2,
+   "Abstract",
+   1
+  ],
+  [
+   2,
+   "Results",
+   2
+  ],
+  [
+   3,
+   "Tissue composition weakens the evidence for autotaxin and screening prioritizes ERR\u03b1",
+   2
+  ],
+  [
+   3,
+   "Age discrimination transfers across cohorts without improving frailty prediction",
+   2
+  ],
+  [
+   3,
+   "Matrix transcripts increase more than ESRRA after resistance training",
+   3
+  ],
+  [
+   3,
+   "High interface confidence persists outside the reference pocket",
+   4
+  ],
+  [
+   3,
+   "Inverse-agonist controls retain active-like helix 12 geometry with PGC-1\u03b1",
+   4
+  ],
+  [
+   3,
+   "Disagreement between conformational readouts halts further simulation",
+   5
+  ],
+  [
+   2,
+   "Discussion",
+   5
+  ],
+  [
+   2,
+   "Methods",
+   7
+  ],
+  [
+   3,
+   "Study design and decision rules",
+   7
+  ],
+  [
+   3,
+   "Cohorts and tissue composition",
+   7
+  ],
+  [
+   3,
+   "Genetic assessment and pharmacological priorities",
+   7
+  ],
+  [
+   3,
+   "Age discrimination across platforms",
+   7
+  ],
+  [
+   3,
+   "Incremental discrimination of frailty",
+   8
+  ],
+  [
+   3,
+   "Paired changes and treatment interactions",
+   8
+  ],
+  [
+   3,
+   "Plasma metabolomics and annotation",
+   9
+  ],
+  [
+   3,
+   "Ligand panels and reference structures",
+   9
+  ],
+  [
+   3,
+   "Cofolding, site assignment and conformational comparisons",
+   9
+  ],
+  [
+   3,
+   "Reporting",
+   10
+  ],
+  [
+   2,
+   "Data availability",
+   10
+  ],
+  [
+   2,
+   "Code availability",
+   11
+  ],
+  [
+   2,
+   "Ethics and consent",
+   11
+  ],
+  [
+   2,
+   "Acknowledgements and funding",
+   11
+  ],
+  [
+   2,
+   "Author contributions",
+   11
+  ],
+  [
+   2,
+   "Competing interests",
+   11
+  ],
+  [
+   2,
+   "Use of artificial intelligence",
+   11
+  ],
+  [
+   2,
+   "References",
+   12
+  ]
+ ],
+ "after": [
+  [
+   1,
+   "Supplementary information",
+   21
+  ],
+  [
+   2,
+   "1. Supplementary notes",
+   21
+  ],
+  [
+   3,
+   "Supplementary Note 1. Rank changes have different variances across platforms",
+   21
+  ],
+  [
+   3,
+   "Supplementary Note 2. The direct contrast uses both measurements from each person",
+   21
+  ],
+  [
+   3,
+   "Supplementary Note 3. Shared probes limit interpretation of the fold-selected score",
+   21
+  ],
+  [
+   3,
+   "Supplementary Note 4. Structural predictions, control definitions and decision records",
+   22
+  ],
+  [
+   2,
+   "2. Supplementary tables",
+   23
+  ],
+  [
+   3,
+   "Supplementary Table S1. Participants, biopsies and analysis populations",
+   23
+  ],
+  [
+   3,
+   "Supplementary Table S2. Evidence used to prioritize ERR\u03b1",
+   23
+  ],
+  [
+   3,
+   "Supplementary Table S3. Cross-cohort age scores and incremental frailty discrimination",
+   24
+  ],
+  [
+   4,
+   "S3a. Age comparisons",
+   24
+  ],
+  [
+   4,
+   "S3b. Frailty or pre-frailty in GSE117525",
+   24
+  ],
+  [
+   3,
+   "Supplementary Table S4. Paired training responses",
+   25
+  ],
+  [
+   4,
+   "S4a. Random-effects estimates for RT-89",
+   25
+  ],
+  [
+   4,
+   "S4b. Within-participant change in ECM_DOWN minus change in ESRRA",
+   25
+  ],
+  [
+   4,
+   "S4c. Metformin versus placebo during training in GSE157585",
+   25
+  ],
+  [
+   3,
+   "Supplementary Table S5. Plasma changes and spectral annotations in ST004303",
+   26
+  ],
+  [
+   3,
+   "Supplementary Table S6. Chemical descriptors of the compact designs",
+   27
+  ],
+  [
+   3,
+   "Supplementary Table S7. Joint structural comparison",
+   27
+  ],
+  [
+   4,
+   "S7a. Site occupancy and binary geometry",
+   27
+  ],
+  [
+   4,
+   "S7b. Ternary confidence and the individual decision",
+   28
+  ],
+  [
+   3,
+   "Supplementary Table S8. Computing time and analysis provenance",
+   28
+  ],
+  [
+   2,
+   "3. Reporting checklists",
+   29
+  ],
+  [
+   3,
+   "3.1. Nature Portfolio reporting topics",
+   29
+  ],
+  [
+   3,
+   "3.2. MIAME and MINSEQE",
+   29
+  ],
+  [
+   3,
+   "3.3. Metabolomics reporting",
+   29
+  ],
+  [
+   3,
+   "3.4. DOME reporting",
+   30
+  ],
+  [
+   3,
+   "3.5. Analysis constraints and frozen records",
+   30
+  ]
+ ]
+}

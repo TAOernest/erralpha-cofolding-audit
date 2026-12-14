@@ -1,0 +1,314 @@
+{
+  "freeze_id": "frz-5f7712ab5a3a",
+  "manifest_sha256": "eb584031a87bbdbaa5898b687c49c02e627ee5e50d21cad718df7dc6f03c7066",
+  "cdxml_sha256": "8d4988de1bc0789064627b209baa65d7ad0bb59a6e0986374c3d1f9bffbae7d6",
+  "rdkit": "2026.09.3",
+  "inkscape": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+  "viewport_mm": [
+    54,
+    21
+  ],
+  "viewBox": [
+    0,
+    0,
+    252,
+    98
+  ],
+  "bond_length_mm": 3.085714285714286,
+  "nominal_type_pt": 6.074240719910011,
+  "shape": "All original black paths preserved. Translation only. Atom indices are zero-based.",
+  "drawings": [
+    {
+      "number": "01",
+      "id": "ESRRA_W2B_05",
+      "source_svg_sha256": "4af6753d9250af0e7fd91d75feeaa4f0ac9095ff7eca90e147950e412107b291",
+      "output_svg_sha256": "00be12386b917d0e0178140a0fd203bdbab9c202e8196cba54bf8387f368a765",
+      "output_pdf_sha256": "3f3394c65c23bfae1f2e666a71b1ff7b19d882518e2bceaf53dbb3b2664f02b6",
+      "unchanged_black_paths": 53,
+      "bonds": 27,
+      "identity_checked_by": [
+        "isomeric SMILES",
+        "InChIKey",
+        "formal charge",
+        "ring sizes"
+      ],
+      "formal_charges": [
+        [
+          16,
+          -1
+        ]
+      ],
+      "CIP": [],
+      "alkene_stereo": [],
+      "feature": "2,4-dihydroxybenzoate",
+      "highlight_atoms": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "highlight": "#CAEBE3",
+      "emphasis": null,
+      "secondary_rings": "#E4EDF6",
+      "ink_clearance_px_ltrb_at_600dpi": [
+        243,
+        93,
+        233,
+        94
+      ],
+      "translation_xy": [
+        26.85,
+        -6.9
+      ],
+      "maximum_CDXML_SVG_residual": 0.05364,
+      "vector_only": true
+    },
+    {
+      "number": "02",
+      "id": "REF_DS45500853_7E2E",
+      "source_svg_sha256": "9a7e4fcf74962a8ea0e46be6b5d95b8b01607249ed6e3516b7a4eda086632377",
+      "output_svg_sha256": "65498630061123566dd781eec88ff4bda16cb4a39d4c73468c2e822b59f54bf4",
+      "output_pdf_sha256": "6dd0b4e5e792afd357fce68a0b682b9e41a97f115f90fd17a6c2f203261dddd1",
+      "unchanged_black_paths": 41,
+      "bonds": 22,
+      "identity_checked_by": [
+        "isomeric SMILES",
+        "InChIKey",
+        "formal charge",
+        "ring sizes"
+      ],
+      "formal_charges": [],
+      "CIP": [],
+      "alkene_stereo": [],
+      "feature": "tert-butyl-substituted phenol",
+      "highlight_atoms": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "highlight": "#D6E6F5",
+      "emphasis": null,
+      "secondary_rings": null,
+      "ink_clearance_px_ltrb_at_600dpi": [
+        285,
+        122,
+        313,
+        104
+      ],
+      "translation_xy": [
+        23.45,
+        -5.05
+      ],
+      "maximum_CDXML_SVG_residual": 0.06273,
+      "vector_only": true
+    },
+    {
+      "number": "03",
+      "id": "DIAG_3RING_01",
+      "source_svg_sha256": "4f71e6372e7bec9370e2f1cf9e5867be90c1fc2047d95fbe55aef099581897fa",
+      "output_svg_sha256": "b262acb9b056aaeda84db01f55410ba230b3d1da33e172961c5d6ca0487924c1",
+      "output_pdf_sha256": "9cf3b99207327e07ad400c1b356d39405ce5696031c685e4e6ea46c424213b7a",
+      "unchanged_black_paths": 52,
+      "bonds": 25,
+      "identity_checked_by": [
+        "isomeric SMILES",
+        "InChIKey",
+        "formal charge",
+        "ring sizes"
+      ],
+      "formal_charges": [],
+      "CIP": [],
+      "alkene_stereo": [],
+      "feature": "fluorophenol",
+      "highlight_atoms": [
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "highlight": "#E4EAEE",
+      "emphasis": null,
+      "secondary_rings": null,
+      "ink_clearance_px_ltrb_at_600dpi": [
+        264,
+        81,
+        257,
+        90
+      ],
+      "translation_xy": [
+        26.0,
+        -7.65
+      ],
+      "maximum_CDXML_SVG_residual": 0.04,
+      "vector_only": true
+    },
+    {
+      "number": "04",
+      "id": "NEG_5FB_3K6P",
+      "source_svg_sha256": "dc47045a2b28fb689910c5a178da94c0a4fc16e0466713daece1b42a7d9e1e38",
+      "output_svg_sha256": "9e54a7da68e55aef428fc6a106e638913e6cf6f148a12614b49e52ebaf3d30a9",
+      "output_pdf_sha256": "18a37c5d484e49ad0b079533d7d8aa90b2460b8d9f65828be9777d5b48bb0c2a",
+      "unchanged_black_paths": 68,
+      "bonds": 31,
+      "identity_checked_by": [
+        "isomeric SMILES",
+        "InChIKey",
+        "formal charge",
+        "ring sizes"
+      ],
+      "formal_charges": [],
+      "CIP": [
+        [
+          6,
+          "R"
+        ]
+      ],
+      "alkene_stereo": [],
+      "feature": "5R thiazolidinedione and stereobond",
+      "highlight_atoms": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "highlight": "#FAE7E1",
+      "emphasis": "#F5C6BA",
+      "secondary_rings": null,
+      "ink_clearance_px_ltrb_at_600dpi": [
+        240,
+        56,
+        230,
+        57
+      ],
+      "translation_xy": [
+        26.0,
+        -6.85
+      ],
+      "maximum_CDXML_SVG_residual": 0.03875,
+      "vector_only": true
+    },
+    {
+      "number": "05",
+      "id": "NEG_C29_PATCH2011",
+      "source_svg_sha256": "383158cd19d1110980dd05fe8f55f58c8e0a50b220545db2207186abefe9d932",
+      "output_svg_sha256": "6f855f24e2b06eeca4107a4e3ffce546c5ec08f2db3bc2e337c481a3c4757556",
+      "output_pdf_sha256": "4e18e7f0bcd5d069ca948c15be81272877863a38570ac7e1bfd066adb293004b",
+      "unchanged_black_paths": 66,
+      "bonds": 31,
+      "identity_checked_by": [
+        "isomeric SMILES",
+        "InChIKey",
+        "formal charge",
+        "ring sizes"
+      ],
+      "formal_charges": [],
+      "CIP": [],
+      "alkene_stereo": [
+        [
+          5,
+          6,
+          "STEREOZ"
+        ]
+      ],
+      "feature": "5Z thiazolidinedione and exocyclic double bond",
+      "highlight_atoms": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "highlight": "#FCF0DA",
+      "emphasis": "#F5D393",
+      "secondary_rings": null,
+      "ink_clearance_px_ltrb_at_600dpi": [
+        240,
+        56,
+        230,
+        57
+      ],
+      "translation_xy": [
+        26.0,
+        -6.85
+      ],
+      "maximum_CDXML_SVG_residual": 0.03875,
+      "vector_only": true
+    },
+    {
+      "number": "06",
+      "id": "NEG_2PJL_047",
+      "source_svg_sha256": "cee23acbb6cbbe81ccde1ba423357cd30e7fdcb2a6725446aa5f23146b6ebe15",
+      "output_svg_sha256": "5ff72b94cda818d4141779557c016f289b583b66b8ba83d5d614b2e43fbc97af",
+      "output_pdf_sha256": "48213ae79e1bcdc6547a06cf1b5e5a7d400863f6a3fdd0ddc939f0a9f5eef4fa",
+      "unchanged_black_paths": 56,
+      "bonds": 28,
+      "identity_checked_by": [
+        "isomeric SMILES",
+        "InChIKey",
+        "formal charge",
+        "ring sizes"
+      ],
+      "formal_charges": [
+        [
+          9,
+          1
+        ]
+      ],
+      "CIP": [],
+      "alkene_stereo": [],
+      "feature": "cyclohexylmethyl group and secondary ammonium",
+      "highlight_atoms": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "highlight": "#EFE6F1",
+      "emphasis": "#DAC5DF",
+      "secondary_rings": null,
+      "ink_clearance_px_ltrb_at_600dpi": [
+        317,
+        21,
+        289,
+        23
+      ],
+      "translation_xy": [
+        28.6,
+        -6.85
+      ],
+      "maximum_CDXML_SVG_residual": 0.05667,
+      "vector_only": true
+    }
+  ]
+}

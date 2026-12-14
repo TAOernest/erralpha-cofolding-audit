@@ -1,0 +1,298 @@
+{
+  "freeze_id": "frz-5f7712ab5a3a",
+  "hashes": {
+    "source_data_master.json": "73b62ede03509e63b961f98885014ac04f2522c0a8495ff471b30e44aac6fdcc",
+    "w2_s2b_joint_discrimination_results.json": "a06c52d8f9b169ca83c212a3ca862c737c356058b3b58b61119a10c0fb800225",
+    "pymol_render_manifest.json": "86ab7dcb1f2fe511054f6d97917de497a8d405ef31d4a644c33daea5a9404f59"
+  },
+  "models": [
+    {
+      "job": "ESRRA_TERN_NEG_5FB_3K6P",
+      "index": 0,
+      "file": "ESRRA_NEG_5FB_3K6P_model_0.cif",
+      "sha256": "056b3bb11e59ae2501b616da72f77f1ec4afdbe6260913824474eb1efc5ec57b",
+      "Phe495": "CB",
+      "Phe510": "CZ",
+      "minimum_A": 3.839,
+      "verified_at_0_001_A": true
+    },
+    {
+      "job": "ESRRA_BIN_NEG_5FB_3K6P",
+      "index": 4,
+      "file": "ESRRA_BIN_NEG_5FB_3K6P_model_4.cif",
+      "sha256": "78ab8903dc12aac7952b45ee7b20d3d4766cda6de577e85704244399d1f2a480",
+      "Phe495": "CB",
+      "Phe510": "CB",
+      "minimum_A": 11.528,
+      "verified_at_0_001_A": true
+    },
+    {
+      "job": "ESRRA_BIN_ESRRA_W2B_05",
+      "index": 2,
+      "file": "ESRRA_BIN_ESRRA_W2B_05_model_2.cif",
+      "sha256": "729567e685ef6f369d8c528c035d75e82d52c03abfeae025d852e140747f6352",
+      "Phe495": "CB",
+      "Phe510": "CZ",
+      "minimum_A": 3.694,
+      "verified_at_0_001_A": true
+    }
+  ],
+  "sessions": {
+    "fig6a_esrra_3d_superposition.pse": "cada6da75b05cd71abb496e602fdc265f8469833b880e24809bf78a6893f8db2",
+    "fig5_pgc1a_lockin_cutaway.pse": "ee8db8880b75b2881eee745de854d76936016d44c053285b8d50166c176cff47"
+  },
+  "source": "boltz2_joint_harvest.pooled_job_records.<job>.seeds[<index>].phe495_phe510_min_A",
+  "distance": "Minimum heavy-atom separation of chain A Phe208 and Phe223, canonical offset +287",
+  "gemmi": "0.7.5",
+  "alignment_reference": {
+    "pdb_00003d24.cif": "e3907fdca5b0bd12b9e15c5b1e29c13018c28e42ea8e7be0ad79b9213ef444c8",
+    "pdb_00003k6p.cif": "5c73abcac7c03a72219ce49f0ae33ad5788d18bbf2c3e0a5431eca14d0e32017"
+  },
+  "palette": {
+    "pepnavy": "1F5A96",
+    "tintteal": "008B74",
+    "backbone": "C7D4DC",
+    "ligandcarbon": "B57D1B",
+    "phenyl": "243D54",
+    "nitro": "2B70D9",
+    "oxyred": "AD2457",
+    "fluoro": "97628C",
+    "sulfur": "E8AD1B",
+    "tintred": "C84B31",
+    "ref1": "77919D",
+    "ref2": "CA8F85"
+  },
+  "pymol": "3.2.0a",
+  "core_align_rmsd_to_3D24_C_A": {
+    "refinverse": 0.795,
+    "tern5": 1.121,
+    "bin5": 1.166,
+    "binw": 1.115
+  },
+  "views": {
+    "tern": {
+      "anchors": {
+        "Phe495": [
+          0.37321,
+          0.46277
+        ],
+        "Phe510": [
+          0.43397,
+          0.49341
+        ],
+        "distance": [
+          0.40359,
+          0.47809
+        ],
+        "ligand": [
+          0.38207,
+          0.58419
+        ],
+        "H12": [
+          0.5204,
+          0.44042
+        ],
+        "H12top": [
+          0.50023,
+          0.30063
+        ],
+        "H12base": [
+          0.55509,
+          0.52231
+        ],
+        "peptide": [
+          0.70313,
+          0.42547
+        ],
+        "ring495": [
+          0.35974,
+          0.50327
+        ],
+        "ring510": [
+          0.46238,
+          0.50143
+        ]
+      },
+      "view": [
+        0.1246027871966362,
+        -0.5014578700065613,
+        -0.856158435344696,
+        0.4773387610912323,
+        0.7867678999900818,
+        -0.3913358449935913,
+        0.8698417544364929,
+        -0.3599211275577545,
+        0.33739933371543884,
+        0.0,
+        0.0,
+        -141.54432678222656,
+        21.174591064453125,
+        27.30287742614746,
+        80.29742431640625,
+        98.54432678222656,
+        192.54432678222656,
+        20.0
+      ],
+      "px": [
+        1624,
+        1400
+      ],
+      "sha256": "10d35ad221ef8088ae900706a9148a68071df420bb00f307dd8778b5113f4f50",
+      "depiction": "ESRRA_NEG_5FB_3K6P_model_0.cif with peptide C 8-20"
+    },
+    "bin": {
+      "anchors": {
+        "Phe495": [
+          0.36651,
+          0.45729
+        ],
+        "Phe510": [
+          0.56238,
+          0.42121
+        ],
+        "distance": [
+          0.46444,
+          0.43925
+        ],
+        "ligand": [
+          0.41039,
+          0.56686
+        ],
+        "H12": [
+          0.61135,
+          0.42238
+        ],
+        "H12top": [
+          0.73853,
+          0.44705
+        ],
+        "H12base": [
+          0.53756,
+          0.40187
+        ],
+        "ring495": [
+          0.35399,
+          0.50028
+        ],
+        "ring510": [
+          0.58569,
+          0.40454
+        ]
+      },
+      "view": [
+        0.1246027871966362,
+        -0.5014578700065613,
+        -0.856158435344696,
+        0.4773387610912323,
+        0.7867678999900818,
+        -0.3913358449935913,
+        0.8698417544364929,
+        -0.3599211275577545,
+        0.33739933371543884,
+        0.0,
+        0.0,
+        -141.54432678222656,
+        21.174591064453125,
+        27.30287742614746,
+        80.29742431640625,
+        98.54432678222656,
+        192.54432678222656,
+        20.0
+      ],
+      "px": [
+        1624,
+        1400
+      ],
+      "sha256": "886cad35fb9a648a962f1dcd3f97a9c3e8bf3607b4a9cc63090a76d1776d6f99",
+      "depiction": "ESRRA_BIN_NEG_5FB_3K6P_model_4.cif"
+    },
+    "overlay": {
+      "anchors": {
+        "ref_3D24": [
+          0.46389,
+          0.36143
+        ],
+        "ref_3K6P": [
+          0.64065,
+          0.58133
+        ],
+        "Phe495_5FB": [
+          0.30257,
+          0.50055
+        ],
+        "Phe510_5FB": [
+          0.48944,
+          0.48407
+        ],
+        "distance_5FB": [
+          0.396,
+          0.49231
+        ],
+        "ligand_5FB": [
+          0.29299,
+          0.6515
+        ],
+        "H12_5FB": [
+          0.59261,
+          0.54249
+        ],
+        "tip_5FB": [
+          0.66577,
+          0.57759
+        ],
+        "Phe495_W": [
+          0.30509,
+          0.49525
+        ],
+        "Phe510_W": [
+          0.352,
+          0.56005
+        ],
+        "distance_W": [
+          0.32855,
+          0.52765
+        ],
+        "ligand_W": [
+          0.27021,
+          0.6545
+        ],
+        "H12_W": [
+          0.48195,
+          0.46332
+        ],
+        "tip_W": [
+          0.47492,
+          0.29601
+        ]
+      },
+      "view": [
+        -0.4305674433708191,
+        -0.25350239872932434,
+        -0.8662225604057312,
+        0.4159521460533142,
+        0.7960184216499329,
+        -0.439702570438385,
+        0.8009981513023376,
+        -0.5496344566345215,
+        -0.23729786276817322,
+        0.0,
+        0.0,
+        -90.31243896484375,
+        1.6449267864227295,
+        23.543373107910156,
+        86.96322631835938,
+        47.312442779541016,
+        141.31243896484375,
+        20.0
+      ],
+      "px": [
+        2560,
+        1600
+      ],
+      "sha256": "b4d137239044b7f7c919df11246f71dcdede89ad7d23246df4ba17617cd406f5",
+      "depiction": "Binary W2B_05 m2 and binary 5FB m4. H12 region on the 3D24 core. Crystal H12 regions shown as tubes."
+    }
+  },
+  "preview": false,
+  "anchor_units": "Fractions of canvas from top left. Orthographic projection, vertical field 20 degrees."
+}

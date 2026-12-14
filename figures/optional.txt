@@ -1,0 +1,5 @@
+# Optional dependencies only for proof typesetting and asset regeneration
+weasyprint==70.0
+gemmi==0.7.5
+pymol-open-source==3.2.0a0
+rdkit==2026.9.3

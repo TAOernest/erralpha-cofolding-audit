@@ -1,0 +1,30 @@
+{
+  "freeze_id": "frz-5f7712ab5a3a",
+  "domain_id": "molecular_sports_medicine",
+  "analysis_ticket_id": "HND-018",
+  "repro_manifest_sha256": "52365bbd13a86b113b067386bc391bbed4e5c20c5086599693facf673444e13f",
+  "statistical_tables_path": "D:/antigravity_science/workspace/05_figures_manuscript/source_data_master.json",
+  "statistical_tables_sha256": "73b62ede03509e63b961f98885014ac04f2522c0a8495ff471b30e44aac6fdcc",
+  "locked_anchors": {
+    "handoff_id": "HND-018",
+    "primary_venue": "Nature Computational Science",
+    "upstream_freeze_id": "frz-8ff7b7d0f991",
+    "loco_b_auroc": 0.9321,
+    "total_unique_wave2_boltz2_models": 305,
+    "passing_tier1_leads": [
+      "ESRRA_W2B_05"
+    ],
+    "gate_w2_g2b_verdict": "W2_G2B_CIRCUIT_BREAKER_PIVOT_TO_NAT_COMPUT_SCI",
+    "stage_2b_md_executed": false,
+    "figures_png_sha256": {
+      "fig1_target_falsification_funnel": "06a72871b1ab",
+      "fig2_cross_platform_aging_loco": "1e422e1da771",
+      "fig3_paired_rt_gap_and_ms2": "cc278f5483e4",
+      "fig4_boltz2_steric_selectivity_iptm_trap": "2053ff9e251c",
+      "fig5_pgc1a_lockin_and_failure_modes": "6803d668ea70",
+      "fig6_3d_case_studies_and_governance": "13a9cd86de50"
+    }
+  },
+  "analysis_kind": "confirmatory",
+  "frozen_at": "2026-12-13T05:02:19Z"
+}

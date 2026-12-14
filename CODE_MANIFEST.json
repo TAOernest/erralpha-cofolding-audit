@@ -1,0 +1,705 @@
+{
+  "repository": "erralpha-cofolding-audit",
+  "version": "1.0.0",
+  "freeze_id": "frz-5f7712ab5a3a",
+  "file_count": 174,
+  "total_bytes": 8306658,
+  "files": {
+    ".gitignore": {
+      "bytes": 288,
+      "sha256": "0e4272d74456e32149f332d204209375086f3c0156e9256f06638cf14d1269ae"
+    },
+    "analysis/01_genetics_and_deconvolution/render_wave4b_pymol.py": {
+      "bytes": 70314,
+      "sha256": "b46bf0a7ce6a8b3bd8bb0bc7e3cb030251031ff46a0718034c6012b06c0ee8b2"
+    },
+    "analysis/01_genetics_and_deconvolution/run_alphagenome_muscle_scan.py": {
+      "bytes": 10305,
+      "sha256": "0a70202835d34a22cccdb5490b2e88e27a9a22fdfc8928ccd800c587de3fb708"
+    },
+    "analysis/01_genetics_and_deconvolution/run_w1_g1_mr_coloc.py": {
+      "bytes": 62679,
+      "sha256": "861c99609f7a8a39432e62ede7a515cf4b84758629f51ccf271a7f5aeece8c95"
+    },
+    "analysis/01_genetics_and_deconvolution/run_w1_g2_deconv_splicing.py": {
+      "bytes": 64614,
+      "sha256": "7fb33bc267998e32394c981243624e282dad144af7d513329928d594f72ead03"
+    },
+    "analysis/01_genetics_and_deconvolution/run_w1b_filter1_2_screen.py": {
+      "bytes": 61692,
+      "sha256": "c2b93a8f5749e9d59b75a97bc2a8f444e8655d49e4cba56dc07331ab6ff4b4e0"
+    },
+    "analysis/01_genetics_and_deconvolution/run_w1b_mr_coloc_struct.py": {
+      "bytes": 84130,
+      "sha256": "6ffd6dc5bfcffcce6c643c44e7bf81d52dc92776f94989f7e410893b9f744f78"
+    },
+    "analysis/01_genetics_and_deconvolution/run_w1c_trackA_mtcojo_screen.py": {
+      "bytes": 96714,
+      "sha256": "7b3ad8ec6952d21aaa309132811d105bd9d428493796465629b4f0bc59c86046"
+    },
+    "analysis/01_genetics_and_deconvolution/run_w1c_trackB_ecm_network.py": {
+      "bytes": 66848,
+      "sha256": "b81892168b9c098d18e505c4799be2e1f81c0c64b76b4cbb28717cf07b5ec880"
+    },
+    "analysis/02_chem_metabolomics/analyze_4zg7_and_enpp2_sar.py": {
+      "bytes": 35354,
+      "sha256": "57c507f9290bf1ffe49401540efa07a4084d49a9dee79b19e24b723189210205"
+    },
+    "analysis/02_chem_metabolomics/analyze_wave1_cohorts.py": {
+      "bytes": 30947,
+      "sha256": "afb4fb25b720cc7b85e03ca95c5fc68430b9ef7a850f1cb87160232fd070a2fb"
+    },
+    "analysis/02_chem_metabolomics/fetch_enpp2_chembl37.py": {
+      "bytes": 22296,
+      "sha256": "0bdc4c48d02d7ec172e13a2f1a37a8bf1e52352d26cc930dff565ea8dfed267c"
+    },
+    "analysis/02_chem_metabolomics/fetch_mona_benchmarks.py": {
+      "bytes": 13998,
+      "sha256": "e13aebf567dc1164a6d2fe6298e269d057cbca0c195435c84f13f053446e92ea"
+    },
+    "analysis/02_chem_metabolomics/rdkit_type_classifier.py": {
+      "bytes": 6902,
+      "sha256": "79aa5761bc0093e316cbaee95342db9bc65a6b929b4434c7edc060a1f7087285"
+    },
+    "analysis/02_chem_metabolomics/render_wave4b_acs1996.py": {
+      "bytes": 62871,
+      "sha256": "68ca837d065e29ecc09e8488f5f382a4da00663f82137ec841fc2fa6f63af325"
+    },
+    "analysis/02_chem_metabolomics/run_wave1_lpclpa_ms2.py": {
+      "bytes": 33958,
+      "sha256": "0708da3b40c4f7006335c61cf87fd04f448dd62fb2e85d18f4413ee1ce40ff4b"
+    },
+    "analysis/02_chem_metabolomics/w1c_branch2_analyze_sar_safety.py": {
+      "bytes": 38779,
+      "sha256": "995efd5d78686f5196250da8c9126af07461b85f553e86201b43cdc99eee9f96"
+    },
+    "analysis/02_chem_metabolomics/w1c_branch2_fetch_chembl_sar.py": {
+      "bytes": 33734,
+      "sha256": "3cd20465617522d19de6157f07b8627f40c1a670ac23bd2061886a08d9cfa746"
+    },
+    "analysis/02_chem_metabolomics/w1c_branch2_ms2_and_cohorts.py": {
+      "bytes": 38567,
+      "sha256": "cbf926375a960341550327f33fd62d16580850da941e907cd8e2f1c15db9dde8"
+    },
+    "analysis/02_chem_metabolomics/w1c_branch2_rdkit_classifier.py": {
+      "bytes": 6263,
+      "sha256": "1c8bb6cfad100990ec48f353c14d1977693880e8b21180a56c522f27c4f95859"
+    },
+    "analysis/02_chem_metabolomics/w1c_branch2_round1_triage_and_pdb.py": {
+      "bytes": 41021,
+      "sha256": "bb8985d72e383d3be671ca9eae0802126d257dd9cb83f93838d1bfec6407daee"
+    },
+    "analysis/02_chem_metabolomics/w2_s1_enumerate_esrra_bioisosteres.py": {
+      "bytes": 32594,
+      "sha256": "49db77e4da47a0f5f850ff44d5900aea8b2f4681892e1db43c2c25fed6123880"
+    },
+    "analysis/02_chem_metabolomics/w2_s1_fetch_benchmarks_and_receptors.py": {
+      "bytes": 29645,
+      "sha256": "a1b0ec5e93bbaddd0e1bf75aa375ada3b968b6d63f7809f2e5294bd1432a6dd3"
+    },
+    "analysis/02_chem_metabolomics/w2_s1_rdkit_scorer.py": {
+      "bytes": 9672,
+      "sha256": "c1deb374eb7ed9ed9d42b147bdff9190732ed89625c9458369291dafc82fa450"
+    },
+    "analysis/02_chem_metabolomics/w2_s1b_enumerate_compact_3ring.py": {
+      "bytes": 64322,
+      "sha256": "5be66452684543afb123864991c17ac6a7adb5213699ab45c29429b1df10edd3"
+    },
+    "analysis/02_chem_metabolomics/w2_s1b_fetch_inverse_agonists.py": {
+      "bytes": 32367,
+      "sha256": "ce9fc3d24d3aac0aef92ce5a1d7650aa258d386e22a5da20a2bd72fb141017bf"
+    },
+    "analysis/02_chem_metabolomics/w2_s1b_rdkit_scorer.py": {
+      "bytes": 16261,
+      "sha256": "f568e508e783c3a7bf45a3dfb24a1ee985da8b04160317bee40ac329334bd9cd"
+    },
+    "analysis/03_multiomics_and_cofolding/run_w2_m1_m2_multiomics.py": {
+      "bytes": 129347,
+      "sha256": "9b7b635c43843b314a358b798576873413764d845bdaf719df3de74eec36cc3d"
+    },
+    "analysis/03_multiomics_and_cofolding/run_w2_s2_binary_ablation.py": {
+      "bytes": 34969,
+      "sha256": "94e78f4c910f80c5a6ec6b6cac597583aad805527fe1b8c15f1b7cd4a8e0bd93"
+    },
+    "analysis/03_multiomics_and_cofolding/run_w2_s2_boltz2_harness.py": {
+      "bytes": 104172,
+      "sha256": "02618a52e5dde62510adb2cee60f6602e3ee19bf975dcf2506942a1c42d86f9b"
+    },
+    "analysis/03_multiomics_and_cofolding/run_w2_s2b_joint_boltz2.py": {
+      "bytes": 89306,
+      "sha256": "184fb92cd4b572b6b0314478eaa6098b825d73882c91919f422a6a42d4285528"
+    },
+    "analysis/04_colab_gpu_notebooks/Colab_AnyGPU_HND015_Binary_Ablation.ipynb": {
+      "bytes": 8222,
+      "sha256": "f98d9ed6e8c8f928a18cccce48b67ec1c04fc1773f83e69555685754932d6855"
+    },
+    "analysis/04_colab_gpu_notebooks/Colab_AnyGPU_HND015_W2S2_Boltz2.ipynb": {
+      "bytes": 14629,
+      "sha256": "c2832c38aeccfe63be193cd5531873c6a7ae6fb08c2c7da6f5e307423e31bfbf"
+    },
+    "analysis/04_colab_gpu_notebooks/Colab_AnyGPU_HND017_W2S2b_Boltz2.ipynb": {
+      "bytes": 7077,
+      "sha256": "b5567c44f5cf57d0a78e3f106e7d8e4a517a753936f807ea2242e3a4ddcf414a"
+    },
+    "CITATION.cff": {
+      "bytes": 1234,
+      "sha256": "cd0bf18583058af06064f7f8b6e3d5641a68b975dcc37297b30a4200f4633e03"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_01.yaml": {
+      "bytes": 463,
+      "sha256": "2f4ed91dc2834b88c91420a74c23ca28f8978e98afaaf225050e02a663618c1d"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_02.yaml": {
+      "bytes": 463,
+      "sha256": "1aaaf7b5906143000d9daa386d003fab1aa36abf6d189bb594f38101eadeaf6b"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_03.yaml": {
+      "bytes": 468,
+      "sha256": "125ca260a73a48c857c02ffb58dfbe69a8213b6b2a34d53d516ba6650435e5b5"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_04.yaml": {
+      "bytes": 467,
+      "sha256": "c6fa4e116519a57bae5b2e40afa6acbb4bc7ecb5bd117f64de22625b2b2f249c"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_05.yaml": {
+      "bytes": 471,
+      "sha256": "47416807a0a49bcfd9cf0c19c475fbcdc565ef17c729bf8c54d3538f0aceb3b4"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_06.yaml": {
+      "bytes": 464,
+      "sha256": "032ecd7275d7d37857521dd9055dd871259e6bfb05f4c0c1a88622d39898c301"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_07.yaml": {
+      "bytes": 461,
+      "sha256": "759137eaec923dc14a58ba2cb1d9c12f136791371cc598d62554ff751e85b3f5"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_ESRRA_W2_08.yaml": {
+      "bytes": 463,
+      "sha256": "65190e8de1f16bd718356d97c40aa775a701325f1055c4dc9720442868afc673"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_NEG_5FB_3K6P.yaml": {
+      "bytes": 464,
+      "sha256": "19ac32a57f3233467711551576ed2381158b18694d12255431a95335c0320d40"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_NEG_XCT790.yaml": {
+      "bytes": 485,
+      "sha256": "28525a9ea16bf37805969b629204f62188912c30a091500aea502ce7f5b39fe2"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_REF_SLU_PP_332.yaml": {
+      "bytes": 448,
+      "sha256": "ef0683d0e3dd377a37df3fb72b5412731e63c8f9c9d9c5593b1155f705038ecd"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRA_REF_SLU_PP_915.yaml": {
+      "bytes": 452,
+      "sha256": "d3b2b0d5dc59871d8afa0a7725cf85e382c6c60d24444d4a3eb9dc36c70f79da"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_01.yaml": {
+      "bytes": 461,
+      "sha256": "f84b6452b037fc546ec8b63aa472e5f0f63738f7985ddcb6793c5873df07aaaa"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_02.yaml": {
+      "bytes": 461,
+      "sha256": "5eea6636b05bb5cfe1f16678ee3bf90198dd07406b2a72b5d0d40a0bf9005193"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_03.yaml": {
+      "bytes": 466,
+      "sha256": "99b102d887d901a3b4131febe34ff6decd487e5a9dbee1c56b90b8825ea278b0"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_04.yaml": {
+      "bytes": 465,
+      "sha256": "775d1f3454f2d61a632ab32340beaf1b9e7f93b9964277de5ee61f6789b3559c"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_05.yaml": {
+      "bytes": 469,
+      "sha256": "13b901de5779aee206edb271f63cf82f830c02d88966eb537bcc793c01317cf6"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_06.yaml": {
+      "bytes": 462,
+      "sha256": "12997cead6e57ac252071a1b882906364176140e6ab3e40bb3fa85dfcbfb7d68"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_07.yaml": {
+      "bytes": 459,
+      "sha256": "8fd23784bb9dc0ad05615c56dcb287ac493243457be5c1123bc8ec6242f456e9"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_ESRRA_W2_08.yaml": {
+      "bytes": 461,
+      "sha256": "04a6b9d2eb738f68cae82b523a9cd574a7488030d2361668f1727b8c2e4df3e9"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_NEG_5FB_3K6P.yaml": {
+      "bytes": 462,
+      "sha256": "71ecbf34d883f0fbadc0da52016ea506b487406261c30d689933a2ac5e44bed6"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_NEG_XCT790.yaml": {
+      "bytes": 483,
+      "sha256": "6baae0a6a3d9617db2482be1cd9651d6ceaed5f17415b946e20bb4bdf5d946c1"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_REF_SLU_PP_332.yaml": {
+      "bytes": 446,
+      "sha256": "ca9ab0e31bd6f9297f33ab0e50ee322315fc65e3f368cbb6d6f38e0f590be846"
+    },
+    "configs/boltz2_wave2_s1_4ring_ternary/ESRRG_REF_SLU_PP_915.yaml": {
+      "bytes": 450,
+      "sha256": "ffa84c2f6114301029a47e94d70325f373dfdf9460c359f9cd06c6e9c972fb83"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_DIAG_3RING_01.yaml": {
+      "bytes": 384,
+      "sha256": "98086db225ebfba60fb7a923b65c892e66c0569ad4da7359e6fbd7dfc95dcc99"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_ESRRA_W2B_01.yaml": {
+      "bytes": 390,
+      "sha256": "b2c105dbee941ee7dd7dada2b616c0bff75f4f76472ea8563d9b05c7d9a660a4"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_ESRRA_W2B_02.yaml": {
+      "bytes": 396,
+      "sha256": "31131c813cdc0d7376b290927393b61213418a9e16cc34f4cd3032e952c57bba"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_ESRRA_W2B_03.yaml": {
+      "bytes": 388,
+      "sha256": "72f4fffd9d4df8fb435dffabcbd25e7472451b8b9ded469b5ab2767e13d1479d"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_ESRRA_W2B_04.yaml": {
+      "bytes": 386,
+      "sha256": "b6f1152fc6fd092d5fdc6f07f2f2743890897e42483ad4e4087d4e5f9b6b1c53"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_ESRRA_W2B_05.yaml": {
+      "bytes": 394,
+      "sha256": "6f2ab34972c6c2ba2c348200a2177c81c3591dea0e67d4ac197d8cf619442c94"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_ESRRA_W2B_06.yaml": {
+      "bytes": 391,
+      "sha256": "e0ab67b6331fe547f12d58b856cb6c4915e356c11dc62c087d98b8949385cf44"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_ESRRA_W2B_07.yaml": {
+      "bytes": 392,
+      "sha256": "7fd275c5e97bf289717b270168a77dcb3f1c7c6322d2b64ed11faf2fce4471bf"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_NEG_2PJL_047.yaml": {
+      "bytes": 388,
+      "sha256": "228ba3f8b6fb054da3c944a393b52afa603c69fbea3ef923360de82219b13739"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_NEG_C29_PATCH2011.yaml": {
+      "bytes": 396,
+      "sha256": "5a5024e07a11341249e142504ccedab82dd03f229cfda493aada93f17d1341bb"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_NEG_PATCH2017_39.yaml": {
+      "bytes": 417,
+      "sha256": "bc022c078de09695ff7845de11a9458f678f9af041754973ee05f260540588ea"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_BIN_REF_DS45500853_7E2E.yaml": {
+      "bytes": 383,
+      "sha256": "59fdfd9d330c6605c29bc5253e89387c4e3d3871018a908bbda5143d94ea09b4"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_DIAG_3RING_01.yaml": {
+      "bytes": 451,
+      "sha256": "ce7090d00b2847a6b46c1b3c6e35718abedd5cc8d6bdb2e53443bab68b544722"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_ESRRA_W2B_01.yaml": {
+      "bytes": 457,
+      "sha256": "8c7881a13aca1d27ae864e6ab540c9bb42ee0d4eb8d85b1789f11278a49a31cf"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_ESRRA_W2B_02.yaml": {
+      "bytes": 463,
+      "sha256": "c0eb2cd1c4f07501aef44606b2a6b4ac462354c6dbcce14084f23610f182403f"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_ESRRA_W2B_03.yaml": {
+      "bytes": 455,
+      "sha256": "40df60618e089d8d4d6e502c4257550ee70271c09e1275388276120394a23881"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_ESRRA_W2B_04.yaml": {
+      "bytes": 453,
+      "sha256": "9c72630deb5008e6c670f00ff0b00e153dece4e9de7ca7d23bd3747d1b6f9903"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_ESRRA_W2B_05.yaml": {
+      "bytes": 461,
+      "sha256": "f652a3a3375463fd34951584b324a787bd9bb9ca0a4361aaf45ffe492964718a"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_ESRRA_W2B_06.yaml": {
+      "bytes": 458,
+      "sha256": "ad7caa1abf1a1bcf46aba61c75170a56923678c3ac471ffedd96070ed7dc1958"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_ESRRA_W2B_07.yaml": {
+      "bytes": 459,
+      "sha256": "f70a50778ff56ae5c9b051ccefba312a467cb835a3f29b4e4617e878afa8d933"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_NEG_2PJL_047.yaml": {
+      "bytes": 455,
+      "sha256": "b54d5157f470858f70dc24cb116d965c0fec9e456c8651eaefa166f1416c6649"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_NEG_C29_PATCH2011.yaml": {
+      "bytes": 463,
+      "sha256": "bb44d1dfee245f7dcfc7d958645714f3bf14cba3dea711b635bfd73523adfef9"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_NEG_PATCH2017_39.yaml": {
+      "bytes": 484,
+      "sha256": "c534b2a53aff37501381b7b2294cc6efb7b03b66eddcc33e7e139f207d1eeb14"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRA_TERN_REF_DS45500853_7E2E.yaml": {
+      "bytes": 450,
+      "sha256": "b852c05b4c46ab589a90a654189b36fba92750c3dca5b4c25af6fd1b2b79baf9"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_DIAG_3RING_01.yaml": {
+      "bytes": 449,
+      "sha256": "fa2a64c77d0f6223434c623a9f63ca28d19c54f2a98fd4133bdc63c5485fc3b2"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_ESRRA_W2B_01.yaml": {
+      "bytes": 455,
+      "sha256": "a2a0bca16a6b5e435f16750f4d52506a81dbb49a3b976ad3b4adf99d748d4554"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_ESRRA_W2B_02.yaml": {
+      "bytes": 461,
+      "sha256": "49c2baae419c053d029f2b7ceddcd4bd00aebba70c8e993f4d17ea65a7d81949"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_ESRRA_W2B_03.yaml": {
+      "bytes": 453,
+      "sha256": "4e9ebaf936770e00c6b85f9a8b16e3d88463847c26cea46a37c4eeabaeb9612a"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_ESRRA_W2B_04.yaml": {
+      "bytes": 451,
+      "sha256": "b75964233290fd214568598eb77995f0542ce4baf91a48fb8366dc2e6b3277da"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_ESRRA_W2B_05.yaml": {
+      "bytes": 459,
+      "sha256": "8f952ef6a501561f38eeeed2f4af8ff996284272b5aac529e6a606446efbf347"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_ESRRA_W2B_06.yaml": {
+      "bytes": 456,
+      "sha256": "ab98df5fcd7e25ec6769b191ec7b8af24157aff6ba031cfe19d36cc7471231ce"
+    },
+    "configs/boltz2_wave2_s1b_joint_compact/ESRRG_TERN_ESRRA_W2B_07.yaml": {
+      "bytes": 457,
+      "sha256": "020255ea7df3fe2fb02023cf2800350a1ad6fba50541cfe5588400f3610fb3b8"
+    },
+    "configs/boltz2_wave2_s2_binary_ablation/ESRRA_BIN_ESRRA_W2_03.yaml": {
+      "bytes": 401,
+      "sha256": "6134c03a8e172814ae90b09163ef87866ac7819c01d392d9caae1c0c5208f850"
+    },
+    "configs/boltz2_wave2_s2_binary_ablation/ESRRA_BIN_NEG_5FB_3K6P.yaml": {
+      "bytes": 397,
+      "sha256": "e3ef78a3f61c6134a52095d4e7e8092dfbec4d193255a6cd913ca66071480448"
+    },
+    "configs/boltz2_wave2_s2_binary_ablation/ESRRA_BIN_NEG_XCT790.yaml": {
+      "bytes": 418,
+      "sha256": "0da292fd3f8e54305f3dd51ccc592be26bb7aade08bd7db096915c652587967f"
+    },
+    "configs/boltz2_wave2_s2_binary_ablation/ESRRA_BIN_REF_SLU_PP_332.yaml": {
+      "bytes": 381,
+      "sha256": "567392e59a765c3510a0ce154838ebbab9b538fe00232c533b014209ab7d60d0"
+    },
+    "configs/boltz2_wave2_s2_binary_ablation/ESRRA_BIN_REF_SLU_PP_915.yaml": {
+      "bytes": 385,
+      "sha256": "cfa7a9ca48bd04ebb0a3e61c750556968ec879ec6b0fb6fa0b62fe1bafa5d535"
+    },
+    "data/frozen/manuscript_traceability_manifest.json": {
+      "bytes": 45100,
+      "sha256": "d4eaa04c8977939101c7185c9e8cee177f05c4c8e5144b8a9b85d558984826d1"
+    },
+    "data/frozen/source_data_master.json": {
+      "bytes": 70147,
+      "sha256": "73b62ede03509e63b961f98885014ac04f2522c0a8495ff471b30e44aac6fdcc"
+    },
+    "data/frozen/w2_m1_m2_multiomics_results.json": {
+      "bytes": 354396,
+      "sha256": "d2ac3bacbd6fdc9138c2c6f4dec550c11272e8254e5ec54aa5e7723a5660e5c9"
+    },
+    "data/frozen/w2_m1_m2_split_manifest.json": {
+      "bytes": 75761,
+      "sha256": "a14248ea8c02f9171519b91a8f2ca115fec1099a092d5f11f3be0883dce4593b"
+    },
+    "data/frozen/w2_s1b_compact_3ring_analogs.json": {
+      "bytes": 47227,
+      "sha256": "2f0b4e89d322501ef8e77689d8124455445373625e2c85051f685898dd1f7bb5"
+    },
+    "data/frozen/w2_s2_binary_ablation_results.json": {
+      "bytes": 78796,
+      "sha256": "8b3ff9af5e8b49d0890b4ff97572b734594b2e19a2590a7946ce67a13e61200d"
+    },
+    "data/frozen/w2_s2_boltz2_discrimination_results.json": {
+      "bytes": 333125,
+      "sha256": "feea2a652f58f57403017177ebcd744127152427cfcf488f97fc8d391aa994e7"
+    },
+    "data/frozen/w2_s2b_joint_discrimination_results.json": {
+      "bytes": 532679,
+      "sha256": "a06c52d8f9b169ca83c212a3ca862c737c356058b3b58b61119a10c0fb800225"
+    },
+    "data/frozen/wave1_calibrated_cohort_metadata.csv": {
+      "bytes": 369966,
+      "sha256": "2a9631b9068eb1faf0eaeb5a37b52846ff28feee7acb6665708a4dc2e6641bdf"
+    },
+    "data/frozen/wave1_enpp2_gate_results.json": {
+      "bytes": 227694,
+      "sha256": "f0923fa8a5ec3c20dbb78f034f126df3c5a8eb93fb3775c089d2033a4124206e"
+    },
+    "data/frozen/wave1c_branch2_sar_safety_ms2.json": {
+      "bytes": 147762,
+      "sha256": "4eeee212029c1564745989cf30754ffc7abd0c616073de0aabe757cac85ae7a5"
+    },
+    "data/frozen/wave1c_pivot_targets_and_modules.json": {
+      "bytes": 418311,
+      "sha256": "f7829174ac50df200729fd991584e00b4459198dead21c599f6c0df73c74e168"
+    },
+    "data/frozen/wave4_consolidated_freeze_receipt.json": {
+      "bytes": 1308,
+      "sha256": "f445163dd0f6f3f866298705dd63336e4d566cf273cf5c2546422bf67b8869fb"
+    },
+    "data/frozen/wave4b_per_subject_plot_data.json": {
+      "bytes": 26410,
+      "sha256": "e1f252264fe444be1acb77af0892cec04b63858e32152c2b9674cfbcec1c1c9d"
+    },
+    "data/structures/ESRRA_BIN_ESRRA_W2B_05_model_2.cif": {
+      "bytes": 159362,
+      "sha256": "729567e685ef6f369d8c528c035d75e82d52c03abfeae025d852e140747f6352"
+    },
+    "data/structures/ESRRA_BIN_NEG_5FB_3K6P_model_0.cif": {
+      "bytes": 159721,
+      "sha256": "2c314803a9edee8eb6a17813f42d46c346faaf9183fe1c80476d9df7fb3008c9"
+    },
+    "data/structures/ESRRA_BIN_NEG_5FB_3K6P_model_4.cif": {
+      "bytes": 159656,
+      "sha256": "78ab8903dc12aac7952b45ee7b20d3d4766cda6de577e85704244399d1f2a480"
+    },
+    "data/structures/ESRRA_NEG_5FB_3K6P_model_0.cif": {
+      "bytes": 175544,
+      "sha256": "056b3bb11e59ae2501b616da72f77f1ec4afdbe6260913824474eb1efc5ec57b"
+    },
+    "data/structures/ESRRA_NEG_5FB_3K6P_model_4.cif": {
+      "bytes": 175540,
+      "sha256": "f1faccc7474626c0879d25529c60e0247b70ebe3b5b39987fab637b48bd4a4d8"
+    },
+    "data/structures/ESRRA_TERN_ESRRA_W2B_05_model_2.cif": {
+      "bytes": 175264,
+      "sha256": "263a7bdabe7062243d8f3cc8c3bab096f0ed8b6721ba6292d8fbe9b4850aa098"
+    },
+    "environment_full.yml": {
+      "bytes": 362,
+      "sha256": "13f9907558db2198b5a8d2f4a9e918dec0bb55af75c4b65556ac296c462c8381"
+    },
+    "figures/assets/bin.png": {
+      "bytes": 609019,
+      "sha256": "886cad35fb9a648a962f1dcd3f97a9c3e8bf3607b4a9cc63090a76d1776d6f99"
+    },
+    "figures/assets/chem/01.pdf": {
+      "bytes": 4301,
+      "sha256": "3f3394c65c23bfae1f2e666a71b1ff7b19d882518e2bceaf53dbb3b2664f02b6"
+    },
+    "figures/assets/chem/01.svg": {
+      "bytes": 14234,
+      "sha256": "00be12386b917d0e0178140a0fd203bdbab9c202e8196cba54bf8387f368a765"
+    },
+    "figures/assets/chem/02.pdf": {
+      "bytes": 2968,
+      "sha256": "6dd0b4e5e792afd357fce68a0b682b9e41a97f115f90fd17a6c2f203261dddd1"
+    },
+    "figures/assets/chem/02.svg": {
+      "bytes": 10400,
+      "sha256": "65498630061123566dd781eec88ff4bda16cb4a39d4c73468c2e822b59f54bf4"
+    },
+    "figures/assets/chem/03.pdf": {
+      "bytes": 3341,
+      "sha256": "9cf3b99207327e07ad400c1b356d39405ce5696031c685e4e6ea46c424213b7a"
+    },
+    "figures/assets/chem/03.svg": {
+      "bytes": 12209,
+      "sha256": "b262acb9b056aaeda84db01f55410ba230b3d1da33e172961c5d6ca0487924c1"
+    },
+    "figures/assets/chem/04.pdf": {
+      "bytes": 5258,
+      "sha256": "18a37c5d484e49ad0b079533d7d8aa90b2460b8d9f65828be9777d5b48bb0c2a"
+    },
+    "figures/assets/chem/04.svg": {
+      "bytes": 17646,
+      "sha256": "9e54a7da68e55aef428fc6a106e638913e6cf6f148a12614b49e52ebaf3d30a9"
+    },
+    "figures/assets/chem/05.pdf": {
+      "bytes": 4966,
+      "sha256": "4e18e7f0bcd5d069ca948c15be81272877863a38570ac7e1bfd066adb293004b"
+    },
+    "figures/assets/chem/05.svg": {
+      "bytes": 16846,
+      "sha256": "6f855f24e2b06eeca4107a4e3ffce546c5ec08f2db3bc2e337c481a3c4757556"
+    },
+    "figures/assets/chem/06.pdf": {
+      "bytes": 2659,
+      "sha256": "48213ae79e1bcdc6547a06cf1b5e5a7d400863f6a3fdd0ddc939f0a9f5eef4fa"
+    },
+    "figures/assets/chem/06.svg": {
+      "bytes": 12382,
+      "sha256": "5ff72b94cda818d4141779557c016f289b583b66b8ba83d5d614b2e43fbc97af"
+    },
+    "figures/assets/chem/chemical_checks.json": {
+      "bytes": 7575,
+      "sha256": "924444527bf4d7e7e7e2be0b57c8939ca33a8df74700d61115fde856abaa8127"
+    },
+    "figures/assets/icons/biopsy.pdf": {
+      "bytes": 2612,
+      "sha256": "4e4a516d77db8b420f421855e3ca8e96f5f45199ff0b8eebd358be1c4766344a"
+    },
+    "figures/assets/icons/biopsy.svg": {
+      "bytes": 2388,
+      "sha256": "b6abeb698f2dfaaf7f4d465b9183cd247ee0de6674571ee519cd753cf68ca0f5"
+    },
+    "figures/assets/icons/screen.pdf": {
+      "bytes": 4279,
+      "sha256": "b40132d969b77dd6dc50457b76f6998325f21decd8d88506d95c1ea7f35dc282"
+    },
+    "figures/assets/icons/screen.svg": {
+      "bytes": 5797,
+      "sha256": "0c5de28962d24951223962251462bf10f2a405b4d969ad1e49c34bfafd8451d4"
+    },
+    "figures/assets/icons/state.pdf": {
+      "bytes": 1896,
+      "sha256": "1c52ae3cdae3f4da5e49afd0a342c02499b27bf7ee47a21c3ab46f23f8f410ad"
+    },
+    "figures/assets/icons/state.svg": {
+      "bytes": 1198,
+      "sha256": "67101b536018761722353c027c411207a3c19319274201ba10c6abd8c71a085c"
+    },
+    "figures/assets/icons/stop.pdf": {
+      "bytes": 1536,
+      "sha256": "4bda5681749b7448e508cbced08e17130cc38fb04b9c6447a709a7e43617020b"
+    },
+    "figures/assets/icons/stop.svg": {
+      "bytes": 823,
+      "sha256": "d05d226754198ad42bbb3977063ecf033254e3023adec61e5905a57bb530e8c2"
+    },
+    "figures/assets/icons/symbols.py": {
+      "bytes": 4039,
+      "sha256": "8c886dc4578139030ca50364d67b4e23128e518421370088bf49ba1a6f0948f9"
+    },
+    "figures/assets/overlay.png": {
+      "bytes": 1454508,
+      "sha256": "b4d137239044b7f7c919df11246f71dcdede89ad7d23246df4ba17617cd406f5"
+    },
+    "figures/assets/tern.png": {
+      "bytes": 632145,
+      "sha256": "10d35ad221ef8088ae900706a9148a68071df420bb00f307dd8778b5113f4f50"
+    },
+    "figures/assets/views.json": {
+      "bytes": 7118,
+      "sha256": "7fb74818787ad3df92435cd1e9f8eec7a6df1b0774278a7cc80a0c811dd4b6ce"
+    },
+    "figures/check_output.py": {
+      "bytes": 8681,
+      "sha256": "cb8ac2ce9bf1a67994195ec589d962beba356a3b413df943f46987e215874eb0"
+    },
+    "figures/chemistry.py": {
+      "bytes": 9927,
+      "sha256": "b2791b390d4267018d042616d66aef3de8d945561983a0ae5734118fc5732f28"
+    },
+    "figures/chemistry_notes.md": {
+      "bytes": 1586,
+      "sha256": "359c32b12c8c498aa536f1df34ad57e214756d4b5232fc2cd1064155ca8e8f92"
+    },
+    "figures/embedded.py": {
+      "bytes": 1914,
+      "sha256": "8a497cfcf243e1e650b83788e28b37a8785f58d50fb73752295e9d343a36a63b"
+    },
+    "figures/fig1.py": {
+      "bytes": 9987,
+      "sha256": "462a931a048d534d1655748d5d22f54a05bba719a83e961dad042fb0615583c9"
+    },
+    "figures/fig1a_technical_roadmap.pdf": {
+      "bytes": 50317,
+      "sha256": "2e1b0438df91e71909962637d8ff54ec617158907b552b28adb59d646f9d41d4"
+    },
+    "figures/fig1a_technical_roadmap.tex": {
+      "bytes": 4253,
+      "sha256": "b2661f7cbc76a880726caecc2f4ec94e9716fed55d11306accae35d3f169aa32"
+    },
+    "figures/fig2.py": {
+      "bytes": 16475,
+      "sha256": "7fc1e438b5fa0c846cff75c1234c7f5c9d4fa21c60af336088ca23fb278ff625"
+    },
+    "figures/fig3.py": {
+      "bytes": 16295,
+      "sha256": "a339fc956080d8add16f00853cc3676ba1de9da4f99f97f696fbdf111db45ecc"
+    },
+    "figures/fig4.py": {
+      "bytes": 18669,
+      "sha256": "c68924029ea56eef053aebc3aa2139b01fb6b008563128c8159f7d3434af1a70"
+    },
+    "figures/fig5.py": {
+      "bytes": 4478,
+      "sha256": "848746c42f43e19f26786ab1fc2b5d1eb7caa8878029f54c879aa31b960552a1"
+    },
+    "figures/fig5stat.py": {
+      "bytes": 14630,
+      "sha256": "1fce7d6da99cca55b2401eb36fe78c6a87a6a8e58b68afe89c5561d7ccaf51dc"
+    },
+    "figures/fig6.py": {
+      "bytes": 10977,
+      "sha256": "9356ae33611c45a992eaa7e8eba88395e0a60adbbeb0d12365131a042d64faa0"
+    },
+    "figures/generate_natcomputsci_figures.py": {
+      "bytes": 16443,
+      "sha256": "3185ef30084126fd022efa90ddf4e3265c18c4f69b443559122637a135faf374"
+    },
+    "figures/inputs.json": {
+      "bytes": 3244,
+      "sha256": "0f9be14657dee7b822ad5f1fd9593bb2d15c230df5f8270b84eaac6df0d61718"
+    },
+    "figures/legend1.md": {
+      "bytes": 1392,
+      "sha256": "e44f07d4c970aa347ac9165b0be56c8267d3b78d6fe1e737d6e07f1133c06d3c"
+    },
+    "figures/legend2.md": {
+      "bytes": 1625,
+      "sha256": "2d9edb41d93d6e34e6ac2db841dbb54ca6882de3176b3d058de8ff401529ef66"
+    },
+    "figures/legend3.md": {
+      "bytes": 1750,
+      "sha256": "89fd6a068ada01fcd4e5618a72ea7fca2402dd29da4ec9c27742faaa059879a4"
+    },
+    "figures/legend4.md": {
+      "bytes": 1710,
+      "sha256": "17bdbf45feb1cdbb6113e58fb06e460060e8915797fba3267ffcb0dc882c2e08"
+    },
+    "figures/legend5.md": {
+      "bytes": 1604,
+      "sha256": "c66002b58989e773f7d76699d1a4401d75197c0853820eb744cf3c078d403b53"
+    },
+    "figures/legend6.md": {
+      "bytes": 1889,
+      "sha256": "447240ccf8229f76cbd4e1e0324e05a91356aa50370022735a2827294fb026cb"
+    },
+    "figures/optional.txt": {
+      "bytes": 147,
+      "sha256": "eb53fc0083098e4cb898517149423d5ba237181000747a5456d2219b6f21bd19"
+    },
+    "figures/render_models.py": {
+      "bytes": 14732,
+      "sha256": "0d7e5caa2acc5637d598b8aa217fd7f8bda6dd5b96c02f903572bddc1a1d8bf3"
+    },
+    "figures/requirements.txt": {
+      "bytes": 95,
+      "sha256": "33297e9a0fd58618006058f94019129dfbe2e9346208067214a068ce66d4afc2"
+    },
+    "figures/structure_notes.md": {
+      "bytes": 3856,
+      "sha256": "fcf8df9d7529cee11676af4c085015e4f8c955384ca05cf8d7082299167bce95"
+    },
+    "figures/style.py": {
+      "bytes": 12233,
+      "sha256": "4776a2a7ee1570abe5eb7b28943a0ae5b13bf9ecbff47af052b9f2895977a63a"
+    },
+    "figures/text_outline.json": {
+      "bytes": 4106,
+      "sha256": "4a93e2641eae18970473605eba27f757a89d5b80efb9538a2eab88843b5c8b82"
+    },
+    "LICENSE": {
+      "bytes": 1095,
+      "sha256": "8763797f4e5b45ec15f45a8ce30a77c287d286696b3bee20e0d921794ea47919"
+    },
+    "README.md": {
+      "bytes": 8601,
+      "sha256": "8c18e7622f2803d659c39df1d92a2a139fab940b647b6061716c368681e70e2e"
+    },
+    "requirements.txt": {
+      "bytes": 238,
+      "sha256": "9c2b348b43fed34c083dddace8a7818e37321f921d526dd51911dab29c6012e3"
+    },
+    "scripts/verify_frozen_archive.py": {
+      "bytes": 4393,
+      "sha256": "a3b6017dac688d84f7ff932df03534935ee726ac3fbd0450ae04a24a835eb8ee"
+    }
+  }
+}

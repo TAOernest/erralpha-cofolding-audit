@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, frozen source data, or decoupled conformational audit protocol, please cite this repository and accompanying manuscript."
+type: software
+title: "Decoupled site and conformational auditing exposes coactivator lock-in in ERRalpha cofolding for muscle ageing"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+authors:
+  - family-names: Tao
+    given-names: Zongheng
+    email: "2155004@tongji.edu.cn"
+    affiliation: "Department of Physical Education (International College of Football), Tongji University, Shanghai, China"
+    orcid: "https://orcid.org/0009-0007-8608-4880"
+  - family-names: Lyu
+    given-names: Zheng
+    affiliation: "School of Pharmacy, Naval Medical University, Shanghai, China"
+    orcid: "https://orcid.org/0009-0003-5401-4192"
+  - family-names: Li
+    given-names: Ruijie
+    email: "07208@tongji.edu.cn"
+    affiliation: "Department of Physical Education (International College of Football), Tongji University, Shanghai, China"
+    orcid: "https://orcid.org/0000-0001-9045-8151"
+keywords:
+  - protein-ligand cofolding
+  - Boltz-2
+  - oestrogen-related receptor alpha
+  - skeletal muscle ageing
+  - coactivator lock-in
+  - conformational auditing

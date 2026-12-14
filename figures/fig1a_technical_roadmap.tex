@@ -1,0 +1,99 @@
+% Figure 1a. Compile from the directory containing this file and assets/:
+% xelatex -interaction=nonstopmode -halt-on-error fig1a_technical_roadmap.tex
+% XeLaTeX uses installed Arial, then Liberation Sans, then TeX Gyre Heros.
+% Edit the four vector originals in assets/icons/ and export matching PDFs.
+% The labels mirror fig1.py for freeze frz-5f7712ab5a3a.
+\documentclass[border=0bp]{standalone}
+\usepackage{fontspec}
+\usepackage{graphicx}
+\usepackage{tikz}
+\IfFontExistsTF{Arial}{\setsansfont{Arial}}{%
+  \IfFontExistsTF{Liberation Sans}{\setsansfont{Liberation Sans}}{%
+    \setsansfont{TeX Gyre Heros}}}
+\newcommand{\AlphaGlyph}{\iffontchar\font"03B1 α\else\ensuremath{\alpha}\fi}
+\newcommand{\GeGlyph}{\iffontchar\font"2265 ≥\else\ensuremath{\geq}\fi}
+\definecolor{Ink}{HTML}{1D2A33}
+\definecolor{PanelInk}{HTML}{101619}
+\definecolor{Detail}{HTML}{394955}
+\definecolor{Teal}{HTML}{008B74}
+\definecolor{Navy}{HTML}{1F5A96}
+\definecolor{Vermilion}{HTML}{C84B31}
+\definecolor{Grey}{HTML}{5C6B73}
+\definecolor{Light}{HTML}{CBD6DC}
+\definecolor{Pale}{HTML}{F2F6F7}
+
+% All positions use mm from the top left of the 180 mm artwork.
+% PDF big points keep the font sizes equal to those in the Python figure.
+\newcommand{\RoadFont}[1]{\sffamily\fontsize{#1bp}{9bp}\selectfont}
+% Arguments: x centre, icon stem, rule colour, heading, two lines of
+% context, evidence heading, two lines of evidence.
+\newcommand{\RoadStage}[9]{%
+  \begin{scope}[xshift=#1mm]
+    \node[anchor=north] at (0,7.7)
+      {\includegraphics[width=24mm,height=21mm]{assets/icons/#2.pdf}};
+    \node[font=\RoadFont{7}\bfseries] at (0,32.635) {#4};
+    \node[font=\RoadFont{6.4}] at (0,37.05) {#5};
+    \node[font=\RoadFont{6.4}] at (0,40.745) {#6};
+    \draw[#3,line width=1bp,line cap=rect] (-19.7,44.7) -- (19.7,44.7);
+    \node[font=\RoadFont{6.35}\bfseries] at (0,49.543) {#7};
+    \node[text=Detail,font=\RoadFont{6.35}] at (0,53.348) {#8};
+    \node[text=Detail,font=\RoadFont{6.35}] at (0,57.145) {#9};
+  \end{scope}}
+\newcommand{\RoadArrow}[1]{%
+  \begin{scope}[xshift=#1mm,line width=0.8bp,line cap=round,line join=round]
+    \draw[Grey] (13,18) -- (31.6845,18);
+    \filldraw[Grey] (30.6967,17.5061) -- (31.6845,18)
+      -- (30.6967,18.4939) -- cycle;
+  \end{scope}}
+
+\begin{document}
+\begin{tikzpicture}[x=1mm,y=-1mm,
+  every node/.style={anchor=base,inner sep=0pt,outer sep=0pt,text=Ink}]
+  % The standalone page has a 1.5 mm margin on each side (183 mm total).
+  \path[use as bounding box] (-1.5,0) rectangle (181.5,72);
+  \node[anchor=base west,text=PanelInk,font=\RoadFont{8}\bfseries]
+    at (1.5,4.233) {a};
+  \node[anchor=base west,font=\RoadFont{7}\bfseries]
+    at (6.5,4.156) {From a muscle transcriptional response to a test of receptor state};
+
+  \RoadStage{22}{biopsy}{Teal}
+    {Muscle biopsies}
+    {373 participants in 4 cohorts}
+    {587 vastus lateralis biopsies}
+    {Paired training response}
+    {Matrix minus ESRRA change}
+    {+0.8626 s.d. in 89 participants}
+  \RoadStage{67}{screen}{Navy}
+    {Target selection}
+    {Training response and safety}
+    {ERR\AlphaGlyph{} agonism prioritised}
+    {ENPP2 excluded}
+    {Stromal adjustment in 4 cohorts}
+    {Minimum FDR = 0.5457}
+  \RoadStage{112}{state}{Navy}
+    {Receptor modelling}
+    {305 Boltz-2 predictions}
+    {Test binding site and helix 12}
+    {Poses outside the pocket}
+    {110 of 125 with high confidence}
+    {Ligand ipTM \GeGlyph{} 0.85}
+  \RoadStage{157}{stop}{Vermilion}
+    {Simulation decision}
+    {Conformational tests disagree}
+    {Simulation halted (0.00 GPU h)}
+    {Binary complexes}
+    {Phe495–Phe510 distance}
+    {Ligand-level P = 0.8252}
+  \RoadArrow{22}\RoadArrow{67}\RoadArrow{112}
+
+  \fill[Pale] (1.5,61.2) rectangle (178.3,69.7);
+  \node[anchor=base west,font=\RoadFont{6.55}\bfseries]
+    at (4.5,66.076) {Independent plasma study};
+  \node[anchor=base west,font=\RoadFont{6.4}]
+    at (40.7,65.999) {ST004303\hspace{.834em}/\hspace{.834em}19 participants%
+    \hspace{.834em}/\hspace{.834em}Acute cycling};
+  \draw[Light,line width=.65bp,line cap=rect] (94.5,62.9) -- (94.5,67.95);
+  \node[anchor=base west,font=\RoadFont{6.35}] at (99,65.985)
+    {Tandem mass spectrometry with baseline valine and leucine as covariates};
+\end{tikzpicture}
+\end{document}

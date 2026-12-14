@@ -1,0 +1,40 @@
+{
+  "frozen_data": {
+    "source_data_master.json": "73b62ede03509e63b961f98885014ac04f2522c0a8495ff471b30e44aac6fdcc",
+    "w2_m1_m2_multiomics_results.json": "d2ac3bacbd6fdc9138c2c6f4dec550c11272e8254e5ec54aa5e7723a5660e5c9",
+    "w2_s2_boltz2_discrimination_results.json": "feea2a652f58f57403017177ebcd744127152427cfcf488f97fc8d391aa994e7",
+    "w2_s2b_joint_discrimination_results.json": "a06c52d8f9b169ca83c212a3ca862c737c356058b3b58b61119a10c0fb800225",
+    "wave1_calibrated_cohort_metadata.csv": "2a9631b9068eb1faf0eaeb5a37b52846ff28feee7acb6665708a4dc2e6641bdf",
+    "wave1_enpp2_gate_results.json": "f0923fa8a5ec3c20dbb78f034f126df3c5a8eb93fb3775c089d2033a4124206e",
+    "wave1c_branch2_sar_safety_ms2.json": "4eeee212029c1564745989cf30754ffc7abd0c616073de0aabe757cac85ae7a5",
+    "wave4_consolidated_freeze_receipt.json": "f445163dd0f6f3f866298705dd63336e4d566cf273cf5c2546422bf67b8869fb",
+    "wave4b_per_subject_plot_data.json": "e1f252264fe444be1acb77af0892cec04b63858e32152c2b9674cfbcec1c1c9d"
+  },
+  "art": {
+    "bin.png": "886cad35fb9a648a962f1dcd3f97a9c3e8bf3607b4a9cc63090a76d1776d6f99",
+    "chem/01.pdf": "3f3394c65c23bfae1f2e666a71b1ff7b19d882518e2bceaf53dbb3b2664f02b6",
+    "chem/01.svg": "00be12386b917d0e0178140a0fd203bdbab9c202e8196cba54bf8387f368a765",
+    "chem/02.pdf": "6dd0b4e5e792afd357fce68a0b682b9e41a97f115f90fd17a6c2f203261dddd1",
+    "chem/02.svg": "65498630061123566dd781eec88ff4bda16cb4a39d4c73468c2e822b59f54bf4",
+    "chem/03.pdf": "9cf3b99207327e07ad400c1b356d39405ce5696031c685e4e6ea46c424213b7a",
+    "chem/03.svg": "b262acb9b056aaeda84db01f55410ba230b3d1da33e172961c5d6ca0487924c1",
+    "chem/04.pdf": "18a37c5d484e49ad0b079533d7d8aa90b2460b8d9f65828be9777d5b48bb0c2a",
+    "chem/04.svg": "9e54a7da68e55aef428fc6a106e638913e6cf6f148a12614b49e52ebaf3d30a9",
+    "chem/05.pdf": "4e18e7f0bcd5d069ca948c15be81272877863a38570ac7e1bfd066adb293004b",
+    "chem/05.svg": "6f855f24e2b06eeca4107a4e3ffce546c5ec08f2db3bc2e337c481a3c4757556",
+    "chem/06.pdf": "48213ae79e1bcdc6547a06cf1b5e5a7d400863f6a3fdd0ddc939f0a9f5eef4fa",
+    "chem/06.svg": "5ff72b94cda818d4141779557c016f289b583b66b8ba83d5d614b2e43fbc97af",
+    "chem/chemical_checks.json": "924444527bf4d7e7e7e2be0b57c8939ca33a8df74700d61115fde856abaa8127",
+    "icons/biopsy.pdf": "4e4a516d77db8b420f421855e3ca8e96f5f45199ff0b8eebd358be1c4766344a",
+    "icons/biopsy.svg": "b6abeb698f2dfaaf7f4d465b9183cd247ee0de6674571ee519cd753cf68ca0f5",
+    "icons/screen.pdf": "b40132d969b77dd6dc50457b76f6998325f21decd8d88506d95c1ea7f35dc282",
+    "icons/screen.svg": "0c5de28962d24951223962251462bf10f2a405b4d969ad1e49c34bfafd8451d4",
+    "icons/state.pdf": "1c52ae3cdae3f4da5e49afd0a342c02499b27bf7ee47a21c3ab46f23f8f410ad",
+    "icons/state.svg": "67101b536018761722353c027c411207a3c19319274201ba10c6abd8c71a085c",
+    "icons/stop.pdf": "4bda5681749b7448e508cbced08e17130cc38fb04b9c6447a709a7e43617020b",
+    "icons/stop.svg": "d05d226754198ad42bbb3977063ecf033254e3023adec61e5905a57bb530e8c2",
+    "overlay.png": "b4d137239044b7f7c919df11246f71dcdede89ad7d23246df4ba17617cd406f5",
+    "tern.png": "10d35ad221ef8088ae900706a9148a68071df420bb00f307dd8778b5113f4f50",
+    "views.json": "7fb74818787ad3df92435cd1e9f8eec7a6df1b0774278a7cc80a0c811dd4b6ce"
+  }
+}

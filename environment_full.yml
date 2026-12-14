@@ -1,0 +1,21 @@
+name: erralpha-cofolding-audit
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy>=2.0
+  - scipy>=1.14
+  - pandas>=2.2
+  - scikit-learn>=1.5
+  - statsmodels>=0.14
+  - matplotlib>=3.9
+  - pillow>=11.0
+  - fonttools>=4.55
+  - rdkit>=2024.03
+  - biopython>=1.84
+  - pyyaml>=6.0
+  - pip
+  - pip:
+      - PyMuPDF>=1.25
+      - torch>=2.4
+      - boltz
