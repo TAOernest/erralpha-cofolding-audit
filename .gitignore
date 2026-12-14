@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Reproduced outputs & temporary builds
+reproduced_figures/
+rerender/
+tmp/
+*.log
+*.aux
+*.out
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
